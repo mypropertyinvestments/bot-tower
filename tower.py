@@ -58,6 +58,12 @@ def cmd_list(floor=None):
             print(f"{p.get('floor','?'):20} {os.path.basename(path)[:-5]:34} "
                   f"[{p.get('mode','research')}] {p.get('engine','?'):10} {p.get('schedule','')}")
 
+def _is_order_action(a):
+    """True for any action that can spend money (and so is gated by evidence)."""
+    return (a == "manage" or a == "flatten"
+            or a.startswith(("buy:", "sell:", "option:")))
+
+
 def cmd_trade(floors=None, dry=False):
     """One paced pass over every broker bot. Fires are cheap; orders are capped.
 
@@ -82,9 +88,12 @@ def cmd_trade(floors=None, dry=False):
         if floors and p.get("floor") not in floors:
             continue
         # An unproven rule may still observe, but must not place orders. This is the
-        # 60-session gate enforced where it actually costs money.
+        # 60-session gate enforced where it actually costs money. Strip EVERY order
+        # action, not just manage: `buy:`, `sell:` and `option:*` also spend money,
+        # and a held bot carrying one would otherwise trade gated-off.
         if p.get("evidence_gate") == "hold" and not os.environ.get("TOWER_IGNORE_GATE"):
-            p = dict(p, actions=[a for a in (p.get("actions") or []) if a != "manage"])
+            p = dict(p, actions=[a for a in (p.get("actions") or [])
+                                 if not _is_order_action(a)])
             p["gated"] = True
         by_sched[p.get("schedule") or "unscheduled"].append((path, p))
     out = {}

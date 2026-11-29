@@ -387,3 +387,14 @@ def test_option_order_blocked_in_research_mode(monkeypatch):
     # contract stays uniform across market/limit/option orders
     with pytest.raises(alpaca.SafetyError):
         alpaca.option_order("AAPL", "buy", 1, "research")
+
+
+def test_evidence_gate_blocks_every_order_action():
+    """The gate must cover all money-spending actions. It used to strip only
+    `manage`, so a held bot carrying `buy:` or `option:*` still traded."""
+    sys.path.insert(0, os.path.join(os.path.dirname(__file__), ".."))
+    import tower
+    for a in ("manage", "buy:AAPL:100", "sell:AAPL:100", "option:buy", "flatten"):
+        assert tower._is_order_action(a), a
+    for a in ("snapshot", "signal", "quote:SPY"):
+        assert not tower._is_order_action(a), a

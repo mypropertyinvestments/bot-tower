@@ -9,6 +9,10 @@ windows, and a 3-agent adversarial classroom
 > library was rebuilt from published evidence, every rule is regime-gated, and the
 > fleet is promotion-gated on its own numbers. Several rules were **deleted** for
 > losing to costs and seven bots are deliberately held back. v2's grade is void.
+>
+> **v4 adds reliability.** The fleet is now driven through injected broker faults
+> and fails closed on an unreadable book. Options gained a real (limit-only) order
+> path and one bot runs it. Defects 10–14 and section 6a are new.
 
 ---
 
@@ -138,6 +142,39 @@ All found by execution, not by reading:
 | 7 | FX bots ordered `GC=F` | Alpaca 404 — proxy map added |
 | 8 | News bots shared 5 feeds across 65 bots | they were literally reading the same page; 10 more feeds verified live, 30 distinct pairs |
 | 9 | 160 of 180 rules collapsed to a `cross` fallback | deterministic hash distribution replaced the keyword lottery |
+| 10 | A failed position read **bypassed the position cap** | 90 bots could deploy at once against an unknown book — now fails closed |
+| 11 | One network blip crashed the whole pass | `sync_protection` died iterating an error dict; every read is now coerced |
+| 12 | Empty price data raised `IndexError` from a "never raises" function | one silent feed killed the bot mid-loop |
+| 13 | The evidence gate stripped only `manage` | a held bot carrying `buy:`/`option:*` still traded gated-off |
+| 14 | L3 "ran" the safety suite by calling functions directly | every fixture-taking test was silently skipped; now runs real pytest |
+
+---
+
+## 6a. RELIABILITY — proven under injected faults, not assumed
+
+"Green on a good day" is not the same as reliable. `audit/chaos.py` injects what a
+live broker actually produces — dropped connections, 429s, 5xx storms, truncated
+JSON bodies, error payloads where a list belongs, empty price feeds — and runs a
+real 17-bot pass through the middle of it. It gates the audit verdict (L5), so it
+cannot regress quietly.
+
+| Fault | Behaviour |
+|---|---|
+| 429 / 500 / 502 / 503 / 504 | retried with jittered exponential backoff, then given up |
+| 4xx (rejected order body) | **not** retried — the broker already answered |
+| dropped connection / truncated body | treated as transient, retried |
+| repeated failures | circuit breaker opens, pass finishes fast instead of stalling per bot |
+| unreadable positions list | order **skipped** (fails closed) rather than deploying blind over the cap |
+| empty / None price series | rule blocks with "no price data"; bot stays alive |
+| concurrent cron overlap | `flock` skips the second pass |
+
+Deliberate trade-off: POSTs are the only calls that can double-fill when retried,
+so they get fewer attempts, and the fire-once claim plus `sync_protection()` absorb
+the remainder. Degradations are counted and printed in every pass (`"degraded"`), so
+a run that "succeeded" through 40 dropped calls is visible rather than silent —
+that invisibility is exactly how naked crypto positions survived 32 fills before.
+
+Verified: 7 chaos seeds pass, suite 32/32, audit L0–L5 PASS.
 
 ---
 
@@ -158,16 +195,26 @@ with the numbers, so the two cannot drift apart.
 ## 8. WHAT IS STILL WRONG
 
 - **Crypto cannot short.** Alpaca crypto is spot-only: a sell needs holdings and
-  returns 403 `insufficient balance for BTC`. The 73 crypto bots now emit long-only
-  and say so in `short_leg`. Their longs bracket correctly (`pending_new`).
+  returns 403 `insufficient balance for BTC`. The 73 crypto bots emit long-only and
+  say so in `short_leg`. Crypto also cannot bracket at all — `order_class` is
+  rejected and the fill still lands — so protection is two post-fill half-size
+  `stop_limit`/`limit` legs reconciled by `sync_protection()` every pass. Verified
+  5/5 positions 100% covered.
 - **Buy-and-hold still wins on total return.** Nothing here justifies conviction
   capital over an index fund yet.
 - **ORB is untested in-repo.** The literature says it is dead, but that is other
   people's data; the desk has no 5-min feed.
 - **Crypto is untested in replay.** `backtest60.py` is stock-daily only.
-- **No crontab installed.** `trade` exists and has run, but is not scheduled.
-- **Alpaca options trading itself** is wired at the data layer; option *orders* have
-  not been sent.
+- **Cron is `*/20` around the clock.** Cheap in paper; would need RTH-only windows
+  before it costs anything.
+- **Options fill verification is pending.** Three real option orders are accepted
+  and resting on the book (limit-only, near-ATM), but none has filled yet — market
+  hours are closed at time of writing. The path is proven to *order*; the fill and
+  the multi-leg exit are not yet observed.
+- **Options have no bracket legs yet.** `option:*` sends a single limit leg;
+  protective stops on contracts still need their own path.
+- **Python 3.11 + `zoneinfo`** was fine, but the audit's L5 spawns subprocesses with
+  an inherited env that must stay clean — `TOWER_*` overrides leak into it if set.
 
 ---
 
@@ -175,5 +222,15 @@ with the numbers, so the two cannot drift apart.
 
 **B.** The plumbing is sound and the strategy is now falsifiable: every number above
 came from this repo's own tape, and rules that lost were gated or benched rather than
-kept for decoration. The remaining gap is structural — spot-only crypto, no intraday
-data, and a baseline that still wins on total return.
+kept for decoration.
+
+Reliability is the part that improved most and is now measured rather than assumed:
+the pass survives injected transport faults, 5xx storms and truncated bodies, fails
+*closed* when it cannot see the book, and reports what it degraded through. That is
+the difference between a fleet that looks alive and one that keeps making safe
+decisions while the broker misbehaves.
+
+Still **B, not A**, for four concrete reasons: options have ordered but never filled,
+options have no protective legs, crypto is spot-only and cannot short, and
+buy-and-hold still beats the fleet on total return. Paper only — no conviction
+capital until the fill/exit path has been observed end to end.

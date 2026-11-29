@@ -235,8 +235,14 @@ def chaotic_pass():
         check("pass ran real bots", lambda: out,
               lambda v: isinstance(v, dict) and sum(
                   len(x) for x in v.values() if isinstance(x, list)) > 0)
-        check("pass records degradations", lambda: len(resilience.DEGRADED),
-              lambda n: n > 0)
+        # cmd_trade drains DEGRADED into its summary, so read the count from the
+        # report it emitted rather than from the (now empty) buffer
+        def degraded_count():
+            try:
+                return len(json.loads(buf.getvalue()).get("degraded") or [])
+            except (ValueError, AttributeError):
+                return 0
+        check("pass records degradations", degraded_count, lambda n: n > 0)
     finally:
         sys.stdout = _real_stdout
         urllib.request.urlopen = REAL_URLOPEN
