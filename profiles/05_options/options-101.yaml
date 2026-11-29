@@ -1,8 +1,8 @@
 name: options-101
 title: Options 101
 floor: 05_options
-engine: marketdata
-mode: research
+engine: alpaca
+mode: paper
 description: 'Learn options from zero: one short lesson a day and a quiz on the last
   one.'
 origin:
@@ -16,3 +16,14 @@ source:
   - PFE
   structure: atm
 schedule: 45 14 * * 1-5
+entry_when: lesson chart fires
+risk:
+  notional_pct: 1
+  max_notional: 200
+  stop_loss_pct: 25
+  take_profit_pct: 50
+actions:
+- snapshot
+- option:buy
+- manage
+evidence_gate: hold

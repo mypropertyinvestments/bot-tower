@@ -173,7 +173,10 @@ def _eval(rule, closes):
 
 
 def _eval_raw(rule, closes):
-    """Return (hit: bool, detail: str). Never raises."""
+    """Return (hit: bool, detail: str). Never raises — a bot must not die because a
+    feed returned nothing, so a missing/empty series blocks rather than crashes."""
+    if not closes:
+        return False, "no price data"
     t = rule.get("type") or rule.get("indicator")
     px = closes[-1]
     try:

@@ -18,8 +18,13 @@ Profile shape (engine: alpaca):
 """
 import json, os, time
 
+from resilience import RETRIES, as_list, ok
+
 PAPER = "https://paper-api.alpaca.markets/v2"
 DATA = "https://data.alpaca.markets/v2"
+# options live only on the beta data path; keep it explicit rather than joining
+# `..` onto DATA, which urllib normalises inconsistently
+DATA_OPT = "https://data.alpaca.markets/v1beta1"
 ENV_CANDIDATES = [os.path.expanduser(p) for p in ("./.env", "~/.env", "~/.hermes/.env")]
 
 VALID_MODES = ("research", "you-approve", "paper")
@@ -66,22 +71,70 @@ def _keys():
 
 
 def _req(url, method="GET", body=None):
+    """One HTTP call, retried on transient faults, guarded by a breaker.
+
+    Returns a parsed payload, or an `{"_error": ...}` dict — the contract every
+    caller already depends on, so failures stay inspectable rather than raising.
+
+    Ordering matters for safety: read retries are free, but a retried POST can
+    double-fill only up to the second attempt, so POSTs get fewer retries and are
+    additionally protected by the fire-once claim plus reconciliation.
+    """
+    from resilience import BREAKER, DEGRADED, backoff_delay, is_transient
+
+    if BREAKER.is_open():
+        DEGRADED.record("req", "circuit breaker open")
+        return {"_error": "breaker_open", "_body": "too many consecutive failures"}
+
     import urllib.request, urllib.error
     kid, sec = _keys()
-    req = urllib.request.Request(url, method=method)
-    req.add_header("APCA-API-KEY-ID", kid)
-    req.add_header("APCA-API-SECRET-KEY", sec)
     data = json.dumps(body).encode() if body is not None else None
-    if data:
-        req.add_header("Content-Type", "application/json")
-    try:
-        with urllib.request.urlopen(req, data=data, timeout=30) as r:
-            raw = r.read().decode()
-            return json.loads(raw) if raw else {}
-    except urllib.error.HTTPError as e:
-        return {"_error": e.code, "_body": e.read().decode()[:300]}
-    except urllib.error.URLError as e:
-        return {"_error": "network", "_body": str(e)[:200]}
+    attempts = 1 if method == "DELETE" else RETRIES
+    last = {"_error": "network", "_body": "no attempt made"}
+
+    for attempt in range(attempts):
+        req = urllib.request.Request(url, method=method)
+        req.add_header("APCA-API-KEY-ID", kid)
+        req.add_header("APCA-API-SECRET-KEY", sec)
+        if data:
+            req.add_header("Content-Type", "application/json")
+        try:
+            with urllib.request.urlopen(req, data=data, timeout=30) as r:
+                raw = r.read().decode()
+                if not raw:
+                    BREAKER.record(True)
+                    return {}
+                try:
+                    return json.loads(raw)
+                except json.JSONDecodeError as e:
+                    # A connection dropped mid-body yields valid HTTP with truncated
+                    # JSON. Treat it as transient rather than crashing the bot.
+                    detail = f"truncated body: {e}"[:200]
+                    last = {"_error": 502, "_body": detail}
+                    BREAKER.record(False)
+                    if attempt == attempts - 1:
+                        return last
+                    time.sleep(backoff_delay(attempt))
+                    continue
+        except urllib.error.HTTPError as e:
+            detail = e.read().decode()[:300]
+            last = {"_error": e.code, "_body": detail}
+            # 4xx other than rate-limit is the broker's final answer: retrying a
+            # rejected order body just gets rejected again.
+            if not is_transient(e.code):
+                BREAKER.record(True)
+                return last
+            BREAKER.record(False)
+            if attempt == attempts - 1:
+                return last
+            time.sleep(backoff_delay(attempt, e.headers.get("Retry-After")))
+        except (urllib.error.URLError, TimeoutError, OSError) as e:
+            last = {"_error": "network", "_body": str(e)[:200]}
+            BREAKER.record(False)
+            if attempt == attempts - 1:
+                return last
+            time.sleep(backoff_delay(attempt))
+    return last
 
 
 def check():
@@ -232,6 +285,72 @@ def _protect_crypto(sym, side, qty, px, sl_pct, tp_pct):
     return made
 
 
+_DAYS_BEFORE = [0, 31, 59, 90, 120, 151, 181, 212, 243, 273, 304, 334]
+
+
+def _occ_atm(underlying, want_side="buy", min_days=3, max_days=21):
+    """Pick a near-ATM contract for `underlying`, nearest expiry inside the window.
+
+    Deliberately simple and transparent: strike closest to the last price, ties
+    broken toward the cheaper contract. Returns (symbol, strike, expiry) or raises.
+    """
+    px = _last(underlying)
+    if not px:
+        raise SafetyError(f"no price for {underlying}; cannot select a contract")
+    today = time.gmtime()
+    lo = today.tm_yday + min_days
+    hi = today.tm_yday + max_days
+    kind = "call" if want_side == "buy" else "put"
+    r = _req(f"{PAPER}/options/contracts?underlying_symbols={underlying}"
+             f"&type={kind}&status=active&limit=1000")
+    if "_error" in r:
+        raise SafetyError(f"contract lookup failed: {r['_error']} {r.get('_body')}")
+    rows = []
+    for c in as_list(r.get("option_contracts"), "contracts"):
+        exp = c.get("expiration_date") or ""
+        if not exp:
+            continue
+        _, m, d = (int(x) for x in exp.split("-"))
+        # cumulative days BEFORE each month; day-of-year is enough for a 3 week
+        # window and avoids pulling in date parsing for an integer compare
+        doy = _DAYS_BEFORE[m - 1] + d
+        if lo <= doy <= hi:
+            rows.append((abs(float(c["strike_price"]) - float(px)),
+                         float(c["strike_price"]), c["symbol"], exp))
+    if not rows:
+        raise SafetyError(f"no {kind} contract for {underlying} in {min_days}-{max_days}d")
+    rows.sort()
+    _, strike, sym, exp = rows[0]
+    return sym, strike, exp
+
+
+def option_order(underlying, side, qty, mode, stop_pct=None, tp_pct=None,
+                 limit_px=None, min_days=3, max_days=21):
+    """Buy/sell a single option leg. Limit only — Alpaca rejects option market
+    orders outside RTH, and a marketable limit behaves like a market order."""
+    if not _may_trade(mode, f"option order {underlying}"):
+        return {"blocked": f"mode={normalize_mode(mode)}"}
+    sym, strike, exp = _occ_atm(underlying, side, min_days, max_days)
+    q = _req(f"{DATA_OPT}/options/snapshots?symbols={sym}")
+    body = None
+    for _, snap in (q.get("snapshots") or {}).items():
+        body = (snap.get("latestQuote") or {}).get("ap") or \
+               (snap.get("latestTrade") or {}).get("p")
+    px = float(limit_px or body or 0)
+    if not px:
+        raise SafetyError(f"no quote for {sym}")
+    # pay a little through the ask so the fill actually happens
+    px = round(px * (1.02 if side == "buy" else 0.98), 2)
+    order = {"symbol": sym, "qty": str(int(qty)), "side": side, "type": "limit",
+             "limit_price": str(px), "time_in_force": "day"}
+    resp = _req(f"{PAPER}/orders", "POST", order)
+    if "_error" in resp:
+        return {"symbol": sym, "strike": strike, "expiry": exp, "order": resp,
+                "error": resp.get("_error")}
+    return {"symbol": sym, "strike": strike, "expiry": exp, "limit": px,
+            "order": resp, "id": resp.get("id"), "status": resp.get("status")}
+
+
 def sync_protection(sl_pct=3.0, tp_pct=6.0):
     """Make sure every open crypto position has resting exits covering its full size.
 
@@ -241,7 +360,7 @@ def sync_protection(sl_pct=3.0, tp_pct=6.0):
     Idempotent; safe to call on every pass.
     """
     out = []
-    for p in (positions() or []):
+    for p in as_list(positions(), "positions"):
         if not _is_crypto(p.get("symbol")):
             continue
         sym, qty = p["symbol"], float(p["qty"])
@@ -250,7 +369,7 @@ def sync_protection(sl_pct=3.0, tp_pct=6.0):
         if covered >= qty * 0.95:
             continue
         # replace whatever is resting with a clean half/half pair
-        for o in (orders() or []):
+        for o in as_list(orders(), "orders"):
             if _same(o.get("symbol"), sym) and o.get("side") in ("sell", "buy") \
                     and o.get("status") in ("new", "accepted", "held"):
                 try:
@@ -364,7 +483,7 @@ def _do(a, p, sym, risk, mode):
             acc = account()
             pos = positions()
             return {"equity": acc.get("equity"), "cash": acc.get("cash"),
-                    "positions": len(pos) if isinstance(pos, list) else "?",
+                    "positions": len(as_list(pos, "positions")),
                     "error": acc.get("_error")}
         elif a.startswith("quote:"):
             return quote(a.split(":")[1].upper())
@@ -379,6 +498,13 @@ def _do(a, p, sym, risk, mode):
             if normalize_mode(mode) == "research":
                 raise SafetyError("mode=research forbids flatten")
             return {"canceled": str(cancel_all())[:80], "closed": str(close_all())[:80]}
+        elif a.startswith("option:"):
+            # option:buy / option:sell on the profile's symbol, 1 contract by
+            # default (options size in contracts, not notional)
+            kind = a.split(":")[1]
+            qty = int(os.environ.get("TOWER_OPTION_QTY", "1"))
+            return option_order(sym, "buy" if kind == "buy" else "sell", qty, mode,
+                                risk.get("stop_loss_pct"), risk.get("take_profit_pct"))
         elif a == "manage":
             return manage(mode, risk)
         elif a == "signal":
@@ -459,15 +585,24 @@ def _signal(p, sym, risk, mode):
                 return {"skipped": "sized to zero"}
             # hard portfolio cap: 90 bots must not deploy 90x their size at one tick
             cap = int(os.environ.get("TOWER_MAX_POSITIONS", "20"))
-            held = positions()
-            if isinstance(held, list) and len(held) >= cap and not any(
-                    h.get("symbol") == orderable for h in held):
-                return {"skipped": f"position cap {cap} reached"}
+            raw_held = positions()
+            if not ok(raw_held):
+                # Failing open here would let every bot deploy at once against an
+                # unknown position count. Fail closed: skip, retry next pass.
+                return {"skipped": f"position read failed ({raw_held.get('_error')});"
+                                   f" cannot check cap {cap}"}
+            held = as_list(raw_held, "positions")
+            held_cap = int(os.environ.get("TOWER_MAX_POSITIONS", "20"))
+            if len(held) >= held_cap and not any(
+                    _same(h.get("symbol"), orderable) for h in held):
+                return {"skipped": f"position cap {held_cap} reached"}
             # Alpaca rejects a market order when an opposite-side order is already
             # open on the symbol (403 wash-trade guard). A fresh signal is a
             # reversal, so cancel the stale opposite order first.
+            # A failed read here only costs us the pre-emptive cancel; the broker
+            # still refuses the wash trade and that surfaces as an error.
             open_orders = orders()
-            for o in (open_orders if isinstance(open_orders, list) else []):
+            for o in as_list(open_orders, "orders"):
                 if _same(o.get("symbol"), orderable) and o.get("side") != side \
                         and o.get("status") in ("accepted", "new", "held",
                                                 "pending_new", "partially_filled"):

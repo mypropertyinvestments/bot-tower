@@ -11,6 +11,8 @@ ROOT = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, ROOT)
 sys.path.insert(0, os.path.join(ROOT, "core"))
 
+from resilience import DEGRADED  # noqa: E402
+
 FLOORS = ["01_desks","02_backtesting","03_risk","04_prediction","05_options",
           "06_technicals","07_stocks","08_crypto","09_forex","10_macro",
           "11_news","12_ainews"]
@@ -112,7 +114,10 @@ def cmd_trade(floors=None, dry=False):
             heal = [{"error": f"{type(ex).__name__}: {ex}"}]
     print(json.dumps({"floors": floors, "fired": fired,
                       "schedules": {k: len(v) for k, v in out.items()},
-                      "protected": heal, "dry": dry}, indent=1))
+                      "protected": heal,
+                      # degraded reads are the bit that silently rots; a pass that
+                      # "succeeded" with 40 dropped calls is not a healthy pass
+                      "degraded": DEGRADED.take(), "dry": dry}, indent=1))
     return out
 
 
