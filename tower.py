@@ -101,9 +101,18 @@ def cmd_trade(floors=None, dry=False):
             res.append({"bot": p.get("name"), "out": r})
             time.sleep(0.4)          # paced: 73 bots would otherwise burst the API
         out[sched] = res
+    # Crypto fills land unprotected (no bracket support) and the CRYPTO floor can
+    # open a position after its own exits were sized, so reconcile every pass.
+    heal = []
+    if not dry:
+        try:
+            import alpaca
+            heal = alpaca.sync_protection()
+        except Exception as ex:
+            heal = [{"error": f"{type(ex).__name__}: {ex}"}]
     print(json.dumps({"floors": floors, "fired": fired,
                       "schedules": {k: len(v) for k, v in out.items()},
-                      "dry": dry}, indent=1))
+                      "protected": heal, "dry": dry}, indent=1))
     return out
 
 

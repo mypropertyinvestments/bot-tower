@@ -229,3 +229,27 @@ def test_every_rule_bot_carries_gating_evidence():
             assert p.get("blocked_by"), f
         checked += 1
     assert checked > 50, f"only {checked} rule bots"
+
+
+def test_crypto_gets_protective_exits_and_correct_size():
+    """Crypto cannot use order_class=bracket (silently rejected -> naked position)
+    and must never round up to a whole unit. Both are pinned here against a stub."""
+    sys.path.insert(0, os.path.join(os.path.dirname(__file__), "..", "core"))
+    import alpaca
+    assert alpaca._is_crypto("BTCUSD") and not alpaca._is_crypto("AAPL")
+    assert alpaca._same("BTC/USD", "BTCUSD")
+    seen = []
+    alpaca._req = lambda path, method="GET", body=None: (seen.append(body), {"id": "x"})[1]
+    alpaca._last = lambda s: 60000.0
+    alpaca.market_order_notional("BTCUSD", "buy", 40, "paper", 3, 6)
+    entry = seen[0]
+    assert "order_class" not in entry, "crypto must not bracket"
+    assert float(entry["qty"]) < 0.001, f"rounded up to a whole coin: {entry['qty']}"
+    exits = [b for b in seen[1:] if b.get("type") in ("stop_limit", "limit")]
+    assert len(exits) == 2, f"expected stop+take, got {exits}"
+    assert all(e["side"] == "sell" and e["time_in_force"] == "gtc" for e in exits)
+    # half the position each, because crypto reserves the full size per resting exit
+    assert all(abs(float(e["qty"]) - float(entry["qty"]) / 2) < 1e-9 for e in exits)
+    stop = min(float(e["stop_price"]) for e in exits if "stop_price" in e)
+    take = max(float(e["limit_price"]) for e in exits if "limit_price" in e)
+    assert stop < 60000 < take

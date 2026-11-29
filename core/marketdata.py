@@ -40,6 +40,26 @@ def metal(which="XAG"):
 def cg_price(ids):
     return _get(f"https://api.coingecko.com/api/v3/simple/price?ids={ids}&vs_currencies=usd&include_24hr_change=true")
 
+def crypto_price(coin_or_pair):
+    """Last crypto trade as a float, for sizing and for placing protective stops.
+
+    Yahoo serves no BTCUSD, so without this every crypto order sizes to zero and
+    lands as a naked fractional order with no stop and no target."""
+    c = str(coin_or_pair).upper().replace("/", "").replace("USD", "")
+    try:
+        body = json.dumps({"type": "allMids"}).encode()
+        req = urllib.request.Request("https://api.hyperliquid.xyz/info", data=body,
+                                     headers={"Content-Type": "application/json"})
+        with urllib.request.urlopen(req, timeout=20) as r:
+            mids = json.loads(r.read().decode())
+        if c in mids:
+            return float(mids[c])
+    except Exception:
+        pass
+    bars = hl_candles(c, "1h", 2)
+    return float(bars[-1]["c"])
+
+
 def hl_candles(coin, interval="1h", hours=48):
     """Return a LIST of candle dicts. The bundled skill client prints a human text
     report, so prefer the JSON API and only fall back to it if the API fails."""

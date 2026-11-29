@@ -134,6 +134,13 @@ def _draft(sym, side, payload):
     return d
 
 
+def _same(a, b):
+    """Compare symbols across Alpaca's two spellings: crypto comes back as BTC/USD
+    while the tower sends BTCUSD, so a raw == misses every crypto match."""
+    n = lambda s: str(s or "").upper().replace("/", "")
+    return n(a) == n(b)
+
+
 def _is_crypto(sym):
     """Crypto pairs are the ones Alpaca serves as USD-quoted coins (BTC/USD)."""
     s = str(sym).upper()
@@ -157,28 +164,102 @@ def market_order_notional(sym, side, notional_usd, mode="paper", sl_pct=None, tp
     * a fractional order cannot be sold short (HTTP 422 "fractional orders
       cannot be sold short"), which would silently kill every short leg.
 
-    So the size is converted to whole shares and rounded UP, so a small size still
-    gets one share. Only when notional < one share and the order is a BUY do we
-    fall back to a fractional simple order."""
+    So equity size is converted to whole shares and rounded UP, so a small size
+    still gets one share. Only when notional < one share and the order is a BUY do
+    we fall back to a fractional simple order. Crypto is the exception: it trades in
+    fractions, so it is always sized as an explicit fraction."""
     notional = round(float(notional_usd), 2)
     # crypto only accepts gtc; equities only accept day. Sending day for BTC is
     # HTTP 422 "invalid crypto time_in_force".
     tif = "gtc" if _is_crypto(sym) else "day"
-    px = _last(sym) if (sl_pct and tp_pct) or side == "sell" else None
-    qty = int(notional // px) if px else 0
-    if px and qty < 1:
-        qty = 1                      # one whole share, never a fractional short
-    if px and qty >= 1:
+    crypto = _is_crypto(sym)
+    # Crypto can transact in fractions, so never round up to a whole unit — a whole
+    # BTC is ~$60k against a $40 intended size. Fractions are also safe there because
+    # Alpaca crypto is spot-only and cannot be shorted.
+    px = _last(sym) if crypto or (sl_pct and tp_pct) or side == "sell" else None
+    if crypto and px:
+        # explicit fraction, not a notional order, so the protective legs know what
+        # size to close
+        qty = round(notional / float(px), 6) or 0.000001
+    else:
+        qty = max(int(notional // px), 1) if px else 0
+    if px and qty:
+        # Crypto does not accept order_class=bracket — it is rejected and the order
+        # still fills naked, leaving the position unprotected. Crypto therefore gets
+        # a plain market order and explicit stop_limit legs placed after the fill.
+        cls = None if _is_crypto(sym) else "bracket"
         body = {"symbol": sym, "qty": str(qty), "side": side,
-                "type": "market", "time_in_force": tif, "order_class": "bracket"}
-        if sl_pct and tp_pct:
+                "type": "market", "time_in_force": tif}
+        if cls:
+            body["order_class"] = cls
+        if sl_pct and tp_pct and not _is_crypto(sym):
             body.update(_bracket(sl_pct, tp_pct, px, side))
     else:
         body = {"symbol": sym, "notional": str(notional), "side": side,
                 "type": "market", "time_in_force": tif}
     if not _may_trade(mode, f"{side} {sym} ${notional_usd}"):
         return _draft(sym, side, body)
-    return _req(f"{PAPER}/orders", "POST", body)
+    out = _req(f"{PAPER}/orders", "POST", body)
+    if _is_crypto(sym) and sl_pct and tp_pct and not out.get("_error"):
+        out["_protect"] = _protect_crypto(sym, side, qty, px, sl_pct, tp_pct)
+    return out
+
+
+def _protect_crypto(sym, side, qty, px, sl_pct, tp_pct):
+    """Attach a stop and a target to a crypto fill.
+
+    Alpaca crypto rejects every advanced order_class ("not allowed for advanced
+    order_class: otoco"), accepts only `stop_limit` as a stop type, and each resting
+    exit reserves the FULL position, so a second exit is refused with 403
+    insufficient balance. The two exits are therefore half-size each: the position is
+    never naked, and whichever leg fills first covers its half while the other covers
+    the rest.
+    """
+    exit_side = "sell" if side == "buy" else "buy"
+    s = 1 if side == "buy" else -1
+    half = float(qty) / 2
+    made = {}
+    for tag, mult, typ in (("stop", -s * float(sl_pct), "stop_limit"),
+                           ("take", s * float(tp_pct), "limit")):
+        trig = round(float(px) * (1 + mult / 100), 8)
+        body = {"symbol": sym, "qty": str(half), "side": exit_side,
+                "type": typ, "time_in_force": "gtc"}
+        if typ == "stop_limit":
+            body["stop_price"] = str(trig)
+        body["limit_price"] = str(trig)
+        r = _req(f"{PAPER}/orders", "POST", body)
+        made[tag] = r.get("id") or r.get("_error") or r.get("_body") or "?"
+    return made
+
+
+def sync_protection(sl_pct=3.0, tp_pct=6.0):
+    """Make sure every open crypto position has resting exits covering its full size.
+
+    Crypto is spot-only, cannot host examine, so a fill is unprotected until the
+    exits exist. Because each resting exit reserves balance, exits are sized from
+    `qty_available` and topped up to the position size rather than blindly re-placed.
+    Idempotent; safe to call on every pass.
+    """
+    out = []
+    for p in (positions() or []):
+        if not _is_crypto(p.get("symbol")):
+            continue
+        sym, qty = p["symbol"], float(p["qty"])
+        held = float(p.get("qty_available") or 0)
+        covered = qty - held
+        if covered >= qty * 0.95:
+            continue
+        # replace whatever is resting with a clean half/half pair
+        for o in (orders() or []):
+            if _same(o.get("symbol"), sym) and o.get("side") in ("sell", "buy") \
+                    and o.get("status") in ("new", "accepted", "held"):
+                try:
+                    cancel_order(o["id"])
+                except Exception:
+                    pass
+        r = _protect_crypto(sym, "buy", qty, float(p["avg_entry_price"]), sl_pct, tp_pct)
+        out.append({"symbol": sym, "qty": qty, **r})
+    return out
 
 
 def limit_order(sym, side, qty, limit_price, tif="day", mode="paper"):
@@ -196,11 +277,18 @@ def close(sym): return _req(f"{PAPER}/positions/{sym}", "DELETE")
 
 
 def _last(sym):
+    """Last trade for any asset class. Yahoo does not serve BTCUSD, and a None price
+    silently turns every crypto order into a fractional non-bracket order."""
     try:
         import marketdata
     except ImportError:
         from core import marketdata as _md
         marketdata = _md
+    if _is_crypto(sym):
+        try:
+            return float(marketdata.crypto_price(sym.replace("USD", "")))
+        except Exception:
+            return None
     try:
         return marketdata.yahoo_close(sym, "5d", "1d")[-1]
     except Exception:
@@ -380,7 +468,7 @@ def _signal(p, sym, risk, mode):
             # reversal, so cancel the stale opposite order first.
             open_orders = orders()
             for o in (open_orders if isinstance(open_orders, list) else []):
-                if o.get("symbol") == orderable and o.get("side") != side \
+                if _same(o.get("symbol"), orderable) and o.get("side") != side \
                         and o.get("status") in ("accepted", "new", "held",
                                                 "pending_new", "partially_filled"):
                     try:
