@@ -3,18 +3,23 @@ title: Risk Controller
 floor: 03_risk
 engine: riskgate
 mode: research
-description: ''
+description: 'Pre-live risk gate: reviews strategies and backtests for drawdown, leverage
+  and tail risk before real money.'
 origin:
   directory: hft.md/grok-bots
   author: Av1dlive
   grok_bot: https://x.ai/bot/eK9lF3ZkDKI6-4gqDoUfp
 source:
-  spec:
-    name: pending-config
-    max_leverage: 1
-    stop_loss_pct: 5
-    win_rate_expect: 0.5
-    avg_win_pct: 2
-    avg_loss_pct: 2
-    backtest_days: 0
-schedule: ''
+  symbol: DIS
+  kind: yahoo
+  range: 3mo
+schedule: 15 21 * * 1-5
+spec:
+  name: Risk Controller
+  max_leverage: 2
+  stop_loss_pct: 3
+  take_profit_pct: 6
+  win_rate_expect: 0.5
+  avg_win_pct: 2
+  avg_loss_pct: 2
+  backtest_days: 0

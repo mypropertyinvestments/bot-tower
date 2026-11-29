@@ -3,14 +3,16 @@ title: DART 合规筛查助手
 floor: 08_crypto
 engine: marketdata
 mode: research
-description: ''
+description: Screens wallet addresses and transactions for money-laundering risk before
+  you deal with them.
 origin:
   directory: hft.md/grok-bots
   author: Bit_LittleP
   grok_bot: https://x.ai/bot/_m6U31qU8KCBfFp-OdQxY
 source:
-  kind: yahoo
+  kind: hyperliquid
   symbols:
-  - SPY
-  range: 3mo
-schedule: ''
+  - ETH
+  interval: 1h
+  hours: 72
+schedule: '*/20 * * * *'

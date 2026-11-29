@@ -3,13 +3,15 @@ title: AI 뉴스 봇
 floor: 12_ainews
 engine: news
 mode: research
-description: ''
+description: 'Short daily AI news digests from X and official blogs: a morning roundup
+  and an evening hot-topic check. In Korean.'
 origin:
   directory: hft.md/grok-bots
   author: hokkk01
   grok_bot: https://x.ai/bot/QjlXhXmlHD7KpnHC7H11Q
 source:
   feeds:
-  - https://www.federalreserve.gov/feeds/press_all.xml
+  - https://openai.com/news/rss.xml
+  - https://www.technologyreview.com/topic/artificial-intelligence/feed
   per_feed: 8
-schedule: ''
+schedule: 0 */3 * * *

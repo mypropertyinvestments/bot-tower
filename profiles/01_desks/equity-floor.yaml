@@ -3,12 +3,14 @@ title: Equity Floor
 floor: 01_desks
 engine: desk
 mode: research
-description: ''
+description: 'Multi-seat equity desk: analyst seats debate a ticker on fundamentals,
+  technicals, flows and news, then give bull and bear cases.'
 origin:
   directory: hft.md/grok-bots
   author: foobar1664
   grok_bot: https://x.ai/bot/BrNtGdBpIkprn_Nr8Hy4f
 source:
-  topic: daily desk brief
+  topic: 'Multi-seat equity desk: analyst seats debate a ticker on fundamentals, technicals,
+    flows and news, then give bull and bear cases.'
   facts: {}
-schedule: ''
+schedule: 30 13 * * 1-5

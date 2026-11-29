@@ -3,14 +3,16 @@ title: Solana Bot
 floor: 08_crypto
 engine: marketdata
 mode: research
-description: ''
+description: Twice-daily SOL price and Solana news, with a quick read on whether it
+  is rising, falling or steady.
 origin:
   directory: hft.md/grok-bots
   author: Fairyofbraun
   grok_bot: https://x.ai/bot/1dmvxRApMyVsvLMNUQ6ig
 source:
-  kind: yahoo
+  kind: hyperliquid
   symbols:
-  - SPY
-  range: 3mo
-schedule: ''
+  - SOL
+  interval: 1h
+  hours: 72
+schedule: '*/20 * * * *'

@@ -3,16 +3,18 @@ title: Investment research stack
 floor: 07_stocks
 engine: filings
 mode: research
-description: ''
+description: General investment and stock research stack.
 origin:
   directory: hft.md/grok-bots
   author: EntangledMatter
   grok_bot: https://x.ai/bot/kGLNBCMEYM6mbejtFfRV9
 source:
-  ciks: []
+  ciks:
+  - '0002115436'
   forms:
   - 10-K
   - 10-Q
   - 8-K
   - '4'
-schedule: ''
+  symbol: XOM
+schedule: 0 21 * * 1-5

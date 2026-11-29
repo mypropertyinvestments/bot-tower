@@ -20,6 +20,14 @@ def yahoo_close(sym, rng="5d", tf="1d"):
     r = d["chart"]["result"][0]
     return [x for x in r["indicators"]["quote"][0]["close"] if x is not None]
 
+def yahoo_ohlc(sym, rng="5d", tf="1d"):
+    """Return [(ts, close), ...] with nulls dropped — needed for lookahead-free replay."""
+    d = yahoo(sym, rng, tf)
+    r = d["chart"]["result"][0]
+    ts = r["timestamp"]
+    closes = r["indicators"]["quote"][0]["close"]
+    return [(t, c) for t, c in zip(ts, closes) if c is not None]
+
 def metal(which="XAG"):
     return _get(f"https://api.gold-api.com/price/{which}")
 

@@ -1,16 +1,17 @@
-name: bot-214
+name: bot
 title: 빗썸 신호 자동매매봇
 floor: 08_crypto
 engine: marketdata
 mode: you-approve
-description: ''
+description: Executes Bithumb KRW spot trades from buy/sell signals. No withdrawals.
 origin:
   directory: hft.md/grok-bots
   author: choikooki392039
   grok_bot: https://x.ai/bot/Ndq3Dym5zh9EDD1xFoohe
 source:
-  kind: yahoo
+  kind: hyperliquid
   symbols:
-  - SPY
-  range: 3mo
-schedule: ''
+  - NEAR
+  interval: 1h
+  hours: 72
+schedule: '*/20 * * * *'

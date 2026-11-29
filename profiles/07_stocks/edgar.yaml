@@ -3,16 +3,16 @@ title: Edgar
 floor: 07_stocks
 engine: filings
 mode: research
-description: ''
+description: Watches SEC EDGAR every night for new 10-K, 10-Q, 8-K, 13F, 13D and Form
+  4 filings on your watchlist.
 origin:
   directory: hft.md/grok-bots
   author: AKolere_
   grok_bot: https://x.ai/bot/59E4HVpZ7VlukrgkCDqnf
 source:
-  ciks: []
+  ciks:
+  - 0000078003
   forms:
-  - 10-K
-  - 10-Q
-  - 8-K
-  - '4'
-schedule: ''
+  - 13F-HR
+  symbol: PFE
+schedule: 0 21 * * 1-5

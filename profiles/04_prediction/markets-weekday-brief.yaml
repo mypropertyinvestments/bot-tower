@@ -3,13 +3,14 @@ title: Markets Weekday Brief
 floor: 04_prediction
 engine: predict
 mode: you-approve
-description: ''
+description: Weekday card on the prediction markets you watch, with YES ideas you
+  place yourself. Odds from public APIs.
 origin:
   directory: hft.md/grok-bots
   author: SpacedBraden
   grok_bot: https://x.ai/bot/s495_rZYq6LpYVTuurgkr
 source:
   kind: polymarket
-  search: ''
+  search: weekday card
   limit: 5
-schedule: ''
+schedule: 0 */6 * * *

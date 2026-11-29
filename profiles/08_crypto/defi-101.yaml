@@ -3,14 +3,16 @@ title: Defi 101
 floor: 08_crypto
 engine: marketdata
 mode: research
-description: ''
+description: Explains any DeFi project on EVM or Solana from a link or a name. In
+  Vietnamese.
 origin:
   directory: hft.md/grok-bots
   author: laivietnam91
   grok_bot: https://x.ai/bot/PXWjRd3nIp8xrCfCkMrlO
 source:
-  kind: yahoo
+  kind: hyperliquid
   symbols:
-  - SPY
-  range: 3mo
-schedule: ''
+  - LINK
+  interval: 1h
+  hours: 72
+schedule: '*/20 * * * *'

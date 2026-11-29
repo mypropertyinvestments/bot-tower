@@ -3,13 +3,15 @@ title: Morning Market Brief
 floor: 11_news
 engine: news
 mode: research
-description: ''
+description: Daily morning brief on your stock watchlist, the markets and the newsletters
+  you follow.
 origin:
   directory: hft.md/grok-bots
   author: davideverist350
   grok_bot: https://x.ai/bot/bDtC23xInV7JQzWmLOR95
 source:
   feeds:
-  - https://www.federalreserve.gov/feeds/press_all.xml
+  - https://openai.com/news/rss.xml
+  - https://www.technologyreview.com/topic/artificial-intelligence/feed
   per_feed: 8
-schedule: ''
+schedule: '*/45 * * * *'

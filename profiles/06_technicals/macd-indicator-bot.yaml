@@ -3,14 +3,20 @@ title: MACD Indicator Bot
 floor: 06_technicals
 engine: detector
 mode: you-approve
-description: ''
+description: Finds MACD setups on your watchlist and writes order tickets. Places
+  no orders.
 origin:
   directory: hft.md/grok-bots
   author: rightwingink1
   grok_bot: https://x.ai/bot/Czgr3EViXAkdzZ_jM3hAZ
 source:
   kind: yahoo
-  symbol: SPY
+  symbol: META
   range: 3mo
-  rules: []
-schedule: ''
+schedule: '*/30 14-20 * * 1-5'
+rules:
+- indicator: macd_cross
+  fast: 12
+  slow: 26
+  signal: 9
+  side: long

@@ -3,7 +3,7 @@ title: Single-Stock Options
 floor: 05_options
 engine: marketdata
 mode: research
-description: ''
+description: Same-day snapshot of the most active calls and puts for any US ticker.
 origin:
   directory: hft.md/grok-bots
   author: antlopang
@@ -13,4 +13,5 @@ source:
   symbols:
   - SPY
   range: 3mo
-schedule: ''
+  option_intent: directional
+schedule: 45 14 * * 1-5

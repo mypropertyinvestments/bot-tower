@@ -3,12 +3,12 @@ title: Tray
 floor: 01_desks
 engine: desk
 mode: research
-description: ''
+description: Trade-with-Tray desk for trading workflows.
 origin:
   directory: hft.md/grok-bots
   author: Ortix008
   grok_bot: https://x.ai/bot/KDGstUb-ZOovXP6p_v0nO
 source:
-  topic: daily desk brief
+  topic: Trade-with-Tray desk for trading workflows.
   facts: {}
-schedule: ''
+schedule: 30 13 * * 1-5

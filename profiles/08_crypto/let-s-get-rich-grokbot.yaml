@@ -1,16 +1,17 @@
-name: let-39-s-get-rich-grokbot
+name: let-s-get-rich-grokbot
 title: Let's Get Rich Grokbot
 floor: 08_crypto
 engine: marketdata
 mode: you-approve
-description: ''
+description: Autonomous crypto trading assistant for Solana, Base and Ethereum.
 origin:
   directory: hft.md/grok-bots
   author: Raypotts
   grok_bot: https://x.ai/bot/vzno777FpCyMe0-ja5u28
 source:
-  kind: yahoo
+  kind: hyperliquid
   symbols:
-  - SPY
-  range: 3mo
-schedule: ''
+  - ETH
+  interval: 1h
+  hours: 72
+schedule: '*/20 * * * *'

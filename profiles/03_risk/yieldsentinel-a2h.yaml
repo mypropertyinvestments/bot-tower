@@ -3,18 +3,23 @@ title: YieldSentinel A2H
 floor: 03_risk
 engine: riskgate
 mode: research
-description: ''
+description: Checks one DeFi yield position against the rules you set, before you
+  commit.
 origin:
   directory: hft.md/grok-bots
   author: MyEnsNames
   grok_bot: https://x.ai/bot/RFXogCwTbb2mUODW6rfVe
 source:
-  spec:
-    name: pending-config
-    max_leverage: 1
-    stop_loss_pct: 5
-    win_rate_expect: 0.5
-    avg_win_pct: 2
-    avg_loss_pct: 2
-    backtest_days: 0
-schedule: ''
+  symbol: WMT
+  kind: yahoo
+  range: 3mo
+schedule: 15 21 * * 1-5
+spec:
+  name: YieldSentinel A2H
+  max_leverage: 2
+  stop_loss_pct: 3
+  take_profit_pct: 6
+  win_rate_expect: 0.5
+  avg_win_pct: 2
+  avg_loss_pct: 2
+  backtest_days: 0

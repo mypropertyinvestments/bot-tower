@@ -3,13 +3,14 @@ title: News Day Brief
 floor: 11_news
 engine: news
 mode: research
-description: ''
+description: Morning and evening market news in plain language, sourced, with no repeats.
 origin:
   directory: hft.md/grok-bots
   author: marksoze
   grok_bot: https://x.ai/bot/dqRd0b5Tl61lVkjtP6OrY
 source:
   feeds:
-  - https://www.federalreserve.gov/feeds/press_all.xml
+  - https://openai.com/news/rss.xml
+  - https://www.technologyreview.com/topic/artificial-intelligence/feed
   per_feed: 8
-schedule: ''
+schedule: '*/45 * * * *'

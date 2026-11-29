@@ -3,14 +3,19 @@ title: ShardiB2 monitor
 floor: 06_technicals
 engine: detector
 mode: research
-description: ''
+description: Watches one trader's public posts in market hours and decodes her trade
+  notes into ticker, direction and levels.
 origin:
   directory: hft.md/grok-bots
   author: Tferriere
   grok_bot: https://x.ai/bot/VchfTCQh87MhLQt1J1but
 source:
   kind: yahoo
-  symbol: SPY
+  symbol: AMD
   range: 3mo
-  rules: []
-schedule: ''
+schedule: '*/30 14-20 * * 1-5'
+rules:
+- indicator: ema_cross
+  fast: 20
+  slow: 50
+  side: long

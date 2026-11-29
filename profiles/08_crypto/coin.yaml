@@ -3,14 +3,16 @@ title: Coin
 floor: 08_crypto
 engine: marketdata
 mode: you-approve
-description: ''
+description: 'Runs mid-cap trades on Coinbase Advanced by itself: hard stops, scale-outs,
+  weekly rotation and a macro cash switch.'
 origin:
   directory: hft.md/grok-bots
   author: xtevan
   grok_bot: https://x.ai/bot/QOQRcpreItQijaazrJ7wp
 source:
-  kind: yahoo
+  kind: hyperliquid
   symbols:
-  - SPY
-  range: 3mo
-schedule: ''
+  - PEPE
+  interval: 1h
+  hours: 72
+schedule: '*/20 * * * *'

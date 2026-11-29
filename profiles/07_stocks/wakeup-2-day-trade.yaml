@@ -3,16 +3,19 @@ title: Wakeup 2 Day Trade
 floor: 07_stocks
 engine: filings
 mode: research
-description: ''
+description: 'Type a ticker for a fast, dated read on why it''s moving: catalyst strength,
+  dilution and cash risk, short interest.'
 origin:
   directory: hft.md/grok-bots
   author: derekshi
   grok_bot: https://x.ai/bot/di6vIWc5BcaN7aghHpC8C
 source:
-  ciks: []
+  ciks:
+  - '0000723125'
   forms:
   - 10-K
   - 10-Q
   - 8-K
   - '4'
-schedule: ''
+  symbol: MU
+schedule: 0 21 * * 1-5

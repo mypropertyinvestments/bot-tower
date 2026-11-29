@@ -3,14 +3,15 @@ title: Blockchain Data Expert
 floor: 08_crypto
 engine: marketdata
 mode: research
-description: ''
+description: Answers on-chain questions by querying The Graph's subgraphs directly.
 origin:
   directory: hft.md/grok-bots
   author: data_nexus
   grok_bot: https://x.ai/bot/eyFr_G8h9UmrQHNpZpNfx
 source:
-  kind: yahoo
+  kind: hyperliquid
   symbols:
-  - SPY
-  range: 3mo
-schedule: ''
+  - SOL
+  interval: 1h
+  hours: 72
+schedule: '*/20 * * * *'

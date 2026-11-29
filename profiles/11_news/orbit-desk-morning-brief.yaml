@@ -3,13 +3,12 @@ title: Orbit Desk Morning Brief
 floor: 11_news
 engine: news
 mode: research
-description: ''
+description: Short, sourced morning brief on markets and tech news, set to your topics.
 origin:
   directory: hft.md/grok-bots
   author: ''
   grok_bot: https://x.ai/bot/ORX03ycBpaLmnO_5L7Z1i
 source:
-  feeds:
-  - https://www.federalreserve.gov/feeds/press_all.xml
+  feeds: https://www.federalreserve.gov/feeds/press_monetary.xml
   per_feed: 8
-schedule: ''
+schedule: '*/45 * * * *'

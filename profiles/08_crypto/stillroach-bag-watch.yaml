@@ -3,14 +3,16 @@ title: Stillroach Bag Watch
 floor: 08_crypto
 engine: marketdata
 mode: research
-description: ''
+description: Alerts on your Solana coins with holder and rug flags and live X context.
+  Never trades.
 origin:
   directory: hft.md/grok-bots
   author: stillroachhq
   grok_bot: https://x.ai/bot/_74gBhv0E93s0SKfoQWVs
 source:
-  kind: yahoo
+  kind: hyperliquid
   symbols:
-  - SPY
-  range: 3mo
-schedule: ''
+  - SOL
+  interval: 1h
+  hours: 72
+schedule: '*/20 * * * *'

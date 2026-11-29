@@ -3,16 +3,19 @@ title: X ALPHA
 floor: 07_stocks
 engine: filings
 mode: research
-description: ''
+description: Finds early small and mid-cap ideas on X and scores the posters by their
+  verified track records.
 origin:
   directory: hft.md/grok-bots
   author: NateLorenzen
   grok_bot: https://x.ai/bot/EATrfsW73LbCgHF7UIWTz
 source:
-  ciks: []
+  ciks:
+  - 0000018230
   forms:
   - 10-K
   - 10-Q
   - 8-K
   - '4'
-schedule: ''
+  symbol: CAT
+schedule: 0 21 * * 1-5

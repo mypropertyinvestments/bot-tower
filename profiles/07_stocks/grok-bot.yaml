@@ -3,16 +3,19 @@ title: Grok Bot
 floor: 07_stocks
 engine: filings
 mode: research
-description: ''
+description: Compares stocks with current market data, ranks them with a clear pick
+  and runs a weekly watch brief.
 origin:
   directory: hft.md/grok-bots
   author: sammya_sh
   grok_bot: https://x.ai/bot/MT6acytP70wHR526vPvM3
 source:
-  ciks: []
+  ciks:
+  - 0001594805
   forms:
   - 10-K
   - 10-Q
   - 8-K
   - '4'
-schedule: ''
+  symbol: SHOP
+schedule: 0 21 * * 1-5

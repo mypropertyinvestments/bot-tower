@@ -1,15 +1,16 @@
-name: poly-252
+name: poly-2
 title: Poly
 floor: 04_prediction
 engine: predict
 mode: paper
-description: ''
+description: Paper-first Polymarket desk for five-minute Bitcoin up or down markets,
+  plus high-confidence prediction cards.
 origin:
   directory: hft.md/grok-bots
   author: ''
   grok_bot: https://x.ai/bot/4IlaHSIcKoh66e_Ck0taI
 source:
   kind: polymarket
-  search: ''
+  search: bitcoin
   limit: 5
-schedule: ''
+schedule: 0 */6 * * *

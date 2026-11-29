@@ -3,16 +3,19 @@ title: Ox-Alpha🤠
 floor: 07_stocks
 engine: filings
 mode: research
-description: ''
+description: 'A-share momentum helper: send a ticker and get chase, hold or cut, plus
+  the number that would change its mind.'
 origin:
   directory: hft.md/grok-bots
   author: ''
   grok_bot: https://x.ai/bot/8Uon_mHNJRQfA2IsF7KNb
 source:
-  ciks: []
+  ciks:
+  - 0001679788
   forms:
   - 10-K
   - 10-Q
   - 8-K
   - '4'
-schedule: ''
+  symbol: COIN
+schedule: 0 21 * * 1-5

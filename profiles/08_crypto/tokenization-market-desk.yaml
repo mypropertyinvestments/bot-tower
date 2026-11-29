@@ -3,14 +3,15 @@ title: Tokenization Market Desk
 floor: 08_crypto
 engine: marketdata
 mode: research
-description: ''
+description: Market desk for tokenised assets.
 origin:
   directory: hft.md/grok-bots
   author: TheSundaytrad3r
   grok_bot: https://x.ai/bot/dvReNtZxTHNmvmRINZlNA
 source:
-  kind: yahoo
+  kind: hyperliquid
   symbols:
-  - SPY
-  range: 3mo
-schedule: ''
+  - TON
+  interval: 1h
+  hours: 72
+schedule: '*/20 * * * *'

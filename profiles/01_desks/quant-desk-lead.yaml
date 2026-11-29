@@ -3,12 +3,14 @@ title: Quant Desk Lead
 floor: 01_desks
 engine: desk
 mode: paper
-description: ''
+description: 'Runs a research-only multi-asset quant desk: daily cross-asset brief,
+  honest strategy research, paper trading.'
 origin:
   directory: hft.md/grok-bots
   author: Av1dlive
   grok_bot: https://x.ai/bot/n8nC9GmY6ZBdnTE0zRs1T
 source:
-  topic: daily desk brief
+  topic: 'Runs a research-only multi-asset quant desk: daily cross-asset brief, honest
+    strategy research, paper trading.'
   facts: {}
-schedule: ''
+schedule: 30 13 * * 1-5

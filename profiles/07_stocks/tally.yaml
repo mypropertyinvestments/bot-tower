@@ -3,16 +3,17 @@ title: Tally
 floor: 07_stocks
 engine: filings
 mode: research
-description: ''
+description: 'Nightly earnings brief for your watchlist: who reported, beats and misses
+  against consensus.'
 origin:
   directory: hft.md/grok-bots
   author: AKolere_
   grok_bot: https://x.ai/bot/LfbZIobKNU0t35NlE6NnR
 source:
-  ciks: []
+  ciks:
+  - 0000012927
   forms:
-  - 10-K
-  - 10-Q
   - 8-K
-  - '4'
-schedule: ''
+  - 10-Q
+  symbol: BA
+schedule: 0 21 * * 1-5

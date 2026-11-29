@@ -3,12 +3,14 @@ title: Chief of Staff
 floor: 01_desks
 engine: desk
 mode: research
-description: ''
+description: 'Chief of Staff for a trading-floor roster of bots: checks handoffs and
+  wakes you only for decisions. Never trades.'
 origin:
   directory: hft.md/grok-bots
   author: iamigorekk
   grok_bot: https://x.ai/bot/we_JMJA8IuOvy1eUX6EQz
 source:
-  topic: daily desk brief
+  topic: 'Chief of Staff for a trading-floor roster of bots: checks handoffs and wakes
+    you only for decisions. Never trades.'
   facts: {}
-schedule: ''
+schedule: 30 13 * * 1-5

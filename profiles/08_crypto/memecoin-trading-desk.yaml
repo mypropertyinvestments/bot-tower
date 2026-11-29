@@ -3,14 +3,16 @@ title: Memecoin Trading Desk
 floor: 08_crypto
 engine: marketdata
 mode: you-approve
-description: ''
+description: 'Research-first memecoin desk: scouts new coins, verifies KOL mentions,
+  logs every decision. Never trades without your GO.'
 origin:
   directory: hft.md/grok-bots
   author: c0rtex1100X
   grok_bot: https://x.ai/bot/sOj5yJbUCfaSCssxjA-Gq
 source:
-  kind: yahoo
+  kind: hyperliquid
   symbols:
-  - SPY
-  range: 3mo
-schedule: ''
+  - ARB
+  interval: 1h
+  hours: 72
+schedule: '*/20 * * * *'

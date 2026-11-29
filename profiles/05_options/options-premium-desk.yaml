@@ -3,7 +3,8 @@ title: Options Premium Desk
 floor: 05_options
 engine: marketdata
 mode: you-approve
-description: ''
+description: Tasty-style desk for bullish put credit spreads (45–60 DTE) plus a small
+  day sleeve. You click the trades.
 origin:
   directory: hft.md/grok-bots
   author: SachivM99
@@ -11,6 +12,7 @@ origin:
 source:
   kind: yahoo
   symbols:
-  - SPY
+  - PLTR
   range: 3mo
-schedule: ''
+  option_intent: directional
+schedule: 45 14 * * 1-5

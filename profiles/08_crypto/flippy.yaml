@@ -3,14 +3,16 @@ title: Flippy
 floor: 08_crypto
 engine: marketdata
 mode: research
-description: ''
+description: 'Tracks OpenSea NFT mints daily: which phase each wallet can mint, and
+  how much hype the drop has on X.'
 origin:
   directory: hft.md/grok-bots
   author: diegoarmandoAD
   grok_bot: https://x.ai/bot/OfHECnXmPPavf-l_rZufo
 source:
-  kind: yahoo
+  kind: hyperliquid
   symbols:
-  - SPY
-  range: 3mo
-schedule: ''
+  - PEPE
+  interval: 1h
+  hours: 72
+schedule: '*/20 * * * *'

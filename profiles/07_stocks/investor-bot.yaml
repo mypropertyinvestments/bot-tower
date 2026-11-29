@@ -3,16 +3,19 @@ title: Investor Bot
 floor: 07_stocks
 engine: filings
 mode: you-approve
-description: ''
+description: Swing-trades a small (~$1k) brokerage account with defined stops and
+  quiet alerts.
 origin:
   directory: hft.md/grok-bots
   author: MadeItHappenX
   grok_bot: https://x.ai/bot/UWNGpcghM9H79JCb4of5Q
 source:
-  ciks: []
+  ciks:
+  - 0000320193
   forms:
   - 10-K
   - 10-Q
   - 8-K
   - '4'
-schedule: ''
+  symbol: AAPL
+schedule: 0 21 * * 1-5

@@ -3,14 +3,15 @@ title: Radar
 floor: 08_crypto
 engine: marketdata
 mode: research
-description: ''
+description: 'Crypto research desk: market briefs, narrative digs and X chatter.'
 origin:
   directory: hft.md/grok-bots
   author: senayorijp
   grok_bot: https://x.ai/bot/6XD2O5ulgL-dNxQUyU90s
 source:
-  kind: yahoo
+  kind: hyperliquid
   symbols:
-  - SPY
-  range: 3mo
-schedule: ''
+  - ARB
+  interval: 1h
+  hours: 72
+schedule: '*/20 * * * *'

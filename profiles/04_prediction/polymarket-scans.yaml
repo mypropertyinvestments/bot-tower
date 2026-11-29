@@ -3,13 +3,14 @@ title: Polymarket Scans
 floor: 04_prediction
 engine: predict
 mode: you-approve
-description: ''
+description: Polymarket desk that sizes with Kelly and places at most one limit order,
+  only when the edge clears 8 points.
 origin:
   directory: hft.md/grok-bots
   author: automaticslay
   grok_bot: https://x.ai/bot/x_TnIafQbUyz5XbDGMz20
 source:
   kind: polymarket
-  search: ''
+  search: polymarket desk
   limit: 5
-schedule: ''
+schedule: 0 */6 * * *

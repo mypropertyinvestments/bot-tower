@@ -3,13 +3,14 @@ title: Expectations Decoder
 floor: 04_prediction
 engine: predict
 mode: research
-description: ''
+description: Works out what the market is already pricing for an event before you
+  take a view.
 origin:
   directory: hft.md/grok-bots
   author: TuracTheThinker
   grok_bot: https://x.ai/bot/F1S-OSFwNfep5RBDgzvqM
 source:
   kind: polymarket
-  search: ''
+  search: works what
   limit: 5
-schedule: ''
+schedule: 0 */6 * * *

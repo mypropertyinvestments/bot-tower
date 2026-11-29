@@ -3,16 +3,19 @@ title: MSTR Morning by Tina
 floor: 07_stocks
 engine: filings
 mode: research
-description: ''
+description: Weekday morning report on what changed at Strategy (MSTR) and in bitcoin,
+  and whether it matters.
 origin:
   directory: hft.md/grok-bots
   author: TinaBean
   grok_bot: https://x.ai/bot/1QKcnLSEu3hl_KySOm4CL
 source:
-  ciks: []
+  ciks:
+  - '0001050446'
   forms:
   - 10-K
   - 10-Q
   - 8-K
   - '4'
-schedule: ''
+  symbol: MSTR
+schedule: 0 21 * * 1-5

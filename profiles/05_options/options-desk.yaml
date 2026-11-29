@@ -3,7 +3,8 @@ title: Options Desk
 floor: 05_options
 engine: marketdata
 mode: research
-description: ''
+description: Research desk for short put credit spreads on liquid tech and sector
+  ETFs, with earnings and IV filters.
 origin:
   directory: hft.md/grok-bots
   author: Ben_310
@@ -11,6 +12,7 @@ origin:
 source:
   kind: yahoo
   symbols:
-  - SPY
+  - GS
   range: 3mo
-schedule: ''
+  option_intent: directional
+schedule: 45 14 * * 1-5

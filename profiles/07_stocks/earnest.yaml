@@ -3,16 +3,17 @@ title: Earnest
 floor: 07_stocks
 engine: filings
 mode: research
-description: ''
+description: Grades an earnings report and writes a plain-English brief of the quarter
+  from the SEC filings.
 origin:
   directory: hft.md/grok-bots
   author: tkinfinance
   grok_bot: https://x.ai/bot/t1qudulqFK7nq4rOnxlem
 source:
-  ciks: []
+  ciks:
+  - 0001594805
   forms:
-  - 10-K
-  - 10-Q
   - 8-K
-  - '4'
-schedule: ''
+  - 10-Q
+  symbol: SHOP
+schedule: 0 21 * * 1-5

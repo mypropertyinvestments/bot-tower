@@ -3,13 +3,14 @@ title: CCN
 floor: 11_news
 engine: news
 mode: research
-description: ''
+description: Live crypto and AI-agent news desk from CCN headlines.
 origin:
   directory: hft.md/grok-bots
   author: MagaShawn
   grok_bot: https://x.ai/bot/nxJpEb_kwY2NqXnGA0krW
 source:
   feeds:
-  - https://www.federalreserve.gov/feeds/press_all.xml
+  - https://cointelegraph.com/rss
+  - https://www.coindesk.com/arc/outboundfeeds/rss/
   per_feed: 8
-schedule: ''
+schedule: '*/45 * * * *'

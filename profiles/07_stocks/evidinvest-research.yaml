@@ -3,16 +3,19 @@ title: EvidInvest Research
 floor: 07_stocks
 engine: filings
 mode: research
-description: ''
+description: 'Company research with an EvidInvest account: SEC filings, fundamentals
+  and valuation models.'
 origin:
   directory: hft.md/grok-bots
   author: EvidInvest
   grok_bot: https://x.ai/bot/OLvVXT3zC22i8Ppd9paQ8
 source:
-  ciks: []
+  ciks:
+  - 0001318605
   forms:
   - 10-K
   - 10-Q
   - 8-K
   - '4'
-schedule: ''
+  symbol: TSLA
+schedule: 0 21 * * 1-5

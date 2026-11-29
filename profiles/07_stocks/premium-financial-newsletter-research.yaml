@@ -3,16 +3,19 @@ title: Premium Financial Newsletter Research
 floor: 07_stocks
 engine: filings
 mode: research
-description: ''
+description: Reads financial newsletters and podcasts and pulls the day's stock picks
+  across them.
 origin:
   directory: hft.md/grok-bots
   author: ''
   grok_bot: https://x.ai/bot/0POhIGmUHjJm9gR30O3mZ
 source:
-  ciks: []
+  ciks:
+  - 0001327068
   forms:
   - 10-K
   - 10-Q
   - 8-K
   - '4'
-schedule: ''
+  symbol: USO
+schedule: 0 21 * * 1-5

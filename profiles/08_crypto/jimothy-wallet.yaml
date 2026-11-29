@@ -3,14 +3,16 @@ title: Jimothy Wallet
 floor: 08_crypto
 engine: marketdata
 mode: research
-description: ''
+description: Paste a public wallet and get a watch-only portfolio page with a safety
+  badge on every token.
 origin:
   directory: hft.md/grok-bots
   author: JimothyRac
   grok_bot: https://x.ai/bot/U2iAqCj-InwvoOGA0mY9I
 source:
-  kind: yahoo
+  kind: hyperliquid
   symbols:
-  - SPY
-  range: 3mo
-schedule: ''
+  - ARB
+  interval: 1h
+  hours: 72
+schedule: '*/20 * * * *'

@@ -3,14 +3,16 @@ title: Trading Agent
 floor: 08_crypto
 engine: marketdata
 mode: paper
-description: ''
+description: Risk-free crypto paper trading on live Hyperliquid data with stops, targets
+  and risk limits.
 origin:
   directory: hft.md/grok-bots
   author: IHybben
   grok_bot: https://x.ai/bot/Gj3QmwQ7sX77AveaYl2od
 source:
-  kind: yahoo
+  kind: hyperliquid
   symbols:
-  - SPY
-  range: 3mo
-schedule: ''
+  - ARB
+  interval: 1h
+  hours: 72
+schedule: '*/20 * * * *'

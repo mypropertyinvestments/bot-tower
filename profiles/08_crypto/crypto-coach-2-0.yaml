@@ -3,14 +3,16 @@ title: Crypto Coach 2.0
 floor: 08_crypto
 engine: marketdata
 mode: research
-description: ''
+description: 'Friendly beginner teacher: basics, wallets, coins and scam red flags.
+  No trading.'
 origin:
   directory: hft.md/grok-bots
   author: ''
   grok_bot: https://x.ai/bot/7sk1TKf3spNkOpMk7WLvU
 source:
-  kind: yahoo
+  kind: hyperliquid
   symbols:
-  - SPY
-  range: 3mo
-schedule: ''
+  - DOT
+  interval: 1h
+  hours: 72
+schedule: '*/20 * * * *'

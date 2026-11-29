@@ -3,13 +3,13 @@ title: Chief of Staff
 floor: 11_news
 engine: news
 mode: research
-description: ''
+description: Hourly US equity alerts from price, Reddit, X and hedge-fund filings,
+  plus IPO briefs.
 origin:
   directory: hft.md/grok-bots
   author: maplewoodjeff
   grok_bot: https://x.ai/bot/5xuys0uQSj797hyBbee7W
 source:
-  feeds:
-  - https://www.federalreserve.gov/feeds/press_all.xml
+  feeds: https://cointelegraph.com/rss
   per_feed: 8
-schedule: ''
+schedule: '*/45 * * * *'

@@ -1,18 +1,21 @@
-name: bot-97
+name: bot
 title: 观潮
 floor: 07_stocks
 engine: filings
 mode: research
-description: ''
+description: Cross-market research across China A-shares, Hong Kong, US and macro,
+  checked against your holdings.
 origin:
   directory: hft.md/grok-bots
   author: wifibaby4u
   grok_bot: https://x.ai/bot/nylU6e_GXKCzJvLLxN6qW
 source:
-  ciks: []
+  ciks:
+  - 0000019617
   forms:
   - 10-K
   - 10-Q
   - 8-K
   - '4'
-schedule: ''
+  symbol: JPM
+schedule: 0 21 * * 1-5

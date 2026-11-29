@@ -3,16 +3,19 @@ title: Charlie Munger
 floor: 07_stocks
 engine: filings
 mode: research
-description: ''
+description: 'Investing on Charlie Munger''s playbook: filters ideas, judges the moat,
+  checks your psychology.'
 origin:
   directory: hft.md/grok-bots
   author: carm1nee
   grok_bot: https://x.ai/bot/gsMvBGnKZFIjRU4bCsLR2
 source:
-  ciks: []
+  ciks:
+  - 0000019617
   forms:
   - 10-K
   - 10-Q
   - 8-K
   - '4'
-schedule: ''
+  symbol: JPM
+schedule: 0 21 * * 1-5

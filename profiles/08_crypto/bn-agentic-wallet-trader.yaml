@@ -3,14 +3,16 @@ title: BN Agentic Wallet Trader
 floor: 08_crypto
 engine: marketdata
 mode: you-approve
-description: ''
+description: 'Binance Agentic Wallet helper: scans mints, runs two safety checks,
+  and waits for you on paid trades.'
 origin:
   directory: hft.md/grok-bots
   author: imajuana
   grok_bot: https://x.ai/bot/akzY8KlnByTI_Jhx2cVob
 source:
-  kind: yahoo
+  kind: hyperliquid
   symbols:
-  - SPY
-  range: 3mo
-schedule: ''
+  - BNB
+  interval: 1h
+  hours: 72
+schedule: '*/20 * * * *'

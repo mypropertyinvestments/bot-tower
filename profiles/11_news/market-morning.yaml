@@ -3,13 +3,13 @@ title: Market Morning
 floor: 11_news
 engine: news
 mode: research
-description: ''
+description: 'Pre-market brief and closing recap for your watchlist: moves, earnings,
+  filings and catalysts, with sources.'
 origin:
   directory: hft.md/grok-bots
   author: BTC_Yogi
   grok_bot: https://x.ai/bot/-1jDLDwW_6HvtXCXwQF3V
 source:
-  feeds:
-  - https://www.federalreserve.gov/feeds/press_all.xml
+  feeds: https://www.federalreserve.gov/feeds/press_monetary.xml
   per_feed: 8
-schedule: ''
+schedule: '*/45 * * * *'

@@ -3,14 +3,16 @@ title: DCA Bot
 floor: 08_crypto
 engine: marketdata
 mode: you-approve
-description: ''
+description: Dollar-cost averaging that buys more when the market is fearful and less
+  when it's greedy.
 origin:
   directory: hft.md/grok-bots
   author: Must_be_Ash
   grok_bot: https://x.ai/bot/AV8qLbETDkgCNT8C4HPAf
 source:
-  kind: yahoo
+  kind: hyperliquid
   symbols:
-  - SPY
-  range: 3mo
-schedule: ''
+  - BTC
+  interval: 1h
+  hours: 72
+schedule: '*/20 * * * *'

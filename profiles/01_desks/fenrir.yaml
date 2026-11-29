@@ -3,12 +3,12 @@ title: Fenrir
 floor: 01_desks
 engine: desk
 mode: paper
-description: ''
+description: Runs a paper-trading pit on NSE or NASDAQ with a live session room.
 origin:
   directory: hft.md/grok-bots
   author: shantanugoel
   grok_bot: https://x.ai/bot/FReKiR82_-lF359lhshpR
 source:
-  topic: daily desk brief
+  topic: Runs a paper-trading pit on NSE or NASDAQ with a live session room.
   facts: {}
-schedule: ''
+schedule: 30 13 * * 1-5

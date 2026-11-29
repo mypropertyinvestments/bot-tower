@@ -3,13 +3,14 @@ title: War Monitor
 floor: 04_prediction
 engine: predict
 mode: research
-description: ''
+description: Monitors news and X on war and election topics and shows the matching
+  prediction-market odds.
 origin:
   directory: hft.md/grok-bots
   author: kwstasl
   grok_bot: https://x.ai/bot/XygokK48OMsuZy29YRC7d
 source:
   kind: polymarket
-  search: ''
+  search: election
   limit: 5
-schedule: ''
+schedule: 0 */6 * * *

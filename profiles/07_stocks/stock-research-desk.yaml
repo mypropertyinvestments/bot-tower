@@ -3,16 +3,19 @@ title: Stock Research Desk
 floor: 07_stocks
 engine: filings
 mode: research
-description: ''
+description: Mid-to-long-term research desk that scores quality companies for a ~5-year
+  horizon. Research only.
 origin:
   directory: hft.md/grok-bots
   author: HassiOnTheMoon
   grok_bot: https://x.ai/bot/Ubba16JRWPSR3Qi1QAmU2
 source:
-  ciks: []
+  ciks:
+  - 0000018230
   forms:
   - 10-K
   - 10-Q
   - 8-K
   - '4'
-schedule: ''
+  symbol: CAT
+schedule: 0 21 * * 1-5

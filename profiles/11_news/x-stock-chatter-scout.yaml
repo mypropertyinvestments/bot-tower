@@ -3,13 +3,13 @@ title: X Stock Chatter Scout
 floor: 11_news
 engine: news
 mode: research
-description: ''
+description: Scans X twice a weekday for the stocks people are buzzing about, with
+  confirmed news vs rumour.
 origin:
   directory: hft.md/grok-bots
   author: zhouruijin
   grok_bot: https://x.ai/bot/5DzzCf1rJdUI4i_b4dgNg
 source:
-  feeds:
-  - https://www.federalreserve.gov/feeds/press_all.xml
+  feeds: https://cointelegraph.com/rss
   per_feed: 8
-schedule: ''
+schedule: '*/45 * * * *'

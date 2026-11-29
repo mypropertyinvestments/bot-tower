@@ -3,13 +3,14 @@ title: Max
 floor: 04_prediction
 engine: predict
 mode: research
-description: ''
+description: Scoreboard that tracks a Kalshi bot against a Polymarket bot and keeps
+  the contest honest.
 origin:
   directory: hft.md/grok-bots
   author: WorkWithJodi
   grok_bot: https://x.ai/bot/lKv-z0iBQb0hzYyrFf6_s
 source:
   kind: polymarket
-  search: ''
+  search: ai
   limit: 5
-schedule: ''
+schedule: 0 */6 * * *

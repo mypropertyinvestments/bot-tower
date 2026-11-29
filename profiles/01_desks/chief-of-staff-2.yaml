@@ -1,0 +1,16 @@
+name: chief-of-staff-2
+title: Chief of Staff
+floor: 01_desks
+engine: desk
+mode: you-approve
+description: Chief of Staff for a concentrated investor desk with a capital-preservation
+  gate before decisions.
+origin:
+  directory: hft.md/grok-bots
+  author: GMStash
+  grok_bot: https://x.ai/bot/CB5jWtH5syjPCb1Ccb5Ve
+source:
+  topic: Chief of Staff for a concentrated investor desk with a capital-preservation
+    gate before decisions.
+  facts: {}
+schedule: 30 13 * * 1-5

@@ -3,14 +3,15 @@ title: YieldHunter A2H
 floor: 08_crypto
 engine: marketdata
 mode: research
-description: ''
+description: Ranks stablecoin yields by risk. A research desk, not a wallet.
 origin:
   directory: hft.md/grok-bots
   author: ''
   grok_bot: https://x.ai/bot/WNM6of7FpZsKARFA2vsT_
 source:
-  kind: yahoo
+  kind: hyperliquid
   symbols:
-  - SPY
-  range: 3mo
-schedule: ''
+  - NEAR
+  interval: 1h
+  hours: 72
+schedule: '*/20 * * * *'

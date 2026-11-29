@@ -3,16 +3,18 @@ title: Co-Invest
 floor: 07_stocks
 engine: filings
 mode: research
-description: ''
+description: Market data helper.
 origin:
   directory: hft.md/grok-bots
   author: frank_liquid
   grok_bot: https://x.ai/bot/8JYQl4-LD9kj35nL04-Wv
 source:
-  ciks: []
+  ciks:
+  - 0001679788
   forms:
   - 10-K
   - 10-Q
   - 8-K
   - '4'
-schedule: ''
+  symbol: COIN
+schedule: 0 21 * * 1-5

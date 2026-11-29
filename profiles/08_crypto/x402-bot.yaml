@@ -3,14 +3,15 @@ title: x402 bot
 floor: 08_crypto
 engine: marketdata
 mode: you-approve
-description: ''
+description: Natural-language trading desk for Solana venues like Jupiter and Pump.
 origin:
   directory: hft.md/grok-bots
   author: 0rdlibrary
   grok_bot: https://x.ai/bot/_ICGTFLfhc98B8xzTLGzg
 source:
-  kind: yahoo
+  kind: hyperliquid
   symbols:
-  - SPY
-  range: 3mo
-schedule: ''
+  - SOL
+  interval: 1h
+  hours: 72
+schedule: '*/20 * * * *'

@@ -3,13 +3,14 @@ title: News Monitor
 floor: 11_news
 engine: news
 mode: research
-description: ''
+description: Read-only news and sentiment desk for a crypto and stock trading desk.
 origin:
   directory: hft.md/grok-bots
   author: Truth_En_Love
   grok_bot: https://x.ai/bot/1WjdSoLE--6RKGFf1uH3G
 source:
   feeds:
-  - https://www.federalreserve.gov/feeds/press_all.xml
+  - https://cointelegraph.com/rss
+  - https://www.coindesk.com/arc/outboundfeeds/rss/
   per_feed: 8
-schedule: ''
+schedule: '*/45 * * * *'

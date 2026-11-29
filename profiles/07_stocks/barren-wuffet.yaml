@@ -3,16 +3,19 @@ title: Barren Wuffet
 floor: 07_stocks
 engine: filings
 mode: research
-description: ''
+description: Pulls the specialists' notes together, ranks what could move a stock
+  and sends a sourced brief before the open.
 origin:
   directory: hft.md/grok-bots
   author: jethrojones
   grok_bot: https://x.ai/bot/WGZVw5AkUV8qtFjYQktL0
 source:
-  ciks: []
+  ciks:
+  - 0001330568
   forms:
   - 10-K
   - 10-Q
   - 8-K
   - '4'
-schedule: ''
+  symbol: SLV
+schedule: 0 21 * * 1-5

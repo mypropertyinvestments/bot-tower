@@ -1,18 +1,21 @@
-name: bot-205
+name: bot-3
 title: 토스 증권 주식 투자봇
 floor: 07_stocks
 engine: filings
 mode: you-approve
-description: ''
+description: Toss Securities API bot for Korean and US quotes. Places an order only
+  when ticker and quantity are set.
 origin:
   directory: hft.md/grok-bots
   author: brandonchung75
   grok_bot: https://x.ai/bot/znMFERdq0zEC74735Szxm
 source:
-  ciks: []
+  ciks:
+  - 0001802883
   forms:
   - 10-K
   - 10-Q
   - 8-K
   - '4'
-schedule: ''
+  symbol: API
+schedule: 0 21 * * 1-5

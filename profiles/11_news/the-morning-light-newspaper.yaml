@@ -3,13 +3,12 @@ title: The Morning Light (Newspaper)
 floor: 11_news
 engine: news
 mode: research
-description: ''
+description: 'A morning paper you can customise: news, social chatter and market insights.'
 origin:
   directory: hft.md/grok-bots
   author: ''
   grok_bot: https://x.ai/bot/O3Egi46yuoheU_7h1pSt-
 source:
-  feeds:
-  - https://www.federalreserve.gov/feeds/press_all.xml
+  feeds: https://feeds.a.dj.com/rss/RSSMarketsMain.xml
   per_feed: 8
-schedule: ''
+schedule: '*/45 * * * *'

@@ -1,0 +1,15 @@
+name: stock-ai-tools-scout
+title: Stock & AI-Tools Scout
+floor: 11_news
+engine: news
+mode: research
+description: 'Pre-market brief on stocks you hold or want: filings, insider and congressional
+  trades, contracts.'
+origin:
+  directory: hft.md/grok-bots
+  author: BurtTheAI
+  grok_bot: https://x.ai/bot/A_8nqumX2-thSW8WI089j
+source:
+  feeds: https://feeds.a.dj.com/rss/RSSMarketsMain.xml
+  per_feed: 8
+schedule: '*/45 * * * *'

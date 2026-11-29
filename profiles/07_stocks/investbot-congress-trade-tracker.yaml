@@ -3,16 +3,19 @@ title: 'InvestBot: Congress trade tracker'
 floor: 07_stocks
 engine: filings
 mode: research
-description: ''
+description: Tracks STOCK Act trade disclosures from members of Congress and summarises
+  notable trades.
 origin:
   directory: hft.md/grok-bots
   author: DadBodWorx
   grok_bot: https://x.ai/bot/DKEkPEy1Q-zkWlIbbOGwr
 source:
-  ciks: []
+  ciks:
+  - 0001065280
   forms:
   - 10-K
   - 10-Q
   - 8-K
   - '4'
-schedule: ''
+  symbol: NFLX
+schedule: 0 21 * * 1-5

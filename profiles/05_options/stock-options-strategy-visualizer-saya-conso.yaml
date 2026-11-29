@@ -3,7 +3,8 @@ title: Stock Options Strategy Visualizer (Saya Console)
 floor: 05_options
 engine: marketdata
 mode: research
-description: ''
+description: Pick a market view and it shows which options strategy fits and how it
+  pays off.
 origin:
   directory: hft.md/grok-bots
   author: SayaConsole
@@ -11,6 +12,7 @@ origin:
 source:
   kind: yahoo
   symbols:
-  - SPY
+  - PFE
   range: 3mo
-schedule: ''
+  option_intent: directional
+schedule: 45 14 * * 1-5

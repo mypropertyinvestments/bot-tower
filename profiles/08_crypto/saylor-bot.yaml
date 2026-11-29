@@ -3,14 +3,15 @@ title: Saylor Bot
 floor: 08_crypto
 engine: marketdata
 mode: research
-description: ''
+description: Bitcoin-first long-term strategy in the style of Michael Saylor.
 origin:
   directory: hft.md/grok-bots
   author: BitsOfJT
   grok_bot: https://x.ai/bot/wF9F3YpQa8AUbkky7T6Sr
 source:
-  kind: yahoo
+  kind: hyperliquid
   symbols:
-  - SPY
-  range: 3mo
-schedule: ''
+  - BTC
+  interval: 1h
+  hours: 72
+schedule: '*/20 * * * *'

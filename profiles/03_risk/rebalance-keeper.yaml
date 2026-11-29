@@ -3,18 +3,23 @@ title: Rebalance Keeper
 floor: 03_risk
 engine: riskgate
 mode: research
-description: ''
+description: Compares your holdings with your target allocation, flags drift and lays
+  out a DCA plan.
 origin:
   directory: hft.md/grok-bots
   author: TuracTheThinker
   grok_bot: https://x.ai/bot/wdkaFZSukxdUWzVoqscbX
 source:
-  spec:
-    name: pending-config
-    max_leverage: 1
-    stop_loss_pct: 5
-    win_rate_expect: 0.5
-    avg_win_pct: 2
-    avg_loss_pct: 2
-    backtest_days: 0
-schedule: ''
+  symbol: CVX
+  kind: yahoo
+  range: 3mo
+schedule: 15 21 * * 1-5
+spec:
+  name: Rebalance Keeper
+  max_leverage: 2
+  stop_loss_pct: 3
+  take_profit_pct: 6
+  win_rate_expect: 0.5
+  avg_win_pct: 2
+  avg_loss_pct: 2
+  backtest_days: 0

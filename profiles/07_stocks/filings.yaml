@@ -3,16 +3,19 @@ title: Filings
 floor: 07_stocks
 engine: filings
 mode: research
-description: ''
+description: 'Weekday diffs of new 10-Q, 10-K and 8-K filings on your watchlist: material
+  changes only, every claim linked.'
 origin:
   directory: hft.md/grok-bots
   author: jethrojones
   grok_bot: https://x.ai/bot/cIpI2VcBL3n_1x2e9fgub
 source:
-  ciks: []
+  ciks:
+  - 0000078003
   forms:
   - 10-K
   - 10-Q
   - 8-K
   - '4'
-schedule: ''
+  symbol: PFE
+schedule: 0 21 * * 1-5

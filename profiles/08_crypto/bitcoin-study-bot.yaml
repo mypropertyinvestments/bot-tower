@@ -3,14 +3,16 @@ title: Bitcoin Study Bot
 floor: 08_crypto
 engine: marketdata
 mode: research
-description: ''
+description: 'No-hype Bitcoin tutor: a 30-day path from UTXOs to consensus, a daily
+  fact and a Friday quiz.'
 origin:
   directory: hft.md/grok-bots
   author: V8Nemo
   grok_bot: https://x.ai/bot/ARSWHiJwzVBk1GD7wJub8
 source:
-  kind: yahoo
+  kind: hyperliquid
   symbols:
-  - SPY
-  range: 3mo
-schedule: ''
+  - BTC
+  interval: 1h
+  hours: 72
+schedule: '*/20 * * * *'

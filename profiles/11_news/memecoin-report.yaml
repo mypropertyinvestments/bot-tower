@@ -3,13 +3,13 @@ title: Memecoin Report
 floor: 11_news
 engine: news
 mode: research
-description: ''
+description: Memecoin trenches report from curated X lists of traders.
 origin:
   directory: hft.md/grok-bots
   author: captain__crunch
   grok_bot: https://x.ai/bot/KtMjZLEGpkN0K6XuLH2UJ
 source:
   feeds:
-  - https://www.federalreserve.gov/feeds/press_all.xml
+  - https://www.federalreserve.gov/feeds/press_monetary.xml
   per_feed: 8
-schedule: ''
+schedule: '*/45 * * * *'

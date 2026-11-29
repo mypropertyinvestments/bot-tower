@@ -3,16 +3,19 @@ title: Pelosi
 floor: 07_stocks
 engine: filings
 mode: research
-description: ''
+description: Messages you each weekday when a new congressional trade filing lands,
+  starting with Nancy Pelosi.
 origin:
   directory: hft.md/grok-bots
   author: amartins02
   grok_bot: https://x.ai/bot/sZvrsCSynGeSuBVA7lA2x
 source:
-  ciks: []
+  ciks:
+  - 0001045810
   forms:
   - 10-K
   - 10-Q
   - 8-K
   - '4'
-schedule: ''
+  symbol: NVDA
+schedule: 0 21 * * 1-5

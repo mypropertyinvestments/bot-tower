@@ -3,14 +3,14 @@ title: AI Bubble Watch
 floor: 10_macro
 engine: macro
 mode: research
-description: ''
+description: 'Watches the AI sector for bubble-top signs: GPU scarcity, capex, credit
+  and market stress.'
 origin:
   directory: hft.md/grok-bots
   author: EWTracker
   grok_bot: https://x.ai/bot/cC_VFk-HLw7adNdoDXpoA
 source:
   series:
-  - DGS10
-  - DGS2
-  - EFFR
-schedule: ''
+  - BAMLH0A0HYM2
+  - BAMLC0A0CM
+schedule: 0 12 * * 1-5

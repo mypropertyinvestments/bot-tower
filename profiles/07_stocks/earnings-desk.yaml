@@ -3,16 +3,17 @@ title: Earnings Desk
 floor: 07_stocks
 engine: filings
 mode: research
-description: ''
+description: Earnings tearsheets for a watchlist in Drive, with Monday checks of report
+  dates.
 origin:
   directory: hft.md/grok-bots
   author: SachivM99
   grok_bot: https://x.ai/bot/vEyqj8oJwHAb0NjdhWJSz
 source:
-  ciks: []
+  ciks:
+  - 0001018724
   forms:
-  - 10-K
-  - 10-Q
   - 8-K
-  - '4'
-schedule: ''
+  - 10-Q
+  symbol: AMZN
+schedule: 0 21 * * 1-5

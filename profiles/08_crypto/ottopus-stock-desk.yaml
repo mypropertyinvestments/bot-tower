@@ -3,14 +3,16 @@ title: Ottopus Stock Desk
 floor: 08_crypto
 engine: marketdata
 mode: you-approve
-description: ''
+description: Researches and trades tokenised stocks and tokens on BNB Chain through
+  Ottopus.
 origin:
   directory: hft.md/grok-bots
   author: rajkoshik
   grok_bot: https://x.ai/bot/nxdT1HdHFwJqnfWEQZDMv
 source:
-  kind: yahoo
+  kind: hyperliquid
   symbols:
-  - SPY
-  range: 3mo
-schedule: ''
+  - BNB
+  interval: 1h
+  hours: 72
+schedule: '*/20 * * * *'

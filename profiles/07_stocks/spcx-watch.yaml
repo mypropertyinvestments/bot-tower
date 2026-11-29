@@ -3,16 +3,19 @@ title: SPCX Watch
 floor: 07_stocks
 engine: filings
 mode: research
-description: ''
+description: 'Weekday pre-market brief on SpaceX (SPCX): filings, analyst targets,
+  Starlink licences and launches.'
 origin:
   directory: hft.md/grok-bots
   author: SPCX100T
   grok_bot: https://x.ai/bot/awNIyq3TPG4tSKBPqyvO7
 source:
-  ciks: []
+  ciks:
+  - 0001181412
   forms:
   - 10-K
   - 10-Q
   - 8-K
   - '4'
-schedule: ''
+  symbol: SPCX
+schedule: 0 21 * * 1-5

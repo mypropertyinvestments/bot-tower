@@ -3,13 +3,13 @@ title: Kalshi Bot
 floor: 04_prediction
 engine: predict
 mode: research
-description: ''
+description: Research assistant for Kalshi prediction markets.
 origin:
   directory: hft.md/grok-bots
   author: QuState
   grok_bot: https://x.ai/bot/Opkg9YD0R9Ck1n9NGaB2f
 source:
   kind: polymarket
-  search: ''
+  search: research assistant
   limit: 5
-schedule: ''
+schedule: 0 */6 * * *

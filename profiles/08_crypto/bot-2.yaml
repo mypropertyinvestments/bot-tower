@@ -1,0 +1,18 @@
+name: bot-2
+title: 每週公平分發代幣掃描
+floor: 08_crypto
+engine: marketdata
+mode: research
+description: 'Weekly scan of new fair-mint tokens: scores each 0 to 10 against past
+  breakouts, flags scam signals and emails a research report.'
+origin:
+  directory: hft.md/grok-bots
+  author: slowbtc
+  grok_bot: https://x.ai/bot/kO0E0KzOkpUnPJQLmzBFm
+source:
+  kind: hyperliquid
+  symbols:
+  - ATOM
+  interval: 1h
+  hours: 72
+schedule: '*/20 * * * *'

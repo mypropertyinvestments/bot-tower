@@ -3,13 +3,12 @@ title: News Bot
 floor: 11_news
 engine: news
 mode: research
-description: ''
+description: Weekday tech and markets news.
 origin:
   directory: hft.md/grok-bots
   author: DDuongTech
   grok_bot: https://x.ai/bot/q4oVF0beUcMxwVZzHz_Nl
 source:
-  feeds:
-  - https://www.federalreserve.gov/feeds/press_all.xml
+  feeds: https://feeds.a.dj.com/rss/RSSMarketsMain.xml
   per_feed: 8
-schedule: ''
+schedule: '*/45 * * * *'

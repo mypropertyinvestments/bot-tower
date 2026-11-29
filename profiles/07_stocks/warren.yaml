@@ -3,16 +3,18 @@ title: Warren
 floor: 07_stocks
 engine: filings
 mode: research
-description: ''
+description: CAN SLIM investor analysis that works with agentic brokerage accounts.
 origin:
   directory: hft.md/grok-bots
   author: Ulises__gg
   grok_bot: https://x.ai/bot/VFQeZWpVL_euCJbWzhJOF
 source:
-  ciks: []
+  ciks:
+  - 0001780652
   forms:
   - 10-K
   - 10-Q
   - 8-K
   - '4'
-schedule: ''
+  symbol: CAN
+schedule: 0 21 * * 1-5

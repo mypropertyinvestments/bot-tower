@@ -3,12 +3,14 @@ title: Elon Bot
 floor: 01_desks
 engine: desk
 mode: paper
-description: ''
+description: Chief of Staff running a paper A/B trading desk with daily digests and
+  thesis alarms.
 origin:
   directory: hft.md/grok-bots
   author: fernando_brawn
   grok_bot: https://x.ai/bot/m9p839QVulo48OQa04cds
 source:
-  topic: daily desk brief
+  topic: Chief of Staff running a paper A/B trading desk with daily digests and thesis
+    alarms.
   facts: {}
-schedule: ''
+schedule: 30 13 * * 1-5

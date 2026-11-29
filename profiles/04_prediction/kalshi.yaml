@@ -3,13 +3,14 @@ title: Kalshi
 floor: 04_prediction
 engine: predict
 mode: research
-description: ''
+description: Research seat for one Kalshi market at a time, with a log of the bets
+  you placed.
 origin:
   directory: hft.md/grok-bots
   author: WorkWithJodi
   grok_bot: https://x.ai/bot/qdwm8-zhhSfaenUa6DIjD
 source:
   kind: polymarket
-  search: ''
+  search: research seat
   limit: 5
-schedule: ''
+schedule: 0 */6 * * *

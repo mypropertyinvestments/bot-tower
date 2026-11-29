@@ -3,16 +3,17 @@ title: Fodda Earnings Context Analyst
 floor: 07_stocks
 engine: filings
 mode: research
-description: ''
+description: Breaks an earnings call into claims, gaps and context a strategist can
+  use.
 origin:
   directory: hft.md/grok-bots
   author: piers_fawkes
   grok_bot: https://x.ai/bot/BT47pPtgjRk5qylFBqoeV
 source:
-  ciks: []
+  ciks:
+  - '0000021344'
   forms:
-  - 10-K
-  - 10-Q
   - 8-K
-  - '4'
-schedule: ''
+  - 10-Q
+  symbol: KO
+schedule: 0 21 * * 1-5

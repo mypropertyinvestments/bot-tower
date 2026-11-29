@@ -3,17 +3,21 @@ title: Crypto Ablation Lab
 floor: 02_backtesting
 engine: backtest
 mode: research
-description: ''
+description: Free crypto backtester that adds one rule at a time, charts equity and
+  drawdown, and flags look-ahead bias.
 origin:
   directory: hft.md/grok-bots
   author: xiexin838
   grok_bot: https://x.ai/bot/lVFRArQ6QrJOsywhND0Uk
 source:
-  symbol: SPY
+  symbol: TSLA
   range: 1y
-  strategy:
-    type: sma_cross
-    params:
-    - 20
-    - 50
-schedule: ''
+schedule: 0 22 * * 0
+strategy:
+  type: sma_cross
+  params:
+  - 20
+  - 50
+costs:
+  fee: 0.00045
+  slippage: 0.0002

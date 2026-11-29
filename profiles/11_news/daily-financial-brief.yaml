@@ -3,13 +3,14 @@ title: Daily Financial Brief
 floor: 11_news
 engine: news
 mode: research
-description: ''
+description: Morning digest of your linked accounts, market and sector moves, and
+  the tech, energy and Fed news worth a minute.
 origin:
   directory: hft.md/grok-bots
   author: swetha_lochte
   grok_bot: https://x.ai/bot/s2YEW2exxqk-BhcWfGziz
 source:
   feeds:
-  - https://www.federalreserve.gov/feeds/press_all.xml
+  - https://www.federalreserve.gov/feeds/press_monetary.xml
   per_feed: 8
-schedule: ''
+schedule: '*/45 * * * *'

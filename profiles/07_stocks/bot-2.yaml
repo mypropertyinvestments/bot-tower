@@ -1,18 +1,21 @@
-name: bot-98
+name: bot-2
 title: 财报锦囊
 floor: 07_stocks
 engine: filings
 mode: research
-description: ''
+description: Reads the latest quarterly report for a US ticker against consensus and
+  guidance, in a 7-point Chinese summary.
 origin:
   directory: hft.md/grok-bots
   author: kaixinluo6268
   grok_bot: https://x.ai/bot/d48QaYERwvgtUmYsGlyz8
 source:
-  ciks: []
+  ciks:
+  - '0001543151'
   forms:
   - 10-K
   - 10-Q
   - 8-K
   - '4'
-schedule: ''
+  symbol: UBER
+schedule: 0 21 * * 1-5

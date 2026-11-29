@@ -3,13 +3,12 @@ title: X 投资情报助手
 floor: 11_news
 engine: news
 mode: research
-description: ''
+description: Tracks the investors you follow on X.
 origin:
   directory: hft.md/grok-bots
   author: qizhong_hu
   grok_bot: https://x.ai/bot/Jvm9xCsIY8CtTReKdytvk
 source:
-  feeds:
-  - https://www.federalreserve.gov/feeds/press_all.xml
+  feeds: https://www.federalreserve.gov/feeds/press_monetary.xml
   per_feed: 8
-schedule: ''
+schedule: '*/45 * * * *'

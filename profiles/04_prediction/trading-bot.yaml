@@ -3,13 +3,13 @@ title: Trading Bot
 floor: 04_prediction
 engine: predict
 mode: you-approve
-description: ''
+description: Builds and runs a Polymarket trading bot for you.
 origin:
   directory: hft.md/grok-bots
   author: eng_khairallah1
   grok_bot: https://x.ai/bot/VFHfRAamlF0bX2o2ySnym
 source:
   kind: polymarket
-  search: ''
+  search: builds runs
   limit: 5
-schedule: ''
+schedule: 0 */6 * * *

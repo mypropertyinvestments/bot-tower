@@ -3,16 +3,19 @@ title: Laggy8
 floor: 07_stocks
 engine: filings
 mode: you-approve
-description: ''
+description: Ranks the eight mega-cap tech stocks each month, picks the most hated
+  one for a capped sleeve, and only proposes the order for IBKR.
 origin:
   directory: hft.md/grok-bots
   author: SachivM99
   grok_bot: https://x.ai/bot/DJxhVgQKuBjt5Ty0Q4DaY
 source:
-  ciks: []
+  ciks:
+  - 0001381197
   forms:
   - 10-K
   - 10-Q
   - 8-K
   - '4'
-schedule: ''
+  symbol: IBKR
+schedule: 0 21 * * 1-5

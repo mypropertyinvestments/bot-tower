@@ -3,14 +3,13 @@ title: Fed + X Brief
 floor: 10_macro
 engine: macro
 mode: research
-description: ''
+description: Fed and markets morning brief.
 origin:
   directory: hft.md/grok-bots
   author: 0xashrk
   grok_bot: https://x.ai/bot/ojDgaVLzjbxpPV74VzQrM
 source:
   series:
-  - DGS10
-  - DGS2
+  - WALCL
   - EFFR
-schedule: ''
+schedule: 0 12 * * 1-5

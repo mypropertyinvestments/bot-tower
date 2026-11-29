@@ -8,6 +8,7 @@
 import os, sys, json, glob, yaml, importlib
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
+sys.path.insert(0, ROOT)
 sys.path.insert(0, os.path.join(ROOT, "core"))
 
 FLOORS = ["01_desks","02_backtesting","03_risk","04_prediction","05_options",

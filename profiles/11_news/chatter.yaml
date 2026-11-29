@@ -3,13 +3,14 @@ title: Chatter
 floor: 11_news
 engine: news
 mode: research
-description: ''
+description: 'X sentiment analyst for a research desk: flags watchlist tickers at
+  about three times normal morning chatter and separates fact from noise.'
 origin:
   directory: hft.md/grok-bots
   author: jethrojones
   grok_bot: https://x.ai/bot/nV4l4un3MRm7MmHdbbAVg
 source:
   feeds:
-  - https://www.federalreserve.gov/feeds/press_all.xml
+  - https://www.federalreserve.gov/feeds/press_monetary.xml
   per_feed: 8
-schedule: ''
+schedule: '*/45 * * * *'

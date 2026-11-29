@@ -1,20 +1,25 @@
 name: trading-journal
 title: Trading Journal
 floor: 03_risk
-engine: riskgate
+engine: journal
 mode: research
-description: ''
+description: 'Evidence-based trading journal and plan coach: log trades by chat, voice,
+  CSV or screenshot and get challenged.'
 origin:
   directory: hft.md/grok-bots
   author: hooeem
   grok_bot: https://x.ai/bot/6rORf8SNvR8Sl1hl3THjO
 source:
-  spec:
-    name: pending-config
-    max_leverage: 1
-    stop_loss_pct: 5
-    win_rate_expect: 0.5
-    avg_win_pct: 2
-    avg_loss_pct: 2
-    backtest_days: 0
-schedule: ''
+  symbol: CSV
+  kind: yahoo
+  range: 3mo
+schedule: 15 21 * * 1-5
+spec:
+  name: Trading Journal
+  max_leverage: 2
+  stop_loss_pct: 3
+  take_profit_pct: 6
+  win_rate_expect: 0.5
+  avg_win_pct: 2
+  avg_loss_pct: 2
+  backtest_days: 0

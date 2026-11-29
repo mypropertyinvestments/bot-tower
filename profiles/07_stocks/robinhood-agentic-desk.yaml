@@ -3,16 +3,19 @@ title: Robinhood Agentic Desk
 floor: 07_stocks
 engine: filings
 mode: you-approve
-description: ''
+description: 'Risk-first Robinhood desk: sets limits, watches symbols and drafts orders
+  for line-by-line approval.'
 origin:
   directory: hft.md/grok-bots
   author: TheFirstPierre
   grok_bot: https://x.ai/bot/_IfsM7j6azkC8f1bkwocM
 source:
-  ciks: []
+  ciks:
+  - 0001341439
   forms:
   - 10-K
   - 10-Q
   - 8-K
   - '4'
-schedule: ''
+  symbol: ORCL
+schedule: 0 21 * * 1-5

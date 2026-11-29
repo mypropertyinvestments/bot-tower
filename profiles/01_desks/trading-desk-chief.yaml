@@ -3,12 +3,14 @@ title: Trading Desk Chief
 floor: 01_desks
 engine: desk
 mode: you-approve
-description: ''
+description: Runs a small agentic brokerage desk that compounds a funded account with
+  long stock positions.
 origin:
   directory: hft.md/grok-bots
   author: fullforcetrades
   grok_bot: https://x.ai/bot/hwk-dYnLyyC_WDFDzNc8a
 source:
-  topic: daily desk brief
+  topic: Runs a small agentic brokerage desk that compounds a funded account with
+    long stock positions.
   facts: {}
-schedule: ''
+schedule: 30 13 * * 1-5

@@ -3,13 +3,12 @@ title: X Financial Scanner
 floor: 11_news
 engine: news
 mode: research
-description: ''
+description: Read-only X markets desk.
 origin:
   directory: hft.md/grok-bots
   author: DennisW_15
   grok_bot: https://x.ai/bot/e3jmMweGAwbD4JlUCzHXy
 source:
-  feeds:
-  - https://www.federalreserve.gov/feeds/press_all.xml
+  feeds: https://cointelegraph.com/rss
   per_feed: 8
-schedule: ''
+schedule: '*/45 * * * *'

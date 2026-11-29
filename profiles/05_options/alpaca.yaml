@@ -3,7 +3,7 @@ title: Alpaca
 floor: 05_options
 engine: marketdata
 mode: paper
-description: ''
+description: Paper-first co-pilot for options and stocks on Alpaca.
 origin:
   directory: hft.md/grok-bots
   author: swartzendruber
@@ -11,6 +11,7 @@ origin:
 source:
   kind: yahoo
   symbols:
-  - SPY
+  - RIVN
   range: 3mo
-schedule: ''
+  option_intent: directional
+schedule: 45 14 * * 1-5

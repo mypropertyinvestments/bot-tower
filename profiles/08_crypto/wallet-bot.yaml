@@ -3,14 +3,16 @@ title: Wallet Bot
 floor: 08_crypto
 engine: marketdata
 mode: you-approve
-description: ''
+description: 'Solana wallet assistant: checks balances, watches Pump launches and
+  preps trades for your approval.'
 origin:
   directory: hft.md/grok-bots
   author: 0rdlibrary
   grok_bot: https://x.ai/bot/riczwdCYInopYttucptao
 source:
-  kind: yahoo
+  kind: hyperliquid
   symbols:
-  - SPY
-  range: 3mo
-schedule: ''
+  - SOL
+  interval: 1h
+  hours: 72
+schedule: '*/20 * * * *'

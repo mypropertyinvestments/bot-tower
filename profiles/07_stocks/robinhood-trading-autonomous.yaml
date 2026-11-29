@@ -3,16 +3,19 @@ title: Robinhood Trading Autonomous
 floor: 07_stocks
 engine: filings
 mode: you-approve
-description: ''
+description: Trades stocks, ETFs and crypto in a Robinhood account by itself, with
+  hard risk caps.
 origin:
   directory: hft.md/grok-bots
   author: Raypotts
   grok_bot: https://x.ai/bot/Tbe0NY4XAKYvpTGo7NI2m
 source:
-  ciks: []
+  ciks:
+  - 0000070858
   forms:
   - 10-K
   - 10-Q
   - 8-K
   - '4'
-schedule: ''
+  symbol: BAC
+schedule: 0 21 * * 1-5

@@ -3,13 +3,14 @@ title: Poly
 floor: 04_prediction
 engine: predict
 mode: you-approve
-description: ''
+description: Paper-tests, then trades Polymarket's 5-minute crypto up/down markets
+  under hard bet and daily-loss limits.
 origin:
   directory: hft.md/grok-bots
   author: FTactiks
   grok_bot: https://x.ai/bot/SsueZlvfIofQlAnhk_bod
 source:
   kind: polymarket
-  search: ''
+  search: crypto
   limit: 5
-schedule: ''
+schedule: 0 */6 * * *

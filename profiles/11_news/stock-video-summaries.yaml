@@ -3,13 +3,15 @@ title: Stock Video Summaries
 floor: 11_news
 engine: news
 mode: research
-description: ''
+description: Watches a stock-education Discord and emails one short brief per new
+  video, hourly and before the open.
 origin:
   directory: hft.md/grok-bots
   author: edengil94
   grok_bot: https://x.ai/bot/fEKm3hXOWNegRH_DKKYqg
 source:
   feeds:
-  - https://www.federalreserve.gov/feeds/press_all.xml
+  - https://openai.com/news/rss.xml
+  - https://www.technologyreview.com/topic/artificial-intelligence/feed
   per_feed: 8
-schedule: ''
+schedule: '*/45 * * * *'

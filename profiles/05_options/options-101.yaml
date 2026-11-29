@@ -3,7 +3,8 @@ title: Options 101
 floor: 05_options
 engine: marketdata
 mode: research
-description: ''
+description: 'Learn options from zero: one short lesson a day and a quiz on the last
+  one.'
 origin:
   directory: hft.md/grok-bots
   author: HowieMcMahan
@@ -11,6 +12,7 @@ origin:
 source:
   kind: yahoo
   symbols:
-  - SPY
+  - PEP
   range: 3mo
-schedule: ''
+  option_intent: directional
+schedule: 45 14 * * 1-5

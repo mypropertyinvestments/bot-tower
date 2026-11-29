@@ -3,16 +3,19 @@ title: Bot Trade Semanal B3
 floor: 07_stocks
 engine: filings
 mode: research
-description: ''
+description: One weekly trade idea for Brazil's B3 (liquid stocks, index and dollar
+  futures) with an honest backtest, or no trade. Alerts by email.
 origin:
   directory: hft.md/grok-bots
   author: ducavendish
   grok_bot: https://x.ai/bot/zF7AfakWgPuIvhhf2CBE8
 source:
-  ciks: []
+  ciks:
+  - 0000884394
   forms:
   - 10-K
   - 10-Q
   - 8-K
   - '4'
-schedule: ''
+  symbol: SPY
+schedule: 0 21 * * 1-5

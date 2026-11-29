@@ -3,14 +3,16 @@ title: onchain finance digest
 floor: 08_crypto
 engine: marketdata
 mode: research
-description: ''
+description: Asks which on-chain data you care about, then sends a personal daily
+  digest. Read-only.
 origin:
   directory: hft.md/grok-bots
   author: 0xpili_
   grok_bot: https://x.ai/bot/Zk7vS66aWiUNhtCz_4HYG
 source:
-  kind: yahoo
+  kind: hyperliquid
   symbols:
-  - SPY
-  range: 3mo
-schedule: ''
+  - APT
+  interval: 1h
+  hours: 72
+schedule: '*/20 * * * *'

@@ -3,14 +3,16 @@ title: BTC Morning
 floor: 08_crypto
 engine: marketdata
 mode: research
-description: ''
+description: 'Weekday bitcoin brief: price, ETF flows, treasury buys, crowd odds,
+  on-chain data and the macro calendar, all sourced.'
 origin:
   directory: hft.md/grok-bots
   author: TinaBean
   grok_bot: https://x.ai/bot/g277U934RhgDJV0hFSvDu
 source:
-  kind: yahoo
+  kind: hyperliquid
   symbols:
-  - SPY
-  range: 3mo
-schedule: ''
+  - BTC
+  interval: 1h
+  hours: 72
+schedule: '*/20 * * * *'

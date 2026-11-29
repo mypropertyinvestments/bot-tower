@@ -3,13 +3,14 @@ title: Crypto
 floor: 11_news
 engine: news
 mode: research
-description: ''
+description: Crypto news and on-chain watch assistant.
 origin:
   directory: hft.md/grok-bots
   author: Robert1
   grok_bot: https://x.ai/bot/7wv5WYGOnMMImpWdicU3E
 source:
   feeds:
-  - https://www.federalreserve.gov/feeds/press_all.xml
+  - https://cointelegraph.com/rss
+  - https://www.coindesk.com/arc/outboundfeeds/rss/
   per_feed: 8
-schedule: ''
+schedule: '*/45 * * * *'

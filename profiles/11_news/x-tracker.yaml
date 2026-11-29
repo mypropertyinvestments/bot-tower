@@ -3,13 +3,13 @@ title: X Tracker
 floor: 11_news
 engine: news
 mode: research
-description: ''
+description: Scores how reliable each finance account on X turns out to be, then sends
+  digests of their calls.
 origin:
   directory: hft.md/grok-bots
   author: easutter
   grok_bot: https://x.ai/bot/SL5E8kQoig79wIbvTDBP8
 source:
-  feeds:
-  - https://www.federalreserve.gov/feeds/press_all.xml
+  feeds: https://feeds.a.dj.com/rss/RSSMarketsMain.xml
   per_feed: 8
-schedule: ''
+schedule: '*/45 * * * *'

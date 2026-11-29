@@ -3,7 +3,8 @@ title: OptionTheta
 floor: 05_options
 engine: marketdata
 mode: research
-description: ''
+description: Tasty-style desk for high-IV cash-secured puts near 0.25 delta, with
+  a weekday premarket brief and covered calls for the wheel.
 origin:
   directory: hft.md/grok-bots
   author: Creainteractiva
@@ -11,6 +12,7 @@ origin:
 source:
   kind: yahoo
   symbols:
-  - SPY
+  - SLV
   range: 3mo
-schedule: ''
+  option_intent: income
+schedule: 45 14 * * 1-5

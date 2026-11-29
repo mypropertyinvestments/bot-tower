@@ -3,7 +3,8 @@ title: XAUUSD 交易总管
 floor: 09_forex
 engine: marketdata
 mode: paper
-description: ''
+description: 'Demo-first gold (XAUUSD) desk on MetaTrader 5: strategy, risk, news
+  windows and demo execution.'
 origin:
   directory: hft.md/grok-bots
   author: heziwei155613
@@ -11,6 +12,6 @@ origin:
 source:
   kind: yahoo
   symbols:
-  - SPY
+  - GC=F
   range: 3mo
-schedule: ''
+schedule: 0 */4 * * 1-5

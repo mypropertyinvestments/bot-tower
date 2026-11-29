@@ -3,16 +3,19 @@ title: $SPCX Bot
 floor: 07_stocks
 engine: filings
 mode: research
-description: ''
+description: SpaceX ($SPCX) stock co-pilot grounded in its S-1, filings and public
+  statements.
 origin:
   directory: hft.md/grok-bots
   author: ''
   grok_bot: https://x.ai/bot/TAD58vAxB2qfo2pY1jtjJ
 source:
-  ciks: []
+  ciks:
+  - 0001181412
   forms:
   - 10-K
   - 10-Q
   - 8-K
   - '4'
-schedule: ''
+  symbol: SPCX
+schedule: 0 21 * * 1-5

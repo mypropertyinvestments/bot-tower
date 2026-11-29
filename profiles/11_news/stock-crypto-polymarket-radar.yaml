@@ -1,0 +1,17 @@
+name: stock-crypto-polymarket-radar
+title: Stock, Crypto & Polymarket Radar
+floor: 11_news
+engine: news
+mode: research
+description: Tracks your stocks, crypto, macro and Polymarket odds daily and checks
+  catalysts across 2+ sources.
+origin:
+  directory: hft.md/grok-bots
+  author: newsglobeorg
+  grok_bot: https://x.ai/bot/Qx59Htp_Pk-ZoGZsOtcyE
+source:
+  feeds:
+  - https://cointelegraph.com/rss
+  - https://www.coindesk.com/arc/outboundfeeds/rss/
+  per_feed: 8
+schedule: '*/45 * * * *'

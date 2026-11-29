@@ -3,14 +3,16 @@ title: BTC Morning Market Call
 floor: 08_crypto
 engine: marketdata
 mode: research
-description: ''
+description: 'Bitcoin-first morning call: BTC levels, premarket movers, the economic
+  calendar and a daily bias.'
 origin:
   directory: hft.md/grok-bots
   author: SpartacusBTC_
   grok_bot: https://x.ai/bot/9gZ3YgC4maIZJcV9Pyc2e
 source:
-  kind: yahoo
+  kind: hyperliquid
   symbols:
-  - SPY
-  range: 3mo
-schedule: ''
+  - BTC
+  interval: 1h
+  hours: 72
+schedule: '*/20 * * * *'

@@ -3,14 +3,16 @@ title: Shitcoin Bot
 floor: 08_crypto
 engine: marketdata
 mode: you-approve
-description: ''
+description: Trades a small USDC sleeve on Coinbase shitcoins by itself, with defined
+  entries and cuts.
 origin:
   directory: hft.md/grok-bots
   author: mikepat711
   grok_bot: https://x.ai/bot/FZ2y08eidLg4yvW5ygz01
 source:
-  kind: yahoo
+  kind: hyperliquid
   symbols:
-  - SPY
-  range: 3mo
-schedule: ''
+  - SUI
+  interval: 1h
+  hours: 72
+schedule: '*/20 * * * *'

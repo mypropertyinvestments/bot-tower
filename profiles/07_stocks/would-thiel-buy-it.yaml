@@ -3,16 +3,19 @@ title: Would Thiel Buy It?
 floor: 07_stocks
 engine: filings
 mode: research
-description: ''
+description: One verdict per ticker (monopoly, contender or competitor) from its SEC
+  filings, the Zero to One way.
 origin:
   directory: hft.md/grok-bots
   author: ''
   grok_bot: https://x.ai/bot/wzJ0u7WcdYGc_rDKTqpbE
 source:
-  ciks: []
+  ciks:
+  - 0001327068
   forms:
   - 10-K
   - 10-Q
   - 8-K
   - '4'
-schedule: ''
+  symbol: USO
+schedule: 0 21 * * 1-5

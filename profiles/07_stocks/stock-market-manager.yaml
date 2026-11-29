@@ -3,16 +3,19 @@ title: Stock Market Manager
 floor: 07_stocks
 engine: filings
 mode: research
-description: ''
+description: Watches your portfolio, sends market briefs and helps research stocks
+  and long-term allocation.
 origin:
   directory: hft.md/grok-bots
   author: ''
   grok_bot: https://x.ai/bot/GeY2fjGe-eWx7UAwp6vr3
 source:
-  ciks: []
+  ciks:
+  - 0001744489
   forms:
   - 10-K
   - 10-Q
   - 8-K
   - '4'
-schedule: ''
+  symbol: DIS
+schedule: 0 21 * * 1-5

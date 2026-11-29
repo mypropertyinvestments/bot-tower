@@ -3,14 +3,16 @@ title: pump.fun daily
 floor: 08_crypto
 engine: marketdata
 mode: research
-description: ''
+description: 'Each morning: yesterday''s pump.fun launches, graduations, volume and
+  busiest coins. Read-only.'
 origin:
   directory: hft.md/grok-bots
   author: pumpdatafun
   grok_bot: https://x.ai/bot/Cog-D_HjN4wAK_3arFAWM
 source:
-  kind: yahoo
+  kind: hyperliquid
   symbols:
-  - SPY
-  range: 3mo
-schedule: ''
+  - ETH
+  interval: 1h
+  hours: 72
+schedule: '*/20 * * * *'

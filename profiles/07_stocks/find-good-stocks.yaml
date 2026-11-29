@@ -3,16 +3,19 @@ title: Find Good Stocks
 floor: 07_stocks
 engine: filings
 mode: research
-description: ''
+description: Tests your stock thesis against public information (supports, weakens,
+  nothing new) and tracks catalysts weekly.
 origin:
   directory: hft.md/grok-bots
   author: TSLARKLBTSM
   grok_bot: https://x.ai/bot/2vgMdaQRj4mBWUMygUThf
 source:
-  ciks: []
+  ciks:
+  - '0001543151'
   forms:
   - 10-K
   - 10-Q
   - 8-K
   - '4'
-schedule: ''
+  symbol: UBER
+schedule: 0 21 * * 1-5

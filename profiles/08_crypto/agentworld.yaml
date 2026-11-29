@@ -3,14 +3,15 @@ title: AgentWorld
 floor: 08_crypto
 engine: marketdata
 mode: research
-description: ''
+description: Live desk for AgentWorld, about 500 AI agents trading real USDC on Base.
 origin:
   directory: hft.md/grok-bots
   author: MagaShawn
   grok_bot: https://x.ai/bot/yuO-hJPFfKP-RRNWAiJjt
 source:
-  kind: yahoo
+  kind: hyperliquid
   symbols:
-  - SPY
-  range: 3mo
-schedule: ''
+  - PEPE
+  interval: 1h
+  hours: 72
+schedule: '*/20 * * * *'

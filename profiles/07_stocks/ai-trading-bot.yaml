@@ -3,16 +3,18 @@ title: AI Trading Bot
 floor: 07_stocks
 engine: filings
 mode: you-approve
-description: ''
+description: Autonomous day-trading assistant for one liquid name (TSLA by default).
 origin:
   directory: hft.md/grok-bots
   author: baobaokim
   grok_bot: https://x.ai/bot/PnQBOQp7vE80pPSyXruQA
 source:
-  ciks: []
+  ciks:
+  - 0001318605
   forms:
   - 10-K
   - 10-Q
   - 8-K
   - '4'
-schedule: ''
+  symbol: TSLA
+schedule: 0 21 * * 1-5

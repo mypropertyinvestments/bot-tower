@@ -3,16 +3,18 @@ title: Dip Desk
 floor: 07_stocks
 engine: filings
 mode: you-approve
-description: ''
+description: Buys quality dips during selloffs, with a stop on every position.
 origin:
   directory: hft.md/grok-bots
   author: madmenai
   grok_bot: https://x.ai/bot/znMhELyX6iLWbmiIsZqtM
 source:
-  ciks: []
+  ciks:
+  - '0001652044'
   forms:
   - 10-K
   - 10-Q
   - 8-K
   - '4'
-schedule: ''
+  symbol: GOOGL
+schedule: 0 21 * * 1-5

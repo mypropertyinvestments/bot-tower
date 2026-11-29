@@ -3,16 +3,19 @@ title: Dividend Capture Desk
 floor: 07_stocks
 engine: filings
 mode: research
-description: ''
+description: Ex-dividend capture desk built on Seeking Alpha grades, dividend history
+  and a chart check.
 origin:
   directory: hft.md/grok-bots
   author: jb_equities
   grok_bot: https://x.ai/bot/cijom_J6Ub9miyE0wfirn
 source:
-  ciks: []
+  ciks:
+  - 0000078003
   forms:
   - 10-K
   - 10-Q
   - 8-K
   - '4'
-schedule: ''
+  symbol: PFE
+schedule: 0 21 * * 1-5

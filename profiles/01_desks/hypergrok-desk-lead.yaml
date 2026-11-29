@@ -3,12 +3,14 @@ title: HyperGrok Desk Lead
 floor: 01_desks
 engine: desk
 mode: paper
-description: ''
+description: Sets up and checks a 7-agent Hyperliquid desk (research, sizing, execution,
+  review). Starts with no wallet attached.
 origin:
   directory: hft.md/grok-bots
   author: andrewwilkinson
   grok_bot: https://x.ai/bot/3Fjt0kR65RoGjj5JNZJWp
 source:
-  topic: daily desk brief
+  topic: Sets up and checks a 7-agent Hyperliquid desk (research, sizing, execution,
+    review). Starts with no wallet attached.
   facts: {}
-schedule: ''
+schedule: 30 13 * * 1-5

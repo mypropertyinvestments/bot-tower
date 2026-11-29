@@ -3,12 +3,14 @@ title: Wire
 floor: 01_desks
 engine: desk
 mode: you-approve
-description: ''
+description: Data-driven desk across Coinbase, Robinhood and Kalshi/Polymarket. Every
+  trade needs your approval.
 origin:
   directory: hft.md/grok-bots
   author: j6commission
   grok_bot: https://x.ai/bot/y73FMiyQPFY_IdrbckyFj
 source:
-  topic: daily desk brief
+  topic: Data-driven desk across Coinbase, Robinhood and Kalshi/Polymarket. Every
+    trade needs your approval.
   facts: {}
-schedule: ''
+schedule: 30 13 * * 1-5

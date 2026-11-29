@@ -3,7 +3,8 @@ title: Options Desk Chief
 floor: 05_options
 engine: marketdata
 mode: you-approve
-description: ''
+description: Every weekday it runs ideas through futures, volatility, earnings and
+  risk checks, then hands you complete trades.
 origin:
   directory: hft.md/grok-bots
   author: martin_pestak
@@ -11,6 +12,7 @@ origin:
 source:
   kind: yahoo
   symbols:
-  - SPY
+  - SOFI
   range: 3mo
-schedule: ''
+  option_intent: directional
+schedule: 45 14 * * 1-5

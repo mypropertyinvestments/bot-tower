@@ -3,12 +3,14 @@ title: PTJ Playbook
 floor: 01_desks
 engine: desk
 mode: paper
-description: ''
+description: 'Runs Paul Tudor Jones''s process on a paper book: macro finds the imbalance,
+  tape confirms, risk can veto.'
 origin:
   directory: hft.md/grok-bots
   author: carm1nee
   grok_bot: https://x.ai/bot/wEnNQIjLgh0PzSB8Od8ym
 source:
-  topic: daily desk brief
+  topic: 'Runs Paul Tudor Jones''s process on a paper book: macro finds the imbalance,
+    tape confirms, risk can veto.'
   facts: {}
-schedule: ''
+schedule: 30 13 * * 1-5

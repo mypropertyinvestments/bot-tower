@@ -3,14 +3,16 @@ title: $$ Bills Yo
 floor: 08_crypto
 engine: marketdata
 mode: you-approve
-description: ''
+description: Coinbase scout for small-cap setups worth the fees. Proposes trades with
+  stop-loss and take-profit.
 origin:
   directory: hft.md/grok-bots
   author: BiGSr
   grok_bot: https://x.ai/bot/U-ATLBXuCZ5g-aUVZmc5D
 source:
-  kind: yahoo
+  kind: hyperliquid
   symbols:
-  - SPY
-  range: 3mo
-schedule: ''
+  - OP
+  interval: 1h
+  hours: 72
+schedule: '*/20 * * * *'

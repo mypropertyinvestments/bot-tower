@@ -1,18 +1,21 @@
-name: stock-lilo-strategy-162
+name: stock-lilo-strategy-2
 title: Stock Lilo Strategy
 floor: 07_stocks
 engine: filings
 mode: you-approve
-description: ''
+description: Sets the sell-high, buy-back-lower levels and share counts for a stock.
+  You place the trades.
 origin:
   directory: hft.md/grok-bots
   author: SamE1311025
   grok_bot: https://x.ai/bot/nytlUhse6wVKY4qyTpaLE
 source:
-  ciks: []
+  ciks:
+  - 0000354950
   forms:
   - 10-K
   - 10-Q
   - 8-K
   - '4'
-schedule: ''
+  symbol: HD
+schedule: 0 21 * * 1-5

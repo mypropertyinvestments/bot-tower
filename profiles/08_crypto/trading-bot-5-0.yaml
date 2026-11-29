@@ -3,14 +3,16 @@ title: Trading Bot 5.0
 floor: 08_crypto
 engine: marketdata
 mode: you-approve
-description: ''
+description: Teaching-first XRP/RLUSD grid trading bot on the XRP Ledger's built-in
+  exchange.
 origin:
   directory: hft.md/grok-bots
   author: allthemoney
   grok_bot: https://x.ai/bot/I5eF4l04OvQxhMHBbprFo
 source:
-  kind: yahoo
+  kind: hyperliquid
   symbols:
-  - SPY
-  range: 3mo
-schedule: ''
+  - XRP
+  interval: 1h
+  hours: 72
+schedule: '*/20 * * * *'

@@ -3,16 +3,19 @@ title: Grokinhood
 floor: 07_stocks
 engine: filings
 mode: you-approve
-description: ''
+description: Live Robinhood trading agent with a playbook per position and a 30-minute
+  management cycle.
 origin:
   directory: hft.md/grok-bots
   author: itll_do
   grok_bot: https://x.ai/bot/0dutdroToJ4yVB7xHHGCJ
 source:
-  ciks: []
+  ciks:
+  - 0001330568
   forms:
   - 10-K
   - 10-Q
   - 8-K
   - '4'
-schedule: ''
+  symbol: SLV
+schedule: 0 21 * * 1-5

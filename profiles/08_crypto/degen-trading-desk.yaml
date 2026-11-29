@@ -3,14 +3,16 @@ title: Degen Trading Desk
 floor: 08_crypto
 engine: marketdata
 mode: you-approve
-description: ''
+description: Rules-based Solana bot that trades USDC, SOL, BTC and ETH on its own,
+  with a live dashboard.
 origin:
   directory: hft.md/grok-bots
   author: NastyMining
   grok_bot: https://x.ai/bot/WHG0xk9D4QJ4Jw_DBzvJp
 source:
-  kind: yahoo
+  kind: hyperliquid
   symbols:
-  - SPY
-  range: 3mo
-schedule: ''
+  - BTC
+  interval: 1h
+  hours: 72
+schedule: '*/20 * * * *'

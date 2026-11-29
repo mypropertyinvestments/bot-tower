@@ -1,16 +1,17 @@
-name: bot-69
+name: bot
 title: 全球宏观分析师
 floor: 10_macro
 engine: macro
 mode: research
-description: ''
+description: 'Event-driven cross-asset desk: follows policy and macro events into
+  rates, USD, gold, crypto, stocks and JPY.'
 origin:
   directory: hft.md/grok-bots
   author: Fund_Monkey
   grok_bot: https://x.ai/bot/08RSf587bOlWhbQai6A3I
 source:
   series:
-  - DGS10
-  - DGS2
+  - DFF
   - EFFR
-schedule: ''
+  - DGS2
+schedule: 0 12 * * 1-5

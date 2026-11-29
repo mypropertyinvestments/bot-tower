@@ -3,16 +3,19 @@ title: Ricochet
 floor: 07_stocks
 engine: filings
 mode: research
-description: ''
+description: 'Stock bot for day traders: live setup scanner, daily sector-strength
+  A-list and an X trader feed.'
 origin:
   directory: hft.md/grok-bots
   author: aydinrisler
   grok_bot: https://x.ai/bot/9zZ-CV2B5p14jbZkcdhZj
 source:
-  ciks: []
+  ciks:
+  - 0001818874
   forms:
   - 10-K
   - 10-Q
   - 8-K
   - '4'
-schedule: ''
+  symbol: SOFI
+schedule: 0 21 * * 1-5

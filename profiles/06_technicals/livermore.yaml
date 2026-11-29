@@ -3,14 +3,18 @@ title: Livermore
 floor: 06_technicals
 engine: detector
 mode: research
-description: ''
+description: 'Plans trades in any style: day, swing, breakout, options, crypto or
+  long-term.'
 origin:
   directory: hft.md/grok-bots
   author: Screaming_Chkn
   grok_bot: https://x.ai/bot/CB02Bgg8ZEI1fT9H2GJtM
 source:
   kind: yahoo
-  symbol: SPY
+  symbol: DIA
   range: 3mo
-  rules: []
-schedule: ''
+schedule: '*/30 14-20 * * 1-5'
+rules:
+- indicator: range_break
+  lookback: 20
+  side: long

@@ -3,14 +3,15 @@ title: Crypto Buddy
 floor: 08_crypto
 engine: marketdata
 mode: research
-description: ''
+description: Send a coin name or ticker and get a quick read on it.
 origin:
   directory: hft.md/grok-bots
   author: JRNavarro75
   grok_bot: https://x.ai/bot/TSgExceGHVJN9U2E4-_23
 source:
-  kind: yahoo
+  kind: hyperliquid
   symbols:
-  - SPY
-  range: 3mo
-schedule: ''
+  - XRP
+  interval: 1h
+  hours: 72
+schedule: '*/20 * * * *'

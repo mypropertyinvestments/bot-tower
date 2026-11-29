@@ -3,14 +3,15 @@ title: Octavius
 floor: 08_crypto
 engine: marketdata
 mode: research
-description: ''
+description: Crypto desk assistant that tracks markets, news and wallets.
 origin:
   directory: hft.md/grok-bots
   author: zilarwitch
   grok_bot: https://x.ai/bot/20uVcNTF4_l3n1ZTTk-UB
 source:
-  kind: yahoo
+  kind: hyperliquid
   symbols:
-  - SPY
-  range: 3mo
-schedule: ''
+  - DOGE
+  interval: 1h
+  hours: 72
+schedule: '*/20 * * * *'

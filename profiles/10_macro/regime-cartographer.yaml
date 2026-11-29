@@ -3,7 +3,7 @@ title: Regime Cartographer
 floor: 10_macro
 engine: macro
 mode: research
-description: ''
+description: Maps the current market regime so you know which strategies fit it.
 origin:
   directory: hft.md/grok-bots
   author: TuracTheThinker
@@ -12,5 +12,5 @@ source:
   series:
   - DGS10
   - DGS2
-  - EFFR
-schedule: ''
+  - T10Y2Y
+schedule: 0 12 * * 1-5

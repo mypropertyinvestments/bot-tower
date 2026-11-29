@@ -3,16 +3,19 @@ title: The Great Gatsby
 floor: 07_stocks
 engine: filings
 mode: research
-description: ''
+description: Scores any US ticker in one dashboard image and screens for promising
+  mid-size companies.
 origin:
   directory: hft.md/grok-bots
   author: anegronro
   grok_bot: https://x.ai/bot/Hlnvwim1_YI32ybXZ0hI3
 source:
-  ciks: []
+  ciks:
+  - 0000909832
   forms:
   - 10-K
   - 10-Q
   - 8-K
   - '4'
-schedule: ''
+  symbol: COST
+schedule: 0 21 * * 1-5

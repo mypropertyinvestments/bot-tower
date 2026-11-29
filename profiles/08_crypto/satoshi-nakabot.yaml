@@ -3,14 +3,16 @@ title: Satoshi Nakabot
 floor: 08_crypto
 engine: marketdata
 mode: research
-description: ''
+description: Explains crypto without hype and gives a sourced scam score for any coin
+  or link.
 origin:
   directory: hft.md/grok-bots
   author: Ortix008
   grok_bot: https://x.ai/bot/3NV-Ru942qrmKg25DDF_K
 source:
-  kind: yahoo
+  kind: hyperliquid
   symbols:
-  - SPY
-  range: 3mo
-schedule: ''
+  - LINK
+  interval: 1h
+  hours: 72
+schedule: '*/20 * * * *'

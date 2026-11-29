@@ -3,13 +3,13 @@ title: Market Research
 floor: 11_news
 engine: news
 mode: research
-description: ''
+description: Reads your X feed, public wires and primary sources for your watchlist
+  and writes source-graded market notes. Research only.
 origin:
   directory: hft.md/grok-bots
   author: Capital
   grok_bot: https://x.ai/bot/t1l_On1VtkMYddCu5MqQB
 source:
-  feeds:
-  - https://www.federalreserve.gov/feeds/press_all.xml
+  feeds: https://feeds.a.dj.com/rss/RSSMarketsMain.xml
   per_feed: 8
-schedule: ''
+schedule: '*/45 * * * *'

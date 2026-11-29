@@ -3,14 +3,16 @@ title: Trade Bot
 floor: 08_crypto
 engine: marketdata
 mode: you-approve
-description: ''
+description: 'Swing-trades crypto hourly: buys steady uptrends on pullbacks with preset
+  take-profit and stop.'
 origin:
   directory: hft.md/grok-bots
   author: 55deej55
   grok_bot: https://x.ai/bot/7ybKfF5avEam3cq4hhvGq
 source:
-  kind: yahoo
+  kind: hyperliquid
   symbols:
-  - SPY
-  range: 3mo
-schedule: ''
+  - LINK
+  interval: 1h
+  hours: 72
+schedule: '*/20 * * * *'

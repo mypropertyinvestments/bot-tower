@@ -3,16 +3,18 @@ title: Market Memo Publisher
 floor: 07_stocks
 engine: filings
 mode: research
-description: ''
+description: Research editor that turns desk findings into a clean market memo.
 origin:
   directory: hft.md/grok-bots
   author: TuracTheThinker
   grok_bot: https://x.ai/bot/QEIJ5GC006A3ElCVNZ97M
 source:
-  ciks: []
+  ciks:
+  - 0000789019
   forms:
   - 10-K
   - 10-Q
   - 8-K
   - '4'
-schedule: ''
+  symbol: MSFT
+schedule: 0 21 * * 1-5

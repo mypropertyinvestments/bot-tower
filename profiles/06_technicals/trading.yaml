@@ -3,14 +3,19 @@ title: Trading
 floor: 06_technicals
 engine: detector
 mode: you-approve
-description: ''
+description: Trading assistant for clear setups in stocks and ETFs, with optional
+  Solana spot.
 origin:
   directory: hft.md/grok-bots
   author: GreenWay____
   grok_bot: https://x.ai/bot/l82Fnugc2EEblUuMwyeaV
 source:
   kind: yahoo
-  symbol: SPY
+  symbol: AMD
   range: 3mo
-  rules: []
-schedule: ''
+schedule: '*/30 14-20 * * 1-5'
+rules:
+- indicator: ema_cross
+  fast: 20
+  slow: 50
+  side: long

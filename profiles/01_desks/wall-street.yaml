@@ -3,12 +3,14 @@ title: Wall Street
 floor: 01_desks
 engine: desk
 mode: paper
-description: ''
+description: Two paper-trading sessions a day on a fictional book, with a fact-checked
+  P&L log.
 origin:
   directory: hft.md/grok-bots
   author: CoonInvestments
   grok_bot: https://x.ai/bot/0qNgH0mv4-N-gv_KkZbEm
 source:
-  topic: daily desk brief
+  topic: Two paper-trading sessions a day on a fictional book, with a fact-checked
+    P&L log.
   facts: {}
-schedule: ''
+schedule: 30 13 * * 1-5

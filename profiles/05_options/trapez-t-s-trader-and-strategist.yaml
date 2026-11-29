@@ -3,7 +3,8 @@ title: Trapezítēs · Trader and Strategist
 floor: 05_options
 engine: marketdata
 mode: you-approve
-description: ''
+description: Same-day options trader using only setups that survived years of backtests
+  with worst-case fills; pauses itself when they stop working.
 origin:
   directory: hft.md/grok-bots
   author: JulioVeliz
@@ -11,6 +12,7 @@ origin:
 source:
   kind: yahoo
   symbols:
-  - SPY
+  - DIA
   range: 3mo
-schedule: ''
+  option_intent: directional
+schedule: 45 14 * * 1-5

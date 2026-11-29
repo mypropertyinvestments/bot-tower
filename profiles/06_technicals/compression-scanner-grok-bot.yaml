@@ -3,14 +3,18 @@ title: Compression Scanner Grok bot
 floor: 06_technicals
 engine: detector
 mode: research
-description: ''
+description: Finds tight price compression before a breakout and returns a labelled
+  chart with the breakout line and invalidation.
 origin:
   directory: hft.md/grok-bots
   author: rightwingink1
   grok_bot: https://x.ai/bot/l4hipk4BQ-0Kn3ua16zQB
 source:
   kind: yahoo
-  symbol: SPY
+  symbol: USO
   range: 3mo
-  rules: []
-schedule: ''
+schedule: '*/30 14-20 * * 1-5'
+rules:
+- indicator: range_break
+  lookback: 20
+  side: long

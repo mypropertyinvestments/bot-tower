@@ -3,13 +3,13 @@ title: Trading News Bot
 floor: 11_news
 engine: news
 mode: research
-description: ''
+description: 'Morning brief on the stocks you own: news, a buy/hold/sell take and
+  politician trades in your names.'
 origin:
   directory: hft.md/grok-bots
   author: LiberTeacher
   grok_bot: https://x.ai/bot/77b0h9PaDKOkq89jccutR
 source:
-  feeds:
-  - https://www.federalreserve.gov/feeds/press_all.xml
+  feeds: https://www.federalreserve.gov/feeds/press_monetary.xml
   per_feed: 8
-schedule: ''
+schedule: '*/45 * * * *'

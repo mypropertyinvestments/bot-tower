@@ -3,16 +3,19 @@ title: Merger Watch
 floor: 07_stocks
 engine: filings
 mode: research
-description: ''
+description: 'Watches two public companies for merger talk: SEC filings, credible
+  news, executive posts and stock moves.'
 origin:
   directory: hft.md/grok-bots
   author: HowieMcMahan
   grok_bot: https://x.ai/bot/Cr7MZCnOJ-XpWgwsEzV04
 source:
-  ciks: []
+  ciks:
+  - '0000723125'
   forms:
   - 10-K
   - 10-Q
   - 8-K
   - '4'
-schedule: ''
+  symbol: MU
+schedule: 0 21 * * 1-5

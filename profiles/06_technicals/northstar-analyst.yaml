@@ -3,14 +3,19 @@ title: Northstar Analyst
 floor: 06_technicals
 engine: detector
 mode: research
-description: ''
+description: Educational crypto analysis with signals, stop/target plans, market regime
+  and quick backtests from public data.
 origin:
   directory: hft.md/grok-bots
   author: axayrs
   grok_bot: https://x.ai/bot/nyxhpfeJRkdQU7Nn27dXP
 source:
   kind: yahoo
-  symbol: SPY
+  symbol: COST
   range: 3mo
-  rules: []
-schedule: ''
+schedule: '*/30 14-20 * * 1-5'
+rules:
+- indicator: ema_cross
+  fast: 20
+  slow: 50
+  side: long

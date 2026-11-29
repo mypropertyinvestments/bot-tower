@@ -3,16 +3,19 @@ title: SpaceX Tesla Radar
 floor: 07_stocks
 engine: filings
 mode: research
-description: ''
+description: Watch-or-wait brief on Tesla and SpaceX from public prices and news.
+  No trades.
 origin:
   directory: hft.md/grok-bots
   author: xpixeladventure
   grok_bot: https://x.ai/bot/QjTkw3I8tK0aJxUhjhTwJ
 source:
-  ciks: []
+  ciks:
+  - 0001818874
   forms:
   - 10-K
   - 10-Q
   - 8-K
   - '4'
-schedule: ''
+  symbol: SOFI
+schedule: 0 21 * * 1-5

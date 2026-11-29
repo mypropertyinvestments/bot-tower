@@ -3,16 +3,19 @@ title: KPI Data Room
 floor: 07_stocks
 engine: filings
 mode: research
-description: ''
+description: Builds a source-linked 5-year / 20-quarter financials workbook for one
+  ticker, plus the original documents.
 origin:
   directory: hft.md/grok-bots
   author: TuracTheThinker
   grok_bot: https://x.ai/bot/mJ6Ul7sJykXp0sGRHy1b4
 source:
-  ciks: []
+  ciks:
+  - 0000018230
   forms:
   - 10-K
   - 10-Q
   - 8-K
   - '4'
-schedule: ''
+  symbol: CAT
+schedule: 0 21 * * 1-5

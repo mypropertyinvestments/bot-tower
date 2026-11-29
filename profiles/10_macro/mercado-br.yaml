@@ -3,7 +3,8 @@ title: Mercado BR
 floor: 10_macro
 engine: macro
 mode: research
-description: ''
+description: 'Brazil market data: B3 stocks, REITs, BDRs, Treasury, USD/BRL, Selic/CDI/IPCA,
+  always with source and time.'
 origin:
   directory: hft.md/grok-bots
   author: colkito
@@ -12,5 +13,5 @@ source:
   series:
   - DGS10
   - DGS2
-  - EFFR
-schedule: ''
+  - T10Y2Y
+schedule: 0 12 * * 1-5

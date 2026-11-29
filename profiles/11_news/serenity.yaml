@@ -3,13 +3,12 @@ title: Serenity 티커 알림
 floor: 11_news
 engine: news
 mode: research
-description: ''
+description: Checks one X account's ticker opinions every 15 minutes.
 origin:
   directory: hft.md/grok-bots
   author: Krongggggg
   grok_bot: https://x.ai/bot/ZYVnoJMU4earifCeQzJdQ
 source:
-  feeds:
-  - https://www.federalreserve.gov/feeds/press_all.xml
+  feeds: https://www.federalreserve.gov/feeds/press_monetary.xml
   per_feed: 8
-schedule: ''
+schedule: '*/45 * * * *'

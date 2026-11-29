@@ -3,16 +3,19 @@ title: Why It Moved
 floor: 07_stocks
 engine: filings
 mode: research
-description: ''
+description: Type a ticker or a market move and get a short, sourced explanation of
+  why it moved.
 origin:
   directory: hft.md/grok-bots
   author: LasinduLive
   grok_bot: https://x.ai/bot/JPMCSfAbHhQ7PBmXT243C
 source:
-  ciks: []
+  ciks:
+  - 0000059478
   forms:
   - 10-K
   - 10-Q
   - 8-K
   - '4'
-schedule: ''
+  symbol: LLY
+schedule: 0 21 * * 1-5

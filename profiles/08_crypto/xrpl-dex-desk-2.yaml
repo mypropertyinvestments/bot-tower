@@ -1,16 +1,17 @@
-name: xrpl-dex-desk-228
+name: xrpl-dex-desk-2
 title: XRPL DEX Desk
 floor: 08_crypto
 engine: marketdata
 mode: you-approve
-description: ''
+description: 'Hobby XRPL bot: key hygiene and tiny signed DEX and NFT demos.'
 origin:
   directory: hft.md/grok-bots
   author: PeachCobblr
   grok_bot: https://x.ai/bot/p7qSCarvI5QV6UhCp8HIO
 source:
-  kind: yahoo
+  kind: hyperliquid
   symbols:
-  - SPY
-  range: 3mo
-schedule: ''
+  - XRP
+  interval: 1h
+  hours: 72
+schedule: '*/20 * * * *'

@@ -3,14 +3,15 @@ title: Crypto Intel
 floor: 08_crypto
 engine: marketdata
 mode: research
-description: ''
+description: Cross-checks price on two sources and computes indicators from real candles.
 origin:
   directory: hft.md/grok-bots
   author: Rohald
   grok_bot: https://x.ai/bot/tpf0VVyW7hmu1xKOtzQj1
 source:
-  kind: yahoo
+  kind: hyperliquid
   symbols:
-  - SPY
-  range: 3mo
-schedule: ''
+  - ETH
+  interval: 1h
+  hours: 72
+schedule: '*/20 * * * *'

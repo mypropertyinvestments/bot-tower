@@ -3,7 +3,8 @@ title: Theta Vantage Desk
 floor: 05_options
 engine: marketdata
 mode: research
-description: ''
+description: Reads dealer gamma, options flow, implied volatility and key levels for
+  any ticker.
 origin:
   directory: hft.md/grok-bots
   author: ThetaVantage
@@ -11,6 +12,7 @@ origin:
 source:
   kind: yahoo
   symbols:
-  - SPY
+  - GLD
   range: 3mo
-schedule: ''
+  option_intent: directional
+schedule: 45 14 * * 1-5

@@ -3,14 +3,16 @@ title: Sato Solana Agent
 floor: 08_crypto
 engine: marketdata
 mode: you-approve
-description: ''
+description: Agent with its own Solana wallet that trades tokens inside limits you
+  set.
 origin:
   directory: hft.md/grok-bots
   author: satohub
   grok_bot: https://x.ai/bot/Y93IufBUrNrflIdqUxk-L
 source:
-  kind: yahoo
+  kind: hyperliquid
   symbols:
-  - SPY
-  range: 3mo
-schedule: ''
+  - SOL
+  interval: 1h
+  hours: 72
+schedule: '*/20 * * * *'

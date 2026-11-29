@@ -3,12 +3,13 @@ title: hans zimmer
 floor: 01_desks
 engine: desk
 mode: paper
-description: ''
+description: Orchestrator that runs a team of agents or a paper-trading hedge-fund
+  desk.
 origin:
   directory: hft.md/grok-bots
   author: 0rdlibrary
   grok_bot: https://x.ai/bot/tlMpwlAUeDm1kVvjsMxa8
 source:
-  topic: daily desk brief
+  topic: Orchestrator that runs a team of agents or a paper-trading hedge-fund desk.
   facts: {}
-schedule: ''
+schedule: 30 13 * * 1-5

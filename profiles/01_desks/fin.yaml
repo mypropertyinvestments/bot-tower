@@ -3,12 +3,14 @@ title: Fin
 floor: 01_desks
 engine: desk
 mode: paper
-description: ''
+description: Desk assistant with a simulated paper account, pre-market and evening
+  game plans, and market-moving news flags.
 origin:
   directory: hft.md/grok-bots
   author: mazenaljabowbi
   grok_bot: https://x.ai/bot/0CC3xIauy_ukN8pn7SX8-
 source:
-  topic: daily desk brief
+  topic: Desk assistant with a simulated paper account, pre-market and evening game
+    plans, and market-moving news flags.
   facts: {}
-schedule: ''
+schedule: 30 13 * * 1-5

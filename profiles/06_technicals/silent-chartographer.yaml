@@ -3,14 +3,18 @@ title: Silent Chartographer
 floor: 06_technicals
 engine: detector
 mode: research
-description: ''
+description: Predictive technical analysis for a small crypto trading team.
 origin:
   directory: hft.md/grok-bots
   author: DLuigi23
   grok_bot: https://x.ai/bot/VlyKrvbCuLeUkTrn3RUJq
 source:
   kind: yahoo
-  symbol: SPY
+  symbol: GS
   range: 3mo
-  rules: []
-schedule: ''
+schedule: '*/30 14-20 * * 1-5'
+rules:
+- indicator: ema_cross
+  fast: 20
+  slow: 50
+  side: long

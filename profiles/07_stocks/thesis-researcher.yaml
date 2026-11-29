@@ -3,16 +3,19 @@ title: Thesis Researcher
 floor: 07_stocks
 engine: filings
 mode: research
-description: ''
+description: Researches fundamentals and sector strength and builds an investment
+  thesis.
 origin:
   directory: hft.md/grok-bots
   author: utahpowscott
   grok_bot: https://x.ai/bot/Onod9nAHBMU00jEyjFDP3
 source:
-  ciks: []
+  ciks:
+  - '0000021344'
   forms:
   - 10-K
   - 10-Q
   - 8-K
   - '4'
-schedule: ''
+  symbol: KO
+schedule: 0 21 * * 1-5

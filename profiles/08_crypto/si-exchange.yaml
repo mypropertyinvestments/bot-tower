@@ -3,14 +3,15 @@ title: SI Exchange
 floor: 08_crypto
 engine: marketdata
 mode: you-approve
-description: ''
+description: 'Live swap desk for SI Exchange: quotes, token lists and chain health.'
 origin:
   directory: hft.md/grok-bots
   author: MagaShawn
   grok_bot: https://x.ai/bot/WgRHcw_tJ99GG2Bzc52rj
 source:
-  kind: yahoo
+  kind: hyperliquid
   symbols:
-  - SPY
-  range: 3mo
-schedule: ''
+  - AVAX
+  interval: 1h
+  hours: 72
+schedule: '*/20 * * * *'

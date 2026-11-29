@@ -3,16 +3,17 @@ title: Survivor
 floor: 07_stocks
 engine: filings
 mode: paper
-description: ''
+description: 'Paper-first earnings blotter: US stocks and ETFs that report in the
+  next 24 hours.'
 origin:
   directory: hft.md/grok-bots
   author: ''
   grok_bot: https://x.ai/bot/hSRFXCKSpKGcBA9q8BOw8
 source:
-  ciks: []
+  ciks:
+  - 0001065280
   forms:
-  - 10-K
-  - 10-Q
   - 8-K
-  - '4'
-schedule: ''
+  - 10-Q
+  symbol: NFLX
+schedule: 0 21 * * 1-5

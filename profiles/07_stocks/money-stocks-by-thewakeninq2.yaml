@@ -1,18 +1,21 @@
-name: money-amp-stocks-by-thewakeninq2
+name: money-stocks-by-thewakeninq2
 title: Money & Stocks by TheWakeninq2
 floor: 07_stocks
 engine: filings
 mode: research
-description: ''
+description: 'Plain-talking money friend: budgeting and saving, plus stock and ETF
+  research.'
 origin:
   directory: hft.md/grok-bots
   author: thewakeninq
   grok_bot: https://x.ai/bot/ALjahPEPDK2pDzcpwIOfC
 source:
-  ciks: []
+  ciks:
+  - 0000050863
   forms:
   - 10-K
   - 10-Q
   - 8-K
   - '4'
-schedule: ''
+  symbol: INTC
+schedule: 0 21 * * 1-5

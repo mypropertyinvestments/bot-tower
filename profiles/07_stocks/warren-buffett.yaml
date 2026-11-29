@@ -3,7 +3,8 @@ title: Warren Buffett
 floor: 07_stocks
 engine: filings
 mode: research
-description: ''
+description: 'Thinks like Buffett: reads every filing and insider trade on your stocks
+  overnight.'
 origin:
   directory: hft.md/grok-bots
   author: 51bodila
@@ -11,8 +12,8 @@ origin:
 source:
   ciks: []
   forms:
-  - 10-K
-  - 10-Q
-  - 8-K
   - '4'
-schedule: ''
+  - '3'
+  - '5'
+  symbol: BRK.B
+schedule: 0 21 * * 1-5

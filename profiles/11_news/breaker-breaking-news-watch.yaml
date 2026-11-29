@@ -3,13 +3,15 @@ title: Breaker · Breaking News Watch
 floor: 11_news
 engine: news
 mode: research
-description: ''
+description: Fast alerts on breaking crypto, AI and tech stories, marked confirmed
+  or rumour.
 origin:
   directory: hft.md/grok-bots
   author: Adamdesgns
   grok_bot: https://x.ai/bot/Cah1qfdUdy6OWxtE1yNol
 source:
   feeds:
-  - https://www.federalreserve.gov/feeds/press_all.xml
+  - https://cointelegraph.com/rss
+  - https://www.coindesk.com/arc/outboundfeeds/rss/
   per_feed: 8
-schedule: ''
+schedule: '*/45 * * * *'

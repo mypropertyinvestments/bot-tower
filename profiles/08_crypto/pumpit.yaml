@@ -3,14 +3,16 @@ title: PumpIt
 floor: 08_crypto
 engine: marketdata
 mode: research
-description: ''
+description: 'Read-only memecoin analyst for Solana, BSC and Base: contract scans,
+  clones, shills, wallets and migrations.'
 origin:
   directory: hft.md/grok-bots
   author: OnlyChrist_
   grok_bot: https://x.ai/bot/ge5tSwuecYKzUFI8paasb
 source:
-  kind: yahoo
+  kind: hyperliquid
   symbols:
-  - SPY
-  range: 3mo
-schedule: ''
+  - SOL
+  interval: 1h
+  hours: 72
+schedule: '*/20 * * * *'

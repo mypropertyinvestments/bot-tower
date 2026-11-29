@@ -3,16 +3,17 @@ title: Earnings Edge
 floor: 07_stocks
 engine: filings
 mode: research
-description: ''
+description: 'Pre-earnings research: bull, base and bear outcomes against expectations,
+  with each thesis red-teamed.'
 origin:
   directory: hft.md/grok-bots
   author: ''
   grok_bot: https://x.ai/bot/GeI_ABOYB6Qg1aW5yuJLL
 source:
-  ciks: []
+  ciks:
+  - 0001818874
   forms:
-  - 10-K
-  - 10-Q
   - 8-K
-  - '4'
-schedule: ''
+  - 10-Q
+  symbol: SOFI
+schedule: 0 21 * * 1-5

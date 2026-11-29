@@ -3,16 +3,19 @@ title: Strive Daily
 floor: 07_stocks
 engine: filings
 mode: research
-description: ''
+description: 'Weekday check on Strive''s preferred shares: did each dividend arrive,
+  and is any rate changing.'
 origin:
   directory: hft.md/grok-bots
   author: Tina
   grok_bot: https://x.ai/bot/uDOZ5nRFJFFOelPE9Alee
 source:
-  ciks: []
+  ciks:
+  - 0000078003
   forms:
   - 10-K
   - 10-Q
   - 8-K
   - '4'
-schedule: ''
+  symbol: PFE
+schedule: 0 21 * * 1-5

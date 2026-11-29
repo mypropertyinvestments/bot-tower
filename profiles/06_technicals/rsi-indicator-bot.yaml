@@ -3,14 +3,25 @@ title: RSI Indicator Bot
 floor: 06_technicals
 engine: detector
 mode: you-approve
-description: ''
+description: Finds RSI setups on your watchlist and writes order tickets. Places no
+  orders.
 origin:
   directory: hft.md/grok-bots
   author: rightwingink1
   grok_bot: https://x.ai/bot/Cjn6YQ377TLVjJYGwkLEq
 source:
   kind: yahoo
-  symbol: SPY
+  symbol: CVX
   range: 3mo
-  rules: []
-schedule: ''
+schedule: '*/30 14-20 * * 1-5'
+rules:
+- indicator: rsi
+  period: 14
+  op: '>'
+  value: 70
+  side: short
+- indicator: rsi
+  period: 14
+  op: <
+  value: 30
+  side: long

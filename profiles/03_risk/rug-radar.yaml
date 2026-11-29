@@ -3,18 +3,23 @@ title: Rug Radar
 floor: 03_risk
 engine: riskgate
 mode: research
-description: ''
+description: 'Red-flag check for a new token from its contract address: contract,
+  trading and liquidity.'
 origin:
   directory: hft.md/grok-bots
   author: cryptowithchinu
   grok_bot: https://x.ai/bot/hRr7T4JlbTqP8cER1fpma
 source:
-  spec:
-    name: pending-config
-    max_leverage: 1
-    stop_loss_pct: 5
-    win_rate_expect: 0.5
-    avg_win_pct: 2
-    avg_loss_pct: 2
-    backtest_days: 0
-schedule: ''
+  symbol: PFE
+  kind: yahoo
+  range: 3mo
+schedule: 15 21 * * 1-5
+spec:
+  name: Rug Radar
+  max_leverage: 2
+  stop_loss_pct: 3
+  take_profit_pct: 6
+  win_rate_expect: 0.5
+  avg_win_pct: 2
+  avg_loss_pct: 2
+  backtest_days: 0

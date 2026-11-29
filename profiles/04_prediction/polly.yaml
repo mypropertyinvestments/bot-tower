@@ -3,13 +3,14 @@ title: Polly
 floor: 04_prediction
 engine: predict
 mode: research
-description: ''
+description: 'Polymarket research desk: digs into a move, sizes the idea and keeps
+  clean notes.'
 origin:
   directory: hft.md/grok-bots
   author: WorkWithJodi
   grok_bot: https://x.ai/bot/MvgLJbHeHFjc7J9D419_J
 source:
   kind: polymarket
-  search: ''
+  search: polymarket research
   limit: 5
-schedule: ''
+schedule: 0 */6 * * *

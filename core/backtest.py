@@ -54,12 +54,25 @@ def buy_hold(i, closes): return "long"
 def check(): return "ok (pure functions, no network)"
 
 def run(p):
-    from core import marketdata
+    try:
+        from core import marketdata
+    except ImportError:
+        import marketdata
     src = p.get("source", {})
-    closes = marketdata.yahoo_close(src["symbol"], src.get("range","1y"), src.get("interval","1d"))
+    closes = marketdata.yahoo_close(src["symbol"], src.get("range", "1y"), src.get("interval", "1d"))
+    if not closes or len(closes) < 30:
+        return {"bot": p.get("name"), "symbol": src.get("symbol"), "error": "insufficient bars"}
     cost = p.get("costs", {})
-    strat = sma_cross(*p["strategy"]["params"]) if p["strategy"]["type"] == "sma_cross" else buy_hold
-    base = backtest(closes, buy_hold, cost.get("fee",0.00045), cost.get("slippage",0.0002))
-    test = backtest(closes, strat, cost.get("fee",0.00045), cost.get("slippage",0.0002))
-    return {"bot": p.get("name"), "symbol": src["symbol"], "n_bars": len(closes),
-            "strategy": test, "buy_hold_baseline": base}
+    # strategy may sit at top level or under source; default to a plain buy&hold baseline
+    spec = p.get("strategy") or src.get("strategy") or {"type": "sma_cross", "params": [20, 50]}
+    stype = spec.get("type", "sma_cross")
+    params = spec.get("params") or [20, 50]
+    if stype == "sma_cross" and len(params) >= 2:
+        strat = sma_cross(int(params[0]), int(params[1]))
+    else:
+        strat = buy_hold
+    fee, slip = cost.get("fee", 0.00045), cost.get("slippage", 0.0002)
+    base = backtest(closes, buy_hold, fee, slip)
+    test = backtest(closes, strat, fee, slip)
+    return {"bot": p.get("name"), "symbol": src.get("symbol"), "n_bars": len(closes),
+            "strategy_type": stype, "strategy": test, "buy_hold_baseline": base}

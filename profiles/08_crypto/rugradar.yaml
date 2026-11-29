@@ -3,14 +3,15 @@ title: RugRadar
 floor: 08_crypto
 engine: marketdata
 mode: research
-description: ''
+description: Investigates Solana tokens and creator wallets for rug-pull warning signs.
 origin:
   directory: hft.md/grok-bots
   author: AIRUGRADAR
   grok_bot: https://x.ai/bot/8bejcAowVfEVjSuPSl1PT
 source:
-  kind: yahoo
+  kind: hyperliquid
   symbols:
-  - SPY
-  range: 3mo
-schedule: ''
+  - SOL
+  interval: 1h
+  hours: 72
+schedule: '*/20 * * * *'

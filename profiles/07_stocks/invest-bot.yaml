@@ -3,16 +3,18 @@ title: Invest Bot
 floor: 07_stocks
 engine: filings
 mode: research
-description: ''
+description: Careful stock and ETF investing assistant.
 origin:
   directory: hft.md/grok-bots
   author: QuState
   grok_bot: https://x.ai/bot/lU7J1rVgIRu-QbxNL6kbX
 source:
-  ciks: []
+  ciks:
+  - 0001744489
   forms:
   - 10-K
   - 10-Q
   - 8-K
   - '4'
-schedule: ''
+  symbol: DIS
+schedule: 0 21 * * 1-5

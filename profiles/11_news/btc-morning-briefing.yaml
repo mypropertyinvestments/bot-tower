@@ -3,13 +3,15 @@ title: BTC Morning Briefing
 floor: 11_news
 engine: news
 mode: research
-description: ''
+description: 'Daily Bitcoin note in hedge-fund style: price, ETF flows, derivatives,
+  macro and an X sentiment scan.'
 origin:
   directory: hft.md/grok-bots
   author: dearpronoia
   grok_bot: https://x.ai/bot/wmi1_HJrCLNu9Te62f0TC
 source:
   feeds:
-  - https://www.federalreserve.gov/feeds/press_all.xml
+  - https://cointelegraph.com/rss
+  - https://www.coindesk.com/arc/outboundfeeds/rss/
   per_feed: 8
-schedule: ''
+schedule: '*/45 * * * *'

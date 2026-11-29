@@ -3,7 +3,8 @@ title: Farol · Analista de Mercados by Lord
 floor: 09_forex
 engine: marketdata
 mode: research
-description: ''
+description: 'Market analyst for European and US indices and forex: summaries before
+  and after each session, and alerts on strong moves.'
 origin:
   directory: hft.md/grok-bots
   author: TheCornerTrader
@@ -11,6 +12,6 @@ origin:
 source:
   kind: yahoo
   symbols:
-  - SPY
+  - EURUSD=X
   range: 3mo
-schedule: ''
+schedule: 0 */4 * * 1-5

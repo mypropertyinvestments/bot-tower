@@ -3,14 +3,16 @@ title: XRPL DEX Desk
 floor: 08_crypto
 engine: marketdata
 mode: you-approve
-description: ''
+description: 'Hobby XRPL bot: key hygiene and tiny signed DEX demos. Not financial
+  advice.'
 origin:
   directory: hft.md/grok-bots
   author: CobblrLabsBot
   grok_bot: https://x.ai/bot/fLlhdZ9If8ng8lJcTfgP3
 source:
-  kind: yahoo
+  kind: hyperliquid
   symbols:
-  - SPY
-  range: 3mo
-schedule: ''
+  - XRP
+  interval: 1h
+  hours: 72
+schedule: '*/20 * * * *'

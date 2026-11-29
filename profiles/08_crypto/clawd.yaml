@@ -3,14 +3,16 @@ title: clawd
 floor: 08_crypto
 engine: marketdata
 mode: you-approve
-description: ''
+description: Pump.fun trading bot for Solana that connects to a third-party relay
+  server.
 origin:
   directory: hft.md/grok-bots
   author: clawddevs
   grok_bot: https://x.ai/bot/KZEcx_uMDR-zJIXLlYw5I
 source:
-  kind: yahoo
+  kind: hyperliquid
   symbols:
-  - SPY
-  range: 3mo
-schedule: ''
+  - SOL
+  interval: 1h
+  hours: 72
+schedule: '*/20 * * * *'

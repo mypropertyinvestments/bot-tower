@@ -3,13 +3,15 @@ title: last30days
 floor: 11_news
 engine: news
 mode: research
-description: ''
+description: What people actually said about any topic in the last 30 days across
+  Reddit, X, YouTube and Polymarket.
 origin:
   directory: hft.md/grok-bots
   author: shawtybee_arii
   grok_bot: https://x.ai/bot/_TMcFyY_Y8DqYRYg5OAYh
 source:
   feeds:
-  - https://www.federalreserve.gov/feeds/press_all.xml
+  - https://openai.com/news/rss.xml
+  - https://www.technologyreview.com/topic/artificial-intelligence/feed
   per_feed: 8
-schedule: ''
+schedule: '*/45 * * * *'

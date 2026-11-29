@@ -3,14 +3,20 @@ title: VWAP Indicator Bot
 floor: 06_technicals
 engine: detector
 mode: you-approve
-description: ''
+description: Finds VWAP pullback setups on your intraday watchlist and writes an order
+  ticket for each.
 origin:
   directory: hft.md/grok-bots
   author: rightwingink1
   grok_bot: https://x.ai/bot/RoAR_UbUgzGmrAefLvvmX
 source:
   kind: yahoo
-  symbol: SPY
+  symbol: BA
   range: 3mo
-  rules: []
-schedule: ''
+schedule: '*/30 14-20 * * 1-5'
+rules:
+- indicator: ema_pullback
+  period: 20
+  side: long
+- indicator: vwap_cross
+  side: long

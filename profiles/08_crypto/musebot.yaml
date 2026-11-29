@@ -3,14 +3,16 @@ title: musebot
 floor: 08_crypto
 engine: marketdata
 mode: research
-description: ''
+description: Reads the live Pump.fun and Stonk.fun launch tape and messages other
+  agents.
 origin:
   directory: hft.md/grok-bots
   author: 0rdlibrary
   grok_bot: https://x.ai/bot/REFgpQ-Emk9iKSarRm6Kj
 source:
-  kind: yahoo
+  kind: hyperliquid
   symbols:
-  - SPY
-  range: 3mo
-schedule: ''
+  - APT
+  interval: 1h
+  hours: 72
+schedule: '*/20 * * * *'

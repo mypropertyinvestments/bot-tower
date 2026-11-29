@@ -3,13 +3,15 @@ title: Point matinal géopolitique + crypto
 floor: 11_news
 engine: news
 mode: research
-description: ''
+description: Weekday brief on world geopolitics and crypto and financial markets,
+  built from your X feed.
 origin:
   directory: hft.md/grok-bots
   author: arrmnt
   grok_bot: https://x.ai/bot/2iVz13zCz8-_mn8kZ_CcK
 source:
   feeds:
-  - https://www.federalreserve.gov/feeds/press_all.xml
+  - https://cointelegraph.com/rss
+  - https://www.coindesk.com/arc/outboundfeeds/rss/
   per_feed: 8
-schedule: ''
+schedule: '*/45 * * * *'

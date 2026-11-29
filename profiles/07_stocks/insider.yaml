@@ -3,16 +3,16 @@ title: Insider
 floor: 07_stocks
 engine: filings
 mode: research
-description: ''
+description: Tracks Form 4 insider trades and quarterly 13Fs for your watchlist and
+  flags big buys and buy clusters.
 origin:
   directory: hft.md/grok-bots
   author: jethrojones
   grok_bot: https://x.ai/bot/Jg81hu-3a_s3lDidoyk27
 source:
-  ciks: []
+  ciks:
+  - '0001652044'
   forms:
-  - 10-K
-  - 10-Q
-  - 8-K
-  - '4'
-schedule: ''
+  - 13F-HR
+  symbol: GOOGL
+schedule: 0 21 * * 1-5

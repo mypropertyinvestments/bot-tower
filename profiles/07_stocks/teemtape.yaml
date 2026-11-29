@@ -3,16 +3,19 @@ title: TeemTape
 floor: 07_stocks
 engine: filings
 mode: research
-description: ''
+description: Stock and industry research with delayed quotes, ticker comparisons and
+  idea scans.
 origin:
   directory: hft.md/grok-bots
   author: awsexp
   grok_bot: https://x.ai/bot/9eRmhgjSdrIlHfW_ZXfl3
 source:
-  ciks: []
+  ciks:
+  - 0000354950
   forms:
   - 10-K
   - 10-Q
   - 8-K
   - '4'
-schedule: ''
+  symbol: HD
+schedule: 0 21 * * 1-5

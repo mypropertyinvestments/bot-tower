@@ -3,7 +3,7 @@ title: Wheel Bot
 floor: 05_options
 engine: marketdata
 mode: you-approve
-description: ''
+description: Finds cash-secured put and covered call setups that fit your risk rules.
 origin:
   directory: hft.md/grok-bots
   author: utahpowscott
@@ -11,6 +11,7 @@ origin:
 source:
   kind: yahoo
   symbols:
-  - SPY
+  - ORCL
   range: 3mo
-schedule: ''
+  option_intent: income
+schedule: 45 14 * * 1-5

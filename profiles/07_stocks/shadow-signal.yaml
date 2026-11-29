@@ -3,16 +3,19 @@ title: Shadow Signal
 floor: 07_stocks
 engine: filings
 mode: research
-description: ''
+description: 'Alt-data detective: benchmarks spending, demand, web/app and hiring
+  signals for a ticker against its peers.'
 origin:
   directory: hft.md/grok-bots
   author: TuracTheThinker
   grok_bot: https://x.ai/bot/s8D5AA4QaeGe-c5peTxz9
 source:
-  ciks: []
+  ciks:
+  - '0001640147'
   forms:
   - 10-K
   - 10-Q
   - 8-K
   - '4'
-schedule: ''
+  symbol: SNOW
+schedule: 0 21 * * 1-5

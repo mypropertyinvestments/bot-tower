@@ -3,14 +3,18 @@ title: 9 EMA Pullback Scanner
 floor: 06_technicals
 engine: detector
 mode: you-approve
-description: ''
+description: Scans your watchlist for 9 EMA pullbacks and writes a ticket with entry,
+  stop and target. No close through the line, no entry.
 origin:
   directory: hft.md/grok-bots
   author: rightwingink1
   grok_bot: https://x.ai/bot/QgvPQkHy3RwHJ7pPcKdPG
 source:
   kind: yahoo
-  symbol: SPY
+  symbol: SOFI
   range: 3mo
-  rules: []
-schedule: ''
+schedule: '*/30 14-20 * * 1-5'
+rules:
+- indicator: ema_pullback
+  period: 9
+  side: long

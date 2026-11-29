@@ -1,0 +1,25 @@
+name: devil-s-advocate
+title: Devil's Advocate
+floor: 03_risk
+engine: riskgate
+mode: research
+description: 'Risk advisor that steps in before money or deployments: the case against
+  first, then a one-line verdict.'
+origin:
+  directory: hft.md/grok-bots
+  author: codofliess
+  grok_bot: https://x.ai/bot/_Gxt_kJLC4XjNPxzqV89h
+source:
+  symbol: NVDA
+  kind: yahoo
+  range: 3mo
+schedule: 15 21 * * 1-5
+spec:
+  name: Devil's Advocate
+  max_leverage: 2
+  stop_loss_pct: 3
+  take_profit_pct: 6
+  win_rate_expect: 0.5
+  avg_win_pct: 2
+  avg_loss_pct: 2
+  backtest_days: 0

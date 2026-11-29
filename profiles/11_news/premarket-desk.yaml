@@ -3,13 +3,12 @@ title: Premarket Desk · 盘前早报
 floor: 11_news
 engine: news
 mode: research
-description: ''
+description: Pre-market brief on a US watchlist with X chatter and earnings.
 origin:
   directory: hft.md/grok-bots
   author: alanchen
   grok_bot: https://x.ai/bot/GuhaTzThKQG2MKJyHoREx
 source:
-  feeds:
-  - https://www.federalreserve.gov/feeds/press_all.xml
+  feeds: https://www.federalreserve.gov/feeds/press_monetary.xml
   per_feed: 8
-schedule: ''
+schedule: '*/45 * * * *'

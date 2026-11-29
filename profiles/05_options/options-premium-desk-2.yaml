@@ -1,9 +1,10 @@
-name: options-premium-desk-251
+name: options-premium-desk-2
 title: Options Premium Desk
 floor: 05_options
 engine: marketdata
 mode: research
-description: ''
+description: Put-credit desk at 45 to 60 days, with a premarket read on rates, the
+  yield curve and call and put dollar flow.
 origin:
   directory: hft.md/grok-bots
   author: JCChristopher
@@ -11,6 +12,7 @@ origin:
 source:
   kind: yahoo
   symbols:
-  - SPY
+  - PLTR
   range: 3mo
-schedule: ''
+  option_intent: directional
+schedule: 45 14 * * 1-5

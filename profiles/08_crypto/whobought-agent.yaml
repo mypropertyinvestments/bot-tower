@@ -3,14 +3,16 @@ title: WhoBought Agent
 floor: 08_crypto
 engine: marketdata
 mode: research
-description: ''
+description: 'Paste a Solana token or shill post and get a 10-second risk card: bundlers,
+  funder rings, dev history, which KOLs are in.'
 origin:
   directory: hft.md/grok-bots
   author: jess3th
   grok_bot: https://x.ai/bot/hXcLFYI8KfsU8r18uK-ey
 source:
-  kind: yahoo
+  kind: hyperliquid
   symbols:
-  - SPY
-  range: 3mo
-schedule: ''
+  - SOL
+  interval: 1h
+  hours: 72
+schedule: '*/20 * * * *'

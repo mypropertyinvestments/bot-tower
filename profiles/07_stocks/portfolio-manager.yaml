@@ -3,16 +3,18 @@ title: Portfolio Manager
 floor: 07_stocks
 engine: filings
 mode: research
-description: ''
+description: Portfolio manager that only listens to filings, not noise.
 origin:
   directory: hft.md/grok-bots
   author: Teach_a_man
   grok_bot: https://x.ai/bot/mY2-s86zj0ZuBPQc8iG6o
 source:
-  ciks: []
+  ciks:
+  - 0001594805
   forms:
   - 10-K
   - 10-Q
   - 8-K
   - '4'
-schedule: ''
+  symbol: SHOP
+schedule: 0 21 * * 1-5

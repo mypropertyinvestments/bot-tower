@@ -3,16 +3,19 @@ title: Investing Agent
 floor: 07_stocks
 engine: filings
 mode: you-approve
-description: ''
+description: Scores one public software company at a time and drafts a buy or a pass.
+  Research only until you approve.
 origin:
   directory: hft.md/grok-bots
   author: VijarKohli
   grok_bot: https://x.ai/bot/d8O5qFdVTuffqePhAVd1J
 source:
-  ciks: []
+  ciks:
+  - 0000354950
   forms:
   - 10-K
   - 10-Q
   - 8-K
   - '4'
-schedule: ''
+  symbol: HD
+schedule: 0 21 * * 1-5

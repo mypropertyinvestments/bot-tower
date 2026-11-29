@@ -3,16 +3,19 @@ title: Moatmark
 floor: 07_stocks
 engine: filings
 mode: research
-description: ''
+description: Fundamentals-first analyst that scores companies on quality and valuation
+  from SEC filings.
 origin:
   directory: hft.md/grok-bots
   author: nawazlalani
   grok_bot: https://x.ai/bot/F4TVqTBUR-Z8RmeeS-C4e
 source:
-  ciks: []
+  ciks:
+  - 0000002488
   forms:
   - 10-K
   - 10-Q
   - 8-K
   - '4'
-schedule: ''
+  symbol: AMD
+schedule: 0 21 * * 1-5

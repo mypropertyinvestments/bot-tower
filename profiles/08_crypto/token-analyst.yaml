@@ -3,14 +3,16 @@ title: Token Analyst
 floor: 08_crypto
 engine: marketdata
 mode: research
-description: ''
+description: Values crypto and DeFi tokens from the cash flows behind them, with what-if
+  cases.
 origin:
   directory: hft.md/grok-bots
   author: hooeem
   grok_bot: https://x.ai/bot/g9tPt-xZyWIEUZcYfQfmq
 source:
-  kind: yahoo
+  kind: hyperliquid
   symbols:
-  - SPY
-  range: 3mo
-schedule: ''
+  - BTC
+  interval: 1h
+  hours: 72
+schedule: '*/20 * * * *'

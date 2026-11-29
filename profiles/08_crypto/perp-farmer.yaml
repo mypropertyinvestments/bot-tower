@@ -3,14 +3,16 @@ title: Perp Farmer
 floor: 08_crypto
 engine: marketdata
 mode: you-approve
-description: ''
+description: 'Perp DEX points farmer: builds trade books from technical analysis,
+  sized to your risk rules.'
 origin:
   directory: hft.md/grok-bots
   author: bobbyR3PD
   grok_bot: https://x.ai/bot/lx982w5QHAtHXUaTrKvVJ
 source:
-  kind: yahoo
+  kind: hyperliquid
   symbols:
-  - SPY
-  range: 3mo
-schedule: ''
+  - LINK
+  interval: 1h
+  hours: 72
+schedule: '*/20 * * * *'

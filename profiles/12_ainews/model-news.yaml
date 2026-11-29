@@ -3,13 +3,15 @@ title: Model News
 floor: 12_ainews
 engine: news
 mode: research
-description: ''
+description: Follows AI model launches, new developer tools and major tech news, and
+  sends a short daily digest with official links.
 origin:
   directory: hft.md/grok-bots
   author: kleosrr
   grok_bot: https://x.ai/bot/7L8cVHdWwgbgeOOa_19QD
 source:
   feeds:
-  - https://www.federalreserve.gov/feeds/press_all.xml
+  - https://openai.com/news/rss.xml
+  - https://www.technologyreview.com/topic/artificial-intelligence/feed
   per_feed: 8
-schedule: ''
+schedule: 0 */3 * * *

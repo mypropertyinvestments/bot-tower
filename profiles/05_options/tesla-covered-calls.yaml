@@ -3,7 +3,8 @@ title: Tesla Covered Calls
 floor: 05_options
 engine: marketdata
 mode: research
-description: ''
+description: Helps long-term Tesla holders earn covered-call income without having
+  the shares called away.
 origin:
   directory: hft.md/grok-bots
   author: andrarchy
@@ -11,6 +12,7 @@ origin:
 source:
   kind: yahoo
   symbols:
-  - SPY
+  - CRM
   range: 3mo
-schedule: ''
+  option_intent: income
+schedule: 45 14 * * 1-5

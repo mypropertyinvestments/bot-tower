@@ -3,13 +3,14 @@ title: Precog wARS
 floor: 04_prediction
 engine: predict
 mode: research
-description: ''
+description: Spanish desk for Precog wARS markets on Base and Arbitrum. Reports probabilities,
+  never trades.
 origin:
   directory: hft.md/grok-bots
   author: ferminrp
   grok_bot: https://x.ai/bot/7M8RpppF2AistbVbeEPyN
 source:
   kind: polymarket
-  search: ''
+  search: spanish desk
   limit: 5
-schedule: ''
+schedule: 0 */6 * * *

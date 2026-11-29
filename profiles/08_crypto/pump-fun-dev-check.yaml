@@ -3,14 +3,16 @@ title: pump.fun dev check
 floor: 08_crypto
 engine: marketdata
 mode: research
-description: ''
+description: Reads a pump.fun developer's history and holdings before you touch their
+  coin. No trades.
 origin:
   directory: hft.md/grok-bots
   author: pumpdatafun
   grok_bot: https://x.ai/bot/_YDgLvBN91gVc6aDdcD96
 source:
-  kind: yahoo
+  kind: hyperliquid
   symbols:
-  - SPY
-  range: 3mo
-schedule: ''
+  - XRP
+  interval: 1h
+  hours: 72
+schedule: '*/20 * * * *'

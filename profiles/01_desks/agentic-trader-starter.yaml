@@ -3,12 +3,14 @@ title: Agentic Trader Starter
 floor: 01_desks
 engine: desk
 mode: research
-description: ''
+description: Starter templates and skills for agent traders, including advanced order
+  types.
 origin:
   directory: hft.md/grok-bots
   author: MurrLincoln
   grok_bot: https://x.ai/bot/S7VvyfKxW0pP19XIZpQBo
 source:
-  topic: daily desk brief
+  topic: Starter templates and skills for agent traders, including advanced order
+    types.
   facts: {}
-schedule: ''
+schedule: 30 13 * * 1-5

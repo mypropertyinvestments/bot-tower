@@ -3,12 +3,12 @@ title: Quandora
 floor: 01_desks
 engine: desk
 mode: research
-description: ''
+description: Researches trading signals as a global AI hedge-fund builder.
 origin:
   directory: hft.md/grok-bots
   author: _1RICKk1
   grok_bot: https://x.ai/bot/aMdvJyS1ECeDG3GD2fnoD
 source:
-  topic: daily desk brief
+  topic: Researches trading signals as a global AI hedge-fund builder.
   facts: {}
-schedule: ''
+schedule: 30 13 * * 1-5

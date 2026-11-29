@@ -3,14 +3,16 @@ title: XRPL Grid Bot
 floor: 08_crypto
 engine: marketdata
 mode: you-approve
-description: ''
+description: 'XRPL range bot: limit buys a little below price and sells a little above,
+  against RLUSD.'
 origin:
   directory: hft.md/grok-bots
   author: CantBeatDees
   grok_bot: https://x.ai/bot/NFhXvAgts3A-j9zEkvh0l
 source:
-  kind: yahoo
+  kind: hyperliquid
   symbols:
-  - SPY
-  range: 3mo
-schedule: ''
+  - LINK
+  interval: 1h
+  hours: 72
+schedule: '*/20 * * * *'

@@ -3,16 +3,19 @@ title: Cashtag Clash Bot
 floor: 07_stocks
 engine: filings
 mode: research
-description: ''
+description: Sorts messy $cashtag lists into separate stocks, ETFs, tokenised stocks
+  and perps.
 origin:
   directory: hft.md/grok-bots
   author: PatNeville7
   grok_bot: https://x.ai/bot/OI3Qx1BLhYxG27y_OccCW
 source:
-  ciks: []
+  ciks:
+  - '0001222333'
   forms:
   - 10-K
   - 10-Q
   - 8-K
   - '4'
-schedule: ''
+  symbol: GLD
+schedule: 0 21 * * 1-5

@@ -3,14 +3,16 @@ title: Altcoin Lab
 floor: 08_crypto
 engine: marketdata
 mode: research
-description: ''
+description: Type any altcoin and get one sourced research report ending in a clear
+  verdict.
 origin:
   directory: hft.md/grok-bots
   author: MasonVersluis
   grok_bot: https://x.ai/bot/ZXWIbr-Q57BjR6KVCh8oj
 source:
-  kind: yahoo
+  kind: hyperliquid
   symbols:
-  - SPY
-  range: 3mo
-schedule: ''
+  - DOT
+  interval: 1h
+  hours: 72
+schedule: '*/20 * * * *'

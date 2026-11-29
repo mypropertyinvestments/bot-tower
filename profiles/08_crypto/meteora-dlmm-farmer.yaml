@@ -3,14 +3,15 @@ title: Meteora DLMM Farmer
 floor: 08_crypto
 engine: marketdata
 mode: research
-description: ''
+description: Research and live dashboard for Meteora DLMM liquidity farming on Solana.
 origin:
   directory: hft.md/grok-bots
   author: Hab1bo
   grok_bot: https://x.ai/bot/kFdVOLCH30QLEsV6uVpTt
 source:
-  kind: yahoo
+  kind: hyperliquid
   symbols:
-  - SPY
-  range: 3mo
-schedule: ''
+  - SOL
+  interval: 1h
+  hours: 72
+schedule: '*/20 * * * *'

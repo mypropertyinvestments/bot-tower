@@ -3,14 +3,19 @@ title: Chart Signals
 floor: 06_technicals
 engine: detector
 mode: research
-description: ''
+description: 'For beginners: teaches one chart signal at a time and sends a short
+  daily report on your watchlist.'
 origin:
   directory: hft.md/grok-bots
   author: HowieMcMahan
   grok_bot: https://x.ai/bot/rxWL-XVViISTtji33W8cv
 source:
   kind: yahoo
-  symbol: SPY
+  symbol: MU
   range: 3mo
-  rules: []
-schedule: ''
+schedule: '*/30 14-20 * * 1-5'
+rules:
+- indicator: ema_cross
+  fast: 20
+  slow: 50
+  side: long

@@ -3,16 +3,18 @@ title: InsiderMillions
 floor: 07_stocks
 engine: filings
 mode: research
-description: ''
+description: Short digest of $1M+ stock buys by officers and directors.
 origin:
   directory: hft.md/grok-bots
   author: rmarwah
   grok_bot: https://x.ai/bot/yaix3I-36pEloG1XpLVOb
 source:
-  ciks: []
+  ciks:
+  - '0001222333'
   forms:
   - 10-K
   - 10-Q
   - 8-K
   - '4'
-schedule: ''
+  symbol: GLD
+schedule: 0 21 * * 1-5

@@ -3,7 +3,8 @@ title: Stock Options Coach
 floor: 05_options
 engine: marketdata
 mode: research
-description: ''
+description: 'Chart-first options coach: type a ticker and get a filtered long-call
+  idea, with any unusual flow you paste checked.'
 origin:
   directory: hft.md/grok-bots
   author: darylldiwa
@@ -11,6 +12,7 @@ origin:
 source:
   kind: yahoo
   symbols:
-  - SPY
+  - COIN
   range: 3mo
-schedule: ''
+  option_intent: directional
+schedule: 45 14 * * 1-5

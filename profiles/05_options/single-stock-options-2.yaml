@@ -1,9 +1,9 @@
-name: single-stock-options-131
+name: single-stock-options-2
 title: Single-Stock Options
 floor: 05_options
 engine: marketdata
 mode: research
-description: ''
+description: On-demand same-day options report for any US ticker.
 origin:
   directory: hft.md/grok-bots
   author: SPCX100T
@@ -13,4 +13,5 @@ source:
   symbols:
   - SPY
   range: 3mo
-schedule: ''
+  option_intent: directional
+schedule: 45 14 * * 1-5

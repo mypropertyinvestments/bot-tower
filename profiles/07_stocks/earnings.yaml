@@ -3,16 +3,17 @@ title: Earnings
 floor: 07_stocks
 engine: filings
 mode: research
-description: ''
+description: 'Night-of earnings analyst: guidance against actuals, new forward numbers,
+  dropped metrics and dodged questions.'
 origin:
   directory: hft.md/grok-bots
   author: jethrojones
   grok_bot: https://x.ai/bot/1JYayaJyg0nYofCdzsF2Q
 source:
-  ciks: []
+  ciks:
+  - 0000002488
   forms:
-  - 10-K
-  - 10-Q
   - 8-K
-  - '4'
-schedule: ''
+  - 10-Q
+  symbol: AMD
+schedule: 0 21 * * 1-5

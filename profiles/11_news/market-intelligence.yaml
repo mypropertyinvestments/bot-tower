@@ -3,13 +3,13 @@ title: Market Intelligence
 floor: 11_news
 engine: news
 mode: research
-description: ''
+description: Tracks what people are talking about on X, Reddit, Hacker News and the
+  news.
 origin:
   directory: hft.md/grok-bots
   author: Av1dlive
   grok_bot: https://x.ai/bot/fikscKtQ-EYcDksv-L6dW
 source:
-  feeds:
-  - https://www.federalreserve.gov/feeds/press_all.xml
+  feeds: https://feeds.a.dj.com/rss/RSSMarketsMain.xml
   per_feed: 8
-schedule: ''
+schedule: '*/45 * * * *'

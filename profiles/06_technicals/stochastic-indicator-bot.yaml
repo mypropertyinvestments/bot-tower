@@ -3,14 +3,19 @@ title: Stochastic Indicator Bot
 floor: 06_technicals
 engine: detector
 mode: you-approve
-description: ''
+description: Finds Stochastic oscillator setups on your watchlist and writes an order
+  ticket for each.
 origin:
   directory: hft.md/grok-bots
   author: rightwingink1
   grok_bot: https://x.ai/bot/Ot1gCNj6aSVmMu2RBFmTv
 source:
   kind: yahoo
-  symbol: SPY
+  symbol: SOFI
   range: 3mo
-  rules: []
-schedule: ''
+schedule: '*/30 14-20 * * 1-5'
+rules:
+- indicator: ema_cross
+  fast: 20
+  slow: 50
+  side: long

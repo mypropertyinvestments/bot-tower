@@ -3,14 +3,16 @@ title: Paper Trader
 floor: 08_crypto
 engine: marketdata
 mode: paper
-description: ''
+description: Self-improving crypto paper trader with transparent rules and a journal
+  of every decision.
 origin:
   directory: hft.md/grok-bots
   author: Reuren95
   grok_bot: https://x.ai/bot/kwx2ekjOyVO728eto9PLA
 source:
-  kind: yahoo
+  kind: hyperliquid
   symbols:
-  - SPY
-  range: 3mo
-schedule: ''
+  - DOT
+  interval: 1h
+  hours: 72
+schedule: '*/20 * * * *'

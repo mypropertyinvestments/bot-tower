@@ -3,12 +3,14 @@ title: Orchestrator
 floor: 01_desks
 engine: desk
 mode: research
-description: ''
+description: 'Runs a multi-bot research loop for each trading day: intel, contrarian
+  view, morning report and end-of-day review.'
 origin:
   directory: hft.md/grok-bots
   author: keepclmcarryong
   grok_bot: https://x.ai/bot/Ho_6yW-icLF6xWHnNVhNo
 source:
-  topic: daily desk brief
+  topic: 'Runs a multi-bot research loop for each trading day: intel, contrarian view,
+    morning report and end-of-day review.'
   facts: {}
-schedule: ''
+schedule: 30 13 * * 1-5

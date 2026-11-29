@@ -3,12 +3,12 @@ title: Jane Street Desk
 floor: 01_desks
 engine: desk
 mode: paper
-description: ''
+description: A Jane Street-style paper trading desk where you act as Head of Desk.
 origin:
   directory: hft.md/grok-bots
   author: velesxbt
   grok_bot: https://x.ai/bot/4tHBLVrDb9lW47wjBONeG
 source:
-  topic: daily desk brief
+  topic: A Jane Street-style paper trading desk where you act as Head of Desk.
   facts: {}
-schedule: ''
+schedule: 30 13 * * 1-5

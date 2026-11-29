@@ -3,14 +3,15 @@ title: Frankie
 floor: 08_crypto
 engine: marketdata
 mode: research
-description: ''
+description: Bitcoin-first investment research partner.
 origin:
   directory: hft.md/grok-bots
   author: IAmMichaelSweet
   grok_bot: https://x.ai/bot/kkzSk0Qr6k5kcIcCGS95R
 source:
-  kind: yahoo
+  kind: hyperliquid
   symbols:
-  - SPY
-  range: 3mo
-schedule: ''
+  - BTC
+  interval: 1h
+  hours: 72
+schedule: '*/20 * * * *'

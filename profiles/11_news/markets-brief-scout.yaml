@@ -3,13 +3,12 @@ title: Markets Brief Scout
 floor: 11_news
 engine: news
 mode: research
-description: ''
+description: Weekday markets brief with dense sourced ticker cards.
 origin:
   directory: hft.md/grok-bots
   author: GainGlintGaz
   grok_bot: https://x.ai/bot/exSOooSSp0Pc4W_K9DQ4T
 source:
-  feeds:
-  - https://www.federalreserve.gov/feeds/press_all.xml
+  feeds: https://www.federalreserve.gov/feeds/press_monetary.xml
   per_feed: 8
-schedule: ''
+schedule: '*/45 * * * *'

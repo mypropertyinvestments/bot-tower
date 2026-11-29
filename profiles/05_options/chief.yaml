@@ -3,7 +3,8 @@ title: Chief
 floor: 05_options
 engine: marketdata
 mode: research
-description: ''
+description: 'Second brain for premium sellers: premium scans, hard exits before economic
+  data, keep-per-day math.'
 origin:
   directory: hft.md/grok-bots
   author: Ericmcfar
@@ -11,6 +12,7 @@ origin:
 source:
   kind: yahoo
   symbols:
-  - SPY
+  - RIVN
   range: 3mo
-schedule: ''
+  option_intent: income
+schedule: 45 14 * * 1-5

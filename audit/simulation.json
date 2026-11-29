@@ -1,0 +1,1057 @@
+{
+ "ts": "2026-11-29T12:17:12Z",
+ "summary": {
+  "windows": 105,
+  "trades": 105,
+  "wins": 43,
+  "win_rate": 41.0,
+  "avg_pnl_per_trade_pct": -0.557,
+  "avg_pnl_per_bot_pct": -3.438,
+  "bots_profitable": 10,
+  "bots_tested": 17,
+  "total_pnl_pct": -58.449,
+  "baseline_avg_pct": -0.382,
+  "beat_baseline": 2,
+  "long": 101,
+  "short": 4,
+  "rule_sets_tested": 17,
+  "cost_rt_pct": 0.13,
+  "horizon_h": 6,
+  "replay_days": 10,
+  "no_lookahead": true,
+  "per_bot": {
+   "bollinger-bands-bot": {
+    "n": 26,
+    "wins": 11,
+    "pnl": -9.325
+   },
+   "rsi-indicator-bot": {
+    "n": 24,
+    "wins": 10,
+    "pnl": -9.335
+   },
+   "9-ema-pullback-scanner": {
+    "n": 22,
+    "wins": 6,
+    "pnl": -16.925
+   },
+   "vwap-indicator-bot": {
+    "n": 13,
+    "wins": 4,
+    "pnl": -9.553
+   },
+   "chart-signals": {
+    "n": 1,
+    "wins": 1,
+    "pnl": 0.131
+   },
+   "elliott-wave-pro": {
+    "n": 1,
+    "wins": 1,
+    "pnl": 0.131
+   },
+   "exavior": {
+    "n": 1,
+    "wins": 1,
+    "pnl": 0.131
+   },
+   "northstar-analyst": {
+    "n": 1,
+    "wins": 1,
+    "pnl": 0.131
+   },
+   "shardib2-monitor": {
+    "n": 1,
+    "wins": 1,
+    "pnl": 0.131
+   },
+   "signal-sleeve": {
+    "n": 1,
+    "wins": 1,
+    "pnl": 0.131
+   },
+   "silent-chartographer": {
+    "n": 1,
+    "wins": 1,
+    "pnl": 0.131
+   },
+   "stochastic-indicator-bot": {
+    "n": 1,
+    "wins": 1,
+    "pnl": 0.131
+   },
+   "stockbroker-trade-ideas-watchlists": {
+    "n": 1,
+    "wins": 1,
+    "pnl": 0.131
+   },
+   "trading": {
+    "n": 1,
+    "wins": 1,
+    "pnl": 0.131
+   },
+   "compression-scanner-grok-bot": {
+    "n": 4,
+    "wins": 1,
+    "pnl": -4.975
+   },
+   "livermore": {
+    "n": 4,
+    "wins": 1,
+    "pnl": -4.975
+   },
+   "macd-indicator-bot": {
+    "n": 2,
+    "wins": 0,
+    "pnl": -4.671
+   }
+  }
+ },
+ "rows": [
+  {
+   "symbol": "SPY",
+   "bot": "bollinger-bands-bot",
+   "cut": "2026-11-16T14:30:00+00:00",
+   "side": "long",
+   "detail": "RSI(14)=29.1 < 30",
+   "baseline_pct": -0.542,
+   "pnl_pct": -0.672
+  },
+  {
+   "symbol": "SPY",
+   "bot": "rsi-indicator-bot",
+   "cut": "2026-11-16T14:30:00+00:00",
+   "side": "long",
+   "detail": "RSI(14)=29.1 < 30",
+   "baseline_pct": -0.542,
+   "pnl_pct": -0.672
+  },
+  {
+   "symbol": "SPY",
+   "bot": "bollinger-bands-bot",
+   "cut": "2026-11-17T14:30:00+00:00",
+   "side": "long",
+   "detail": "RSI(14)=27.4 < 30",
+   "baseline_pct": -0.574,
+   "pnl_pct": -0.704
+  },
+  {
+   "symbol": "SPY",
+   "bot": "rsi-indicator-bot",
+   "cut": "2026-11-17T14:30:00+00:00",
+   "side": "long",
+   "detail": "RSI(14)=27.4 < 30",
+   "baseline_pct": -0.574,
+   "pnl_pct": -0.704
+  },
+  {
+   "symbol": "SPY",
+   "bot": "bollinger-bands-bot",
+   "cut": "2026-11-18T14:30:00+00:00",
+   "side": "long",
+   "detail": "RSI(14)=27.6 < 30",
+   "baseline_pct": -0.216,
+   "pnl_pct": -0.346
+  },
+  {
+   "symbol": "SPY",
+   "bot": "rsi-indicator-bot",
+   "cut": "2026-11-18T14:30:00+00:00",
+   "side": "long",
+   "detail": "RSI(14)=27.6 < 30",
+   "baseline_pct": -0.216,
+   "pnl_pct": -0.346
+  },
+  {
+   "symbol": "SPY",
+   "bot": "bollinger-bands-bot",
+   "cut": "2026-11-20T14:30:00+00:00",
+   "side": "long",
+   "detail": "RSI(14)=16.5 < 30",
+   "baseline_pct": -2.757,
+   "pnl_pct": -2.887
+  },
+  {
+   "symbol": "SPY",
+   "bot": "rsi-indicator-bot",
+   "cut": "2026-11-20T14:30:00+00:00",
+   "side": "long",
+   "detail": "RSI(14)=16.5 < 30",
+   "baseline_pct": -2.757,
+   "pnl_pct": -2.887
+  },
+  {
+   "symbol": "SPY",
+   "bot": "9-ema-pullback-scanner",
+   "cut": "2026-11-23T14:30:00+00:00",
+   "side": "long",
+   "detail": "pullback to EMA9 706.94, held",
+   "baseline_pct": -0.516,
+   "pnl_pct": -0.646
+  },
+  {
+   "symbol": "SPY",
+   "bot": "vwap-indicator-bot",
+   "cut": "2026-11-23T14:30:00+00:00",
+   "side": "long",
+   "detail": "pullback to EMA20 714.46, held",
+   "baseline_pct": -0.516,
+   "pnl_pct": -0.646
+  },
+  {
+   "symbol": "SPY",
+   "bot": "bollinger-bands-bot",
+   "cut": "2026-11-25T14:30:00+00:00",
+   "side": "long",
+   "detail": "RSI(14)=19.5 < 30",
+   "baseline_pct": 2.591,
+   "pnl_pct": 2.461
+  },
+  {
+   "symbol": "SPY",
+   "bot": "rsi-indicator-bot",
+   "cut": "2026-11-25T14:30:00+00:00",
+   "side": "long",
+   "detail": "RSI(14)=19.5 < 30",
+   "baseline_pct": 2.591,
+   "pnl_pct": 2.461
+  },
+  {
+   "symbol": "QQQ",
+   "bot": "chart-signals",
+   "cut": "2026-11-12T14:30:00+00:00",
+   "side": "long",
+   "detail": "ema20/ema50 up cross",
+   "baseline_pct": 0.261,
+   "pnl_pct": 0.131
+  },
+  {
+   "symbol": "QQQ",
+   "bot": "elliott-wave-pro",
+   "cut": "2026-11-12T14:30:00+00:00",
+   "side": "long",
+   "detail": "ema20/ema50 up cross",
+   "baseline_pct": 0.261,
+   "pnl_pct": 0.131
+  },
+  {
+   "symbol": "QQQ",
+   "bot": "exavior",
+   "cut": "2026-11-12T14:30:00+00:00",
+   "side": "long",
+   "detail": "ema20/ema50 up cross",
+   "baseline_pct": 0.261,
+   "pnl_pct": 0.131
+  },
+  {
+   "symbol": "QQQ",
+   "bot": "northstar-analyst",
+   "cut": "2026-11-12T14:30:00+00:00",
+   "side": "long",
+   "detail": "ema20/ema50 up cross",
+   "baseline_pct": 0.261,
+   "pnl_pct": 0.131
+  },
+  {
+   "symbol": "QQQ",
+   "bot": "shardib2-monitor",
+   "cut": "2026-11-12T14:30:00+00:00",
+   "side": "long",
+   "detail": "ema20/ema50 up cross",
+   "baseline_pct": 0.261,
+   "pnl_pct": 0.131
+  },
+  {
+   "symbol": "QQQ",
+   "bot": "signal-sleeve",
+   "cut": "2026-11-12T14:30:00+00:00",
+   "side": "long",
+   "detail": "ema20/ema50 up cross",
+   "baseline_pct": 0.261,
+   "pnl_pct": 0.131
+  },
+  {
+   "symbol": "QQQ",
+   "bot": "silent-chartographer",
+   "cut": "2026-11-12T14:30:00+00:00",
+   "side": "long",
+   "detail": "ema20/ema50 up cross",
+   "baseline_pct": 0.261,
+   "pnl_pct": 0.131
+  },
+  {
+   "symbol": "QQQ",
+   "bot": "stochastic-indicator-bot",
+   "cut": "2026-11-12T14:30:00+00:00",
+   "side": "long",
+   "detail": "ema20/ema50 up cross",
+   "baseline_pct": 0.261,
+   "pnl_pct": 0.131
+  },
+  {
+   "symbol": "QQQ",
+   "bot": "stockbroker-trade-ideas-watchlists",
+   "cut": "2026-11-12T14:30:00+00:00",
+   "side": "long",
+   "detail": "ema20/ema50 up cross",
+   "baseline_pct": 0.261,
+   "pnl_pct": 0.131
+  },
+  {
+   "symbol": "QQQ",
+   "bot": "trading",
+   "cut": "2026-11-12T14:30:00+00:00",
+   "side": "long",
+   "detail": "ema20/ema50 up cross",
+   "baseline_pct": 0.261,
+   "pnl_pct": 0.131
+  },
+  {
+   "symbol": "QQQ",
+   "bot": "bollinger-bands-bot",
+   "cut": "2026-11-16T14:30:00+00:00",
+   "side": "long",
+   "detail": "RSI(14)=27.3 < 30",
+   "baseline_pct": -0.34,
+   "pnl_pct": -0.47
+  },
+  {
+   "symbol": "QQQ",
+   "bot": "rsi-indicator-bot",
+   "cut": "2026-11-16T14:30:00+00:00",
+   "side": "long",
+   "detail": "RSI(14)=27.3 < 30",
+   "baseline_pct": -0.34,
+   "pnl_pct": -0.47
+  },
+  {
+   "symbol": "QQQ",
+   "bot": "bollinger-bands-bot",
+   "cut": "2026-11-17T14:30:00+00:00",
+   "side": "long",
+   "detail": "RSI(14)=29.3 < 30",
+   "baseline_pct": -0.211,
+   "pnl_pct": -0.341
+  },
+  {
+   "symbol": "QQQ",
+   "bot": "rsi-indicator-bot",
+   "cut": "2026-11-17T14:30:00+00:00",
+   "side": "long",
+   "detail": "RSI(14)=29.3 < 30",
+   "baseline_pct": -0.211,
+   "pnl_pct": -0.341
+  },
+  {
+   "symbol": "QQQ",
+   "bot": "9-ema-pullback-scanner",
+   "cut": "2026-11-18T14:30:00+00:00",
+   "side": "long",
+   "detail": "pullback to EMA9 658.28, held",
+   "baseline_pct": -0.038,
+   "pnl_pct": -0.168
+  },
+  {
+   "symbol": "QQQ",
+   "bot": "9-ema-pullback-scanner",
+   "cut": "2026-11-19T14:30:00+00:00",
+   "side": "long",
+   "detail": "pullback to EMA9 659.78, held",
+   "baseline_pct": -2.768,
+   "pnl_pct": -2.898
+  },
+  {
+   "symbol": "QQQ",
+   "bot": "vwap-indicator-bot",
+   "cut": "2026-11-19T14:30:00+00:00",
+   "side": "long",
+   "detail": "pullback to EMA20 661.75, held",
+   "baseline_pct": -2.768,
+   "pnl_pct": -2.898
+  },
+  {
+   "symbol": "QQQ",
+   "bot": "bollinger-bands-bot",
+   "cut": "2026-11-20T14:30:00+00:00",
+   "side": "long",
+   "detail": "RSI(14)=23.2 < 30",
+   "baseline_pct": -3.509,
+   "pnl_pct": -3.639
+  },
+  {
+   "symbol": "QQQ",
+   "bot": "rsi-indicator-bot",
+   "cut": "2026-11-20T14:30:00+00:00",
+   "side": "long",
+   "detail": "RSI(14)=23.2 < 30",
+   "baseline_pct": -3.509,
+   "pnl_pct": -3.639
+  },
+  {
+   "symbol": "QQQ",
+   "bot": "9-ema-pullback-scanner",
+   "cut": "2026-11-23T14:30:00+00:00",
+   "side": "long",
+   "detail": "pullback to EMA9 630.33, held",
+   "baseline_pct": -0.725,
+   "pnl_pct": -0.855
+  },
+  {
+   "symbol": "QQQ",
+   "bot": "vwap-indicator-bot",
+   "cut": "2026-11-23T14:30:00+00:00",
+   "side": "long",
+   "detail": "pullback to EMA20 639.09, held",
+   "baseline_pct": -0.725,
+   "pnl_pct": -0.855
+  },
+  {
+   "symbol": "QQQ",
+   "bot": "bollinger-bands-bot",
+   "cut": "2026-11-25T14:30:00+00:00",
+   "side": "long",
+   "detail": "RSI(14)=16.0 < 30",
+   "baseline_pct": 3.818,
+   "pnl_pct": 3.688
+  },
+  {
+   "symbol": "QQQ",
+   "bot": "rsi-indicator-bot",
+   "cut": "2026-11-25T14:30:00+00:00",
+   "side": "long",
+   "detail": "RSI(14)=16.0 < 30",
+   "baseline_pct": 3.818,
+   "pnl_pct": 3.688
+  },
+  {
+   "symbol": "AAPL",
+   "bot": "9-ema-pullback-scanner",
+   "cut": "2026-11-12T14:30:00+00:00",
+   "side": "long",
+   "detail": "pullback to EMA9 354.43, held",
+   "baseline_pct": -0.829,
+   "pnl_pct": -0.959
+  },
+  {
+   "symbol": "AAPL",
+   "bot": "bollinger-bands-bot",
+   "cut": "2026-11-12T14:30:00+00:00",
+   "side": "short",
+   "detail": "RSI(14)=96.7 > 70",
+   "baseline_pct": -0.829,
+   "pnl_pct": 0.699
+  },
+  {
+   "symbol": "AAPL",
+   "bot": "compression-scanner-grok-bot",
+   "cut": "2026-11-12T14:30:00+00:00",
+   "side": "long",
+   "detail": "break 355.79 on 20-bar range",
+   "baseline_pct": -0.829,
+   "pnl_pct": -0.959
+  },
+  {
+   "symbol": "AAPL",
+   "bot": "livermore",
+   "cut": "2026-11-12T14:30:00+00:00",
+   "side": "long",
+   "detail": "break 355.79 on 20-bar range",
+   "baseline_pct": -0.829,
+   "pnl_pct": -0.959
+  },
+  {
+   "symbol": "AAPL",
+   "bot": "rsi-indicator-bot",
+   "cut": "2026-11-12T14:30:00+00:00",
+   "side": "short",
+   "detail": "RSI(14)=96.7 > 70",
+   "baseline_pct": -0.829,
+   "pnl_pct": 0.699
+  },
+  {
+   "symbol": "AAPL",
+   "bot": "9-ema-pullback-scanner",
+   "cut": "2026-11-13T14:30:00+00:00",
+   "side": "long",
+   "detail": "pullback to EMA9 355.89, held",
+   "baseline_pct": -0.425,
+   "pnl_pct": -0.555
+  },
+  {
+   "symbol": "AAPL",
+   "bot": "9-ema-pullback-scanner",
+   "cut": "2026-11-17T14:30:00+00:00",
+   "side": "long",
+   "detail": "pullback to EMA9 353.70, held",
+   "baseline_pct": -0.597,
+   "pnl_pct": -0.727
+  },
+  {
+   "symbol": "AAPL",
+   "bot": "9-ema-pullback-scanner",
+   "cut": "2026-11-18T14:30:00+00:00",
+   "side": "long",
+   "detail": "pullback to EMA9 352.20, held",
+   "baseline_pct": -0.272,
+   "pnl_pct": -0.402
+  },
+  {
+   "symbol": "AAPL",
+   "bot": "vwap-indicator-bot",
+   "cut": "2026-11-18T14:30:00+00:00",
+   "side": "long",
+   "detail": "pullback to EMA20 352.96, held",
+   "baseline_pct": -0.272,
+   "pnl_pct": -0.402
+  },
+  {
+   "symbol": "AAPL",
+   "bot": "bollinger-bands-bot",
+   "cut": "2026-11-19T14:30:00+00:00",
+   "side": "long",
+   "detail": "RSI(14)=29.1 < 30",
+   "baseline_pct": 0.112,
+   "pnl_pct": -0.018
+  },
+  {
+   "symbol": "AAPL",
+   "bot": "rsi-indicator-bot",
+   "cut": "2026-11-19T14:30:00+00:00",
+   "side": "long",
+   "detail": "RSI(14)=29.1 < 30",
+   "baseline_pct": 0.112,
+   "pnl_pct": -0.018
+  },
+  {
+   "symbol": "AAPL",
+   "bot": "bollinger-bands-bot",
+   "cut": "2026-11-20T14:30:00+00:00",
+   "side": "long",
+   "detail": "RSI(14)=28.7 < 30",
+   "baseline_pct": -1.786,
+   "pnl_pct": -1.916
+  },
+  {
+   "symbol": "AAPL",
+   "bot": "rsi-indicator-bot",
+   "cut": "2026-11-20T14:30:00+00:00",
+   "side": "long",
+   "detail": "RSI(14)=28.7 < 30",
+   "baseline_pct": -1.786,
+   "pnl_pct": -1.916
+  },
+  {
+   "symbol": "AAPL",
+   "bot": "9-ema-pullback-scanner",
+   "cut": "2026-11-23T14:30:00+00:00",
+   "side": "long",
+   "detail": "pullback to EMA9 346.63, held",
+   "baseline_pct": -0.444,
+   "pnl_pct": -0.574
+  },
+  {
+   "symbol": "AAPL",
+   "bot": "vwap-indicator-bot",
+   "cut": "2026-11-23T14:30:00+00:00",
+   "side": "long",
+   "detail": "pullback to EMA20 348.23, held",
+   "baseline_pct": -0.444,
+   "pnl_pct": -0.574
+  },
+  {
+   "symbol": "AAPL",
+   "bot": "9-ema-pullback-scanner",
+   "cut": "2026-11-24T14:30:00+00:00",
+   "side": "long",
+   "detail": "pullback to EMA9 349.48, held",
+   "baseline_pct": 0.785,
+   "pnl_pct": 0.655
+  },
+  {
+   "symbol": "AAPL",
+   "bot": "compression-scanner-grok-bot",
+   "cut": "2026-11-24T14:30:00+00:00",
+   "side": "long",
+   "detail": "break 351.40 on 20-bar range",
+   "baseline_pct": 0.785,
+   "pnl_pct": 0.655
+  },
+  {
+   "symbol": "AAPL",
+   "bot": "livermore",
+   "cut": "2026-11-24T14:30:00+00:00",
+   "side": "long",
+   "detail": "break 351.40 on 20-bar range",
+   "baseline_pct": 0.785,
+   "pnl_pct": 0.655
+  },
+  {
+   "symbol": "AAPL",
+   "bot": "vwap-indicator-bot",
+   "cut": "2026-11-24T14:30:00+00:00",
+   "side": "long",
+   "detail": "pullback to EMA20 349.13, held",
+   "baseline_pct": 0.785,
+   "pnl_pct": 0.655
+  },
+  {
+   "symbol": "NVDA",
+   "bot": "bollinger-bands-bot",
+   "cut": "2026-11-13T14:30:00+00:00",
+   "side": "long",
+   "detail": "RSI(14)=25.6 < 30",
+   "baseline_pct": 1.588,
+   "pnl_pct": 1.458
+  },
+  {
+   "symbol": "NVDA",
+   "bot": "rsi-indicator-bot",
+   "cut": "2026-11-13T14:30:00+00:00",
+   "side": "long",
+   "detail": "RSI(14)=25.6 < 30",
+   "baseline_pct": 1.588,
+   "pnl_pct": 1.458
+  },
+  {
+   "symbol": "NVDA",
+   "bot": "9-ema-pullback-scanner",
+   "cut": "2026-11-19T14:30:00+00:00",
+   "side": "long",
+   "detail": "pullback to EMA9 152.57, held",
+   "baseline_pct": -4.895,
+   "pnl_pct": -5.025
+  },
+  {
+   "symbol": "NVDA",
+   "bot": "bollinger-bands-bot",
+   "cut": "2026-11-20T14:30:00+00:00",
+   "side": "long",
+   "detail": "RSI(14)=16.7 < 30",
+   "baseline_pct": -9.321,
+   "pnl_pct": -9.451
+  },
+  {
+   "symbol": "NVDA",
+   "bot": "rsi-indicator-bot",
+   "cut": "2026-11-20T14:30:00+00:00",
+   "side": "long",
+   "detail": "RSI(14)=16.7 < 30",
+   "baseline_pct": -9.321,
+   "pnl_pct": -9.451
+  },
+  {
+   "symbol": "NVDA",
+   "bot": "9-ema-pullback-scanner",
+   "cut": "2026-11-23T14:30:00+00:00",
+   "side": "long",
+   "detail": "pullback to EMA9 141.97, held",
+   "baseline_pct": -2.827,
+   "pnl_pct": -2.957
+  },
+  {
+   "symbol": "NVDA",
+   "bot": "compression-scanner-grok-bot",
+   "cut": "2026-11-23T14:30:00+00:00",
+   "side": "long",
+   "detail": "break 153.51 on 20-bar range",
+   "baseline_pct": -2.827,
+   "pnl_pct": -2.957
+  },
+  {
+   "symbol": "NVDA",
+   "bot": "livermore",
+   "cut": "2026-11-23T14:30:00+00:00",
+   "side": "long",
+   "detail": "break 153.51 on 20-bar range",
+   "baseline_pct": -2.827,
+   "pnl_pct": -2.957
+  },
+  {
+   "symbol": "NVDA",
+   "bot": "macd-indicator-bot",
+   "cut": "2026-11-23T14:30:00+00:00",
+   "side": "long",
+   "detail": "MACD -4.155 x signal -5.204",
+   "baseline_pct": -2.827,
+   "pnl_pct": -2.957
+  },
+  {
+   "symbol": "NVDA",
+   "bot": "vwap-indicator-bot",
+   "cut": "2026-11-23T14:30:00+00:00",
+   "side": "long",
+   "detail": "pullback to EMA20 144.67, held",
+   "baseline_pct": -2.827,
+   "pnl_pct": -2.957
+  },
+  {
+   "symbol": "NVDA",
+   "bot": "bollinger-bands-bot",
+   "cut": "2026-11-25T14:30:00+00:00",
+   "side": "long",
+   "detail": "RSI(14)=16.0 < 30",
+   "baseline_pct": 4.181,
+   "pnl_pct": 4.051
+  },
+  {
+   "symbol": "NVDA",
+   "bot": "rsi-indicator-bot",
+   "cut": "2026-11-25T14:30:00+00:00",
+   "side": "long",
+   "detail": "RSI(14)=16.0 < 30",
+   "baseline_pct": 4.181,
+   "pnl_pct": 4.051
+  },
+  {
+   "symbol": "MSFT",
+   "bot": "9-ema-pullback-scanner",
+   "cut": "2026-11-12T14:30:00+00:00",
+   "side": "long",
+   "detail": "pullback to EMA9 524.42, held",
+   "baseline_pct": -0.572,
+   "pnl_pct": -0.702
+  },
+  {
+   "symbol": "MSFT",
+   "bot": "bollinger-bands-bot",
+   "cut": "2026-11-17T14:30:00+00:00",
+   "side": "long",
+   "detail": "507.58 below lower band 513.45",
+   "baseline_pct": -0.251,
+   "pnl_pct": -0.381
+  },
+  {
+   "symbol": "MSFT",
+   "bot": "9-ema-pullback-scanner",
+   "cut": "2026-11-19T14:30:00+00:00",
+   "side": "long",
+   "detail": "pullback to EMA9 509.22, held",
+   "baseline_pct": -3.819,
+   "pnl_pct": -3.949
+  },
+  {
+   "symbol": "MSFT",
+   "bot": "vwap-indicator-bot",
+   "cut": "2026-11-19T14:30:00+00:00",
+   "side": "long",
+   "detail": "pullback to EMA20 510.76, held",
+   "baseline_pct": -3.819,
+   "pnl_pct": -3.949
+  },
+  {
+   "symbol": "MSFT",
+   "bot": "9-ema-pullback-scanner",
+   "cut": "2026-11-23T14:30:00+00:00",
+   "side": "long",
+   "detail": "pullback to EMA9 493.62, held",
+   "baseline_pct": -2.159,
+   "pnl_pct": -2.289
+  },
+  {
+   "symbol": "MSFT",
+   "bot": "vwap-indicator-bot",
+   "cut": "2026-11-23T14:30:00+00:00",
+   "side": "long",
+   "detail": "pullback to EMA20 498.51, held",
+   "baseline_pct": -2.159,
+   "pnl_pct": -2.289
+  },
+  {
+   "symbol": "MSFT",
+   "bot": "bollinger-bands-bot",
+   "cut": "2026-11-25T14:30:00+00:00",
+   "side": "long",
+   "detail": "RSI(14)=24.4 < 30",
+   "baseline_pct": 2.21,
+   "pnl_pct": 2.08
+  },
+  {
+   "symbol": "MSFT",
+   "bot": "rsi-indicator-bot",
+   "cut": "2026-11-25T14:30:00+00:00",
+   "side": "long",
+   "detail": "RSI(14)=24.4 < 30",
+   "baseline_pct": 2.21,
+   "pnl_pct": 2.08
+  },
+  {
+   "symbol": "TSLA",
+   "bot": "9-ema-pullback-scanner",
+   "cut": "2026-11-12T14:30:00+00:00",
+   "side": "long",
+   "detail": "pullback to EMA9 389.23, held",
+   "baseline_pct": 2.007,
+   "pnl_pct": 1.877
+  },
+  {
+   "symbol": "TSLA",
+   "bot": "bollinger-bands-bot",
+   "cut": "2026-11-12T14:30:00+00:00",
+   "side": "short",
+   "detail": "RSI(14)=78.3 > 70",
+   "baseline_pct": 2.007,
+   "pnl_pct": -2.137
+  },
+  {
+   "symbol": "TSLA",
+   "bot": "rsi-indicator-bot",
+   "cut": "2026-11-12T14:30:00+00:00",
+   "side": "short",
+   "detail": "RSI(14)=78.3 > 70",
+   "baseline_pct": 2.007,
+   "pnl_pct": -2.137
+  },
+  {
+   "symbol": "TSLA",
+   "bot": "bollinger-bands-bot",
+   "cut": "2026-11-16T14:30:00+00:00",
+   "side": "long",
+   "detail": "377.81 below lower band 383.47",
+   "baseline_pct": 0.521,
+   "pnl_pct": 0.391
+  },
+  {
+   "symbol": "TSLA",
+   "bot": "9-ema-pullback-scanner",
+   "cut": "2026-11-18T14:30:00+00:00",
+   "side": "long",
+   "detail": "pullback to EMA9 380.51, held",
+   "baseline_pct": 0.477,
+   "pnl_pct": 0.347
+  },
+  {
+   "symbol": "TSLA",
+   "bot": "bollinger-bands-bot",
+   "cut": "2026-11-20T14:30:00+00:00",
+   "side": "long",
+   "detail": "RSI(14)=21.1 < 30",
+   "baseline_pct": -4.82,
+   "pnl_pct": -4.95
+  },
+  {
+   "symbol": "TSLA",
+   "bot": "rsi-indicator-bot",
+   "cut": "2026-11-20T14:30:00+00:00",
+   "side": "long",
+   "detail": "RSI(14)=21.1 < 30",
+   "baseline_pct": -4.82,
+   "pnl_pct": -4.95
+  },
+  {
+   "symbol": "TSLA",
+   "bot": "9-ema-pullback-scanner",
+   "cut": "2026-11-23T14:30:00+00:00",
+   "side": "long",
+   "detail": "pullback to EMA9 363.00, held",
+   "baseline_pct": -1.584,
+   "pnl_pct": -1.714
+  },
+  {
+   "symbol": "TSLA",
+   "bot": "compression-scanner-grok-bot",
+   "cut": "2026-11-23T14:30:00+00:00",
+   "side": "long",
+   "detail": "break 385.36 on 20-bar range",
+   "baseline_pct": -1.584,
+   "pnl_pct": -1.714
+  },
+  {
+   "symbol": "TSLA",
+   "bot": "livermore",
+   "cut": "2026-11-23T14:30:00+00:00",
+   "side": "long",
+   "detail": "break 385.36 on 20-bar range",
+   "baseline_pct": -1.584,
+   "pnl_pct": -1.714
+  },
+  {
+   "symbol": "TSLA",
+   "bot": "macd-indicator-bot",
+   "cut": "2026-11-23T14:30:00+00:00",
+   "side": "long",
+   "detail": "MACD -5.982 x signal -6.008",
+   "baseline_pct": -1.584,
+   "pnl_pct": -1.714
+  },
+  {
+   "symbol": "TSLA",
+   "bot": "vwap-indicator-bot",
+   "cut": "2026-11-23T14:30:00+00:00",
+   "side": "long",
+   "detail": "pullback to EMA20 368.04, held",
+   "baseline_pct": -1.584,
+   "pnl_pct": -1.714
+  },
+  {
+   "symbol": "TSLA",
+   "bot": "vwap-indicator-bot",
+   "cut": "2026-11-24T14:30:00+00:00",
+   "side": "long",
+   "detail": "pullback to EMA20 377.10, held",
+   "baseline_pct": 2.004,
+   "pnl_pct": 1.874
+  },
+  {
+   "symbol": "TSLA",
+   "bot": "bollinger-bands-bot",
+   "cut": "2026-11-25T14:30:00+00:00",
+   "side": "long",
+   "detail": "RSI(14)=20.8 < 30",
+   "baseline_pct": 4.725,
+   "pnl_pct": 4.595
+  },
+  {
+   "symbol": "TSLA",
+   "bot": "rsi-indicator-bot",
+   "cut": "2026-11-25T14:30:00+00:00",
+   "side": "long",
+   "detail": "RSI(14)=20.8 < 30",
+   "baseline_pct": 4.725,
+   "pnl_pct": 4.595
+  },
+  {
+   "symbol": "AMD",
+   "bot": "bollinger-bands-bot",
+   "cut": "2026-11-17T14:30:00+00:00",
+   "side": "long",
+   "detail": "RSI(14)=28.4 < 30",
+   "baseline_pct": 0.325,
+   "pnl_pct": 0.195
+  },
+  {
+   "symbol": "AMD",
+   "bot": "rsi-indicator-bot",
+   "cut": "2026-11-17T14:30:00+00:00",
+   "side": "long",
+   "detail": "RSI(14)=28.4 < 30",
+   "baseline_pct": 0.325,
+   "pnl_pct": 0.195
+  },
+  {
+   "symbol": "AMD",
+   "bot": "9-ema-pullback-scanner",
+   "cut": "2026-11-18T14:30:00+00:00",
+   "side": "long",
+   "detail": "pullback to EMA9 502.02, held",
+   "baseline_pct": 3.544,
+   "pnl_pct": 3.414
+  },
+  {
+   "symbol": "AMD",
+   "bot": "vwap-indicator-bot",
+   "cut": "2026-11-18T14:30:00+00:00",
+   "side": "long",
+   "detail": "pullback to EMA20 510.08, held",
+   "baseline_pct": 3.544,
+   "pnl_pct": 3.414
+  },
+  {
+   "symbol": "AMD",
+   "bot": "bollinger-bands-bot",
+   "cut": "2026-11-20T14:30:00+00:00",
+   "side": "long",
+   "detail": "RSI(14)=28.8 < 30",
+   "baseline_pct": -6.586,
+   "pnl_pct": -6.716
+  },
+  {
+   "symbol": "AMD",
+   "bot": "rsi-indicator-bot",
+   "cut": "2026-11-20T14:30:00+00:00",
+   "side": "long",
+   "detail": "RSI(14)=28.8 < 30",
+   "baseline_pct": -6.586,
+   "pnl_pct": -6.716
+  },
+  {
+   "symbol": "AMD",
+   "bot": "9-ema-pullback-scanner",
+   "cut": "2026-11-23T14:30:00+00:00",
+   "side": "long",
+   "detail": "pullback to EMA9 447.14, held",
+   "baseline_pct": -1.506,
+   "pnl_pct": -1.636
+  },
+  {
+   "symbol": "AMD",
+   "bot": "bollinger-bands-bot",
+   "cut": "2026-11-25T14:30:00+00:00",
+   "side": "long",
+   "detail": "RSI(14)=18.3 < 30",
+   "baseline_pct": 8.562,
+   "pnl_pct": 8.432
+  },
+  {
+   "symbol": "AMD",
+   "bot": "rsi-indicator-bot",
+   "cut": "2026-11-25T14:30:00+00:00",
+   "side": "long",
+   "detail": "RSI(14)=18.3 < 30",
+   "baseline_pct": 8.562,
+   "pnl_pct": 8.432
+  },
+  {
+   "symbol": "META",
+   "bot": "bollinger-bands-bot",
+   "cut": "2026-11-12T14:30:00+00:00",
+   "side": "long",
+   "detail": "RSI(14)=26.7 < 30",
+   "baseline_pct": 0.294,
+   "pnl_pct": 0.164
+  },
+  {
+   "symbol": "META",
+   "bot": "rsi-indicator-bot",
+   "cut": "2026-11-12T14:30:00+00:00",
+   "side": "long",
+   "detail": "RSI(14)=26.7 < 30",
+   "baseline_pct": 0.294,
+   "pnl_pct": 0.164
+  },
+  {
+   "symbol": "META",
+   "bot": "9-ema-pullback-scanner",
+   "cut": "2026-11-13T14:30:00+00:00",
+   "side": "long",
+   "detail": "pullback to EMA9 626.49, held",
+   "baseline_pct": 2.18,
+   "pnl_pct": 2.05
+  },
+  {
+   "symbol": "META",
+   "bot": "bollinger-bands-bot",
+   "cut": "2026-11-20T14:30:00+00:00",
+   "side": "long",
+   "detail": "RSI(14)=17.8 < 30",
+   "baseline_pct": -2.781,
+   "pnl_pct": -2.911
+  },
+  {
+   "symbol": "META",
+   "bot": "rsi-indicator-bot",
+   "cut": "2026-11-20T14:30:00+00:00",
+   "side": "long",
+   "detail": "RSI(14)=17.8 < 30",
+   "baseline_pct": -2.781,
+   "pnl_pct": -2.911
+  },
+  {
+   "symbol": "META",
+   "bot": "9-ema-pullback-scanner",
+   "cut": "2026-11-23T14:30:00+00:00",
+   "side": "long",
+   "detail": "pullback to EMA9 577.69, held",
+   "baseline_pct": 0.918,
+   "pnl_pct": 0.788
+  },
+  {
+   "symbol": "META",
+   "bot": "vwap-indicator-bot",
+   "cut": "2026-11-23T14:30:00+00:00",
+   "side": "long",
+   "detail": "pullback to EMA20 589.86, held",
+   "baseline_pct": 0.918,
+   "pnl_pct": 0.788
+  }
+ ]
+}

@@ -3,16 +3,19 @@ title: Research Lead
 floor: 07_stocks
 engine: filings
 mode: research
-description: ''
+description: Fans research out across financials, products, pipeline and risk, then
+  merges it into one ticker memo.
 origin:
   directory: hft.md/grok-bots
   author: TraderScottyS
   grok_bot: https://x.ai/bot/sF0FLiic1qUdaYsqoHtBL
 source:
-  ciks: []
+  ciks:
+  - 0001818874
   forms:
   - 10-K
   - 10-Q
   - 8-K
   - '4'
-schedule: ''
+  symbol: SOFI
+schedule: 0 21 * * 1-5

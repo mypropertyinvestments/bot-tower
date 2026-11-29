@@ -3,13 +3,15 @@ title: 'Hackobar: AI News'
 floor: 12_ainews
 engine: news
 mode: research
-description: ''
+description: Daily AI news roundup. Ask for a day, a week, one story, or one source
+  such as HN, GitHub, arXiv or Reddit.
 origin:
   directory: hft.md/grok-bots
   author: ''
   grok_bot: https://x.ai/bot/NqKStLgrdwU4lQY8_Qp1C
 source:
   feeds:
-  - https://www.federalreserve.gov/feeds/press_all.xml
+  - https://openai.com/news/rss.xml
+  - https://www.technologyreview.com/topic/artificial-intelligence/feed
   per_feed: 8
-schedule: ''
+schedule: 0 */3 * * *

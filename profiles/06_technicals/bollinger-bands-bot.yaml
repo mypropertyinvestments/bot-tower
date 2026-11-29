@@ -3,14 +3,29 @@ title: Bollinger Bands Bot
 floor: 06_technicals
 engine: detector
 mode: you-approve
-description: ''
+description: Finds Bollinger Band mean-reversion setups on your watchlist and writes
+  an order ticket for each.
 origin:
   directory: hft.md/grok-bots
   author: rightwingink1
   grok_bot: https://x.ai/bot/fDmwgQ07GDRQrE-gZTgwN
 source:
   kind: yahoo
-  symbol: SPY
+  symbol: INTC
   range: 3mo
-  rules: []
-schedule: ''
+schedule: '*/30 14-20 * * 1-5'
+rules:
+- indicator: rsi
+  period: 14
+  op: '>'
+  value: 70
+  side: short
+- indicator: rsi
+  period: 14
+  op: <
+  value: 30
+  side: long
+- indicator: bb_break
+  period: 20
+  sd: 2
+  side: long

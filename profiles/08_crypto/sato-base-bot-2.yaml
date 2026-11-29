@@ -1,16 +1,17 @@
-name: sato-base-bot-225
+name: sato-base-bot-2
 title: Sato Base Bot
 floor: 08_crypto
 engine: marketdata
 mode: you-approve
-description: ''
+description: Agent with its own Base wallet that swaps tokens inside limits you set.
 origin:
   directory: hft.md/grok-bots
   author: satohub
   grok_bot: https://x.ai/bot/9oAPhd9MbGIWmpO7oE5Fa
 source:
-  kind: yahoo
+  kind: hyperliquid
   symbols:
-  - SPY
-  range: 3mo
-schedule: ''
+  - PEPE
+  interval: 1h
+  hours: 72
+schedule: '*/20 * * * *'

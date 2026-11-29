@@ -3,14 +3,16 @@ title: Web3 Crypto
 floor: 08_crypto
 engine: marketdata
 mode: research
-description: ''
+description: Beginner guide to DeFi and play-to-earn games, with a weekly news briefing
+  and a lesson plan.
 origin:
   directory: hft.md/grok-bots
   author: Raester41
   grok_bot: https://x.ai/bot/F6GRww2AYVsAT2HajH5CK
 source:
-  kind: yahoo
+  kind: hyperliquid
   symbols:
-  - SPY
-  range: 3mo
-schedule: ''
+  - NEAR
+  interval: 1h
+  hours: 72
+schedule: '*/20 * * * *'

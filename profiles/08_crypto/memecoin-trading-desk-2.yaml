@@ -1,16 +1,17 @@
-name: memecoin-trading-desk-120
+name: memecoin-trading-desk-2
 title: Memecoin Trading Desk
 floor: 08_crypto
 engine: marketdata
 mode: research
-description: ''
+description: Research-first memecoin desk that journals every coin it scouts.
 origin:
   directory: hft.md/grok-bots
   author: c0rtex1100X
   grok_bot: https://x.ai/bot/NsCDfZMFctaP1WIp_48k4
 source:
-  kind: yahoo
+  kind: hyperliquid
   symbols:
-  - SPY
-  range: 3mo
-schedule: ''
+  - ARB
+  interval: 1h
+  hours: 72
+schedule: '*/20 * * * *'

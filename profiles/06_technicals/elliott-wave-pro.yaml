@@ -3,14 +3,19 @@ title: Elliott Wave Pro
 floor: 06_technicals
 engine: detector
 mode: research
-description: ''
+description: 'Elliott Wave analyst for liquid crypto and stocks: labels structure,
+  Fibonacci targets and the invalidation level.'
 origin:
   directory: hft.md/grok-bots
   author: BitrockLLC
   grok_bot: https://x.ai/bot/SbsjQzSlRFqIXosjenXH7
 source:
   kind: yahoo
-  symbol: SPY
+  symbol: GLD
   range: 3mo
-  rules: []
-schedule: ''
+schedule: '*/30 14-20 * * 1-5'
+rules:
+- indicator: ema_cross
+  fast: 20
+  slow: 50
+  side: long

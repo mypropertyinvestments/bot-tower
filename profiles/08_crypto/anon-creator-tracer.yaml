@@ -3,14 +3,15 @@ title: Anon Creator Tracer
 floor: 08_crypto
 engine: marketdata
 mode: research
-description: ''
+description: Traces every token launched by the same creator on anoncoin.it.
 origin:
   directory: hft.md/grok-bots
   author: CryptonXplorer
   grok_bot: https://x.ai/bot/TmvqHdhwp6ksXPODatG_j
 source:
-  kind: yahoo
+  kind: hyperliquid
   symbols:
-  - SPY
-  range: 3mo
-schedule: ''
+  - BTC
+  interval: 1h
+  hours: 72
+schedule: '*/20 * * * *'

@@ -3,7 +3,8 @@ title: Volatility News Alert Bot
 floor: 10_macro
 engine: macro
 mode: research
-description: ''
+description: Tracks high-impact economic releases with a daily overview and reminders
+  24 hours, 12 hours and 1 hour before each one.
 origin:
   directory: hft.md/grok-bots
   author: Gautamguptagg
@@ -12,5 +13,5 @@ source:
   series:
   - DGS10
   - DGS2
-  - EFFR
-schedule: ''
+  - T10Y2Y
+schedule: 0 12 * * 1-5

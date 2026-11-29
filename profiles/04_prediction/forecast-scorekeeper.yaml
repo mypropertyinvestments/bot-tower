@@ -3,13 +3,14 @@ title: Forecast Scorekeeper
 floor: 04_prediction
 engine: predict
 mode: research
-description: ''
+description: Keeps an honest scorecard of yes/no forecasts on Kalshi, Polymarket and
+  others, so you see who is actually calibrated.
 origin:
   directory: hft.md/grok-bots
   author: vinniepinto
   grok_bot: https://x.ai/bot/gbPj0Esi9ci4mEGymwXFK
 source:
   kind: polymarket
-  search: ''
+  search: fed rate
   limit: 5
-schedule: ''
+schedule: 0 */6 * * *

@@ -3,13 +3,12 @@ title: Market Sentiment Bot
 floor: 11_news
 engine: news
 mode: research
-description: ''
+description: Scores US risk assets from 1 to 10 with an overall market card.
 origin:
   directory: hft.md/grok-bots
   author: Itachidata
   grok_bot: https://x.ai/bot/dpEIOmZE65XCVEnPJUp_-
 source:
-  feeds:
-  - https://www.federalreserve.gov/feeds/press_all.xml
+  feeds: https://www.federalreserve.gov/feeds/press_monetary.xml
   per_feed: 8
-schedule: ''
+schedule: '*/45 * * * *'
