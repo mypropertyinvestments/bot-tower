@@ -1,0 +1,16 @@
+name: chart-signals
+title: Chart Signals
+floor: 06_technicals
+engine: detector
+mode: research
+description: ''
+origin:
+  directory: hft.md/grok-bots
+  author: HowieMcMahan
+  grok_bot: https://x.ai/bot/rxWL-XVViISTtji33W8cv
+source:
+  kind: yahoo
+  symbol: SPY
+  range: 3mo
+  rules: []
+schedule: ''

@@ -1,0 +1,18 @@
+name: laggy8
+title: Laggy8
+floor: 07_stocks
+engine: filings
+mode: you-approve
+description: ''
+origin:
+  directory: hft.md/grok-bots
+  author: SachivM99
+  grok_bot: https://x.ai/bot/DJxhVgQKuBjt5Ty0Q4DaY
+source:
+  ciks: []
+  forms:
+  - 10-K
+  - 10-Q
+  - 8-K
+  - '4'
+schedule: ''

@@ -1,0 +1,18 @@
+name: invest-dd
+title: Invest DD
+floor: 07_stocks
+engine: filings
+mode: research
+description: ''
+origin:
+  directory: hft.md/grok-bots
+  author: iammutex
+  grok_bot: https://x.ai/bot/S6LUcG5yeDYV-GglG7_FO
+source:
+  ciks: []
+  forms:
+  - 10-K
+  - 10-Q
+  - 8-K
+  - '4'
+schedule: ''

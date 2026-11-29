@@ -1,0 +1,16 @@
+name: memecoin-trading-desk-120
+title: Memecoin Trading Desk
+floor: 08_crypto
+engine: marketdata
+mode: research
+description: ''
+origin:
+  directory: hft.md/grok-bots
+  author: c0rtex1100X
+  grok_bot: https://x.ai/bot/NsCDfZMFctaP1WIp_48k4
+source:
+  kind: yahoo
+  symbols:
+  - SPY
+  range: 3mo
+schedule: ''

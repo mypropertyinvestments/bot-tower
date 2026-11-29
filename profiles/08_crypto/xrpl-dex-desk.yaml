@@ -1,0 +1,16 @@
+name: xrpl-dex-desk
+title: XRPL DEX Desk
+floor: 08_crypto
+engine: marketdata
+mode: you-approve
+description: ''
+origin:
+  directory: hft.md/grok-bots
+  author: CobblrLabsBot
+  grok_bot: https://x.ai/bot/fLlhdZ9If8ng8lJcTfgP3
+source:
+  kind: yahoo
+  symbols:
+  - SPY
+  range: 3mo
+schedule: ''

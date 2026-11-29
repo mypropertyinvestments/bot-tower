@@ -1,0 +1,16 @@
+name: blockchain-data-expert
+title: Blockchain Data Expert
+floor: 08_crypto
+engine: marketdata
+mode: research
+description: ''
+origin:
+  directory: hft.md/grok-bots
+  author: data_nexus
+  grok_bot: https://x.ai/bot/eyFr_G8h9UmrQHNpZpNfx
+source:
+  kind: yahoo
+  symbols:
+  - SPY
+  range: 3mo
+schedule: ''

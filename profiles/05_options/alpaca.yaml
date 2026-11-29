@@ -1,0 +1,16 @@
+name: alpaca
+title: Alpaca
+floor: 05_options
+engine: marketdata
+mode: paper
+description: ''
+origin:
+  directory: hft.md/grok-bots
+  author: swartzendruber
+  grok_bot: https://x.ai/bot/O9GVEhA_dlBr1uxomyy8L
+source:
+  kind: yahoo
+  symbols:
+  - SPY
+  range: 3mo
+schedule: ''

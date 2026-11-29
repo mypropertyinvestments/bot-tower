@@ -1,0 +1,16 @@
+name: mercado-br
+title: Mercado BR
+floor: 10_macro
+engine: macro
+mode: research
+description: ''
+origin:
+  directory: hft.md/grok-bots
+  author: colkito
+  grok_bot: https://x.ai/bot/ln5g2Jf_Vq36njbCIs9dc
+source:
+  series:
+  - DGS10
+  - DGS2
+  - EFFR
+schedule: ''

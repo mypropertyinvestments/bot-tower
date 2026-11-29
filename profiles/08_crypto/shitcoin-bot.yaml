@@ -1,0 +1,16 @@
+name: shitcoin-bot
+title: Shitcoin Bot
+floor: 08_crypto
+engine: marketdata
+mode: you-approve
+description: ''
+origin:
+  directory: hft.md/grok-bots
+  author: mikepat711
+  grok_bot: https://x.ai/bot/FZ2y08eidLg4yvW5ygz01
+source:
+  kind: yahoo
+  symbols:
+  - SPY
+  range: 3mo
+schedule: ''

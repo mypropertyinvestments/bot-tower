@@ -1,0 +1,18 @@
+name: grokinhood
+title: Grokinhood
+floor: 07_stocks
+engine: filings
+mode: you-approve
+description: ''
+origin:
+  directory: hft.md/grok-bots
+  author: itll_do
+  grok_bot: https://x.ai/bot/0dutdroToJ4yVB7xHHGCJ
+source:
+  ciks: []
+  forms:
+  - 10-K
+  - 10-Q
+  - 8-K
+  - '4'
+schedule: ''

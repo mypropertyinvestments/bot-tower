@@ -1,0 +1,15 @@
+name: launch-radar
+title: Launch Radar
+floor: 12_ainews
+engine: news
+mode: research
+description: ''
+origin:
+  directory: hft.md/grok-bots
+  author: pratikg
+  grok_bot: https://x.ai/bot/W1ZunrS8__smXWvDglTtH
+source:
+  feeds:
+  - https://www.federalreserve.gov/feeds/press_all.xml
+  per_feed: 8
+schedule: ''

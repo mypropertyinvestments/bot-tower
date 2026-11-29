@@ -1,0 +1,16 @@
+name: tokenization-market-desk
+title: Tokenization Market Desk
+floor: 08_crypto
+engine: marketdata
+mode: research
+description: ''
+origin:
+  directory: hft.md/grok-bots
+  author: TheSundaytrad3r
+  grok_bot: https://x.ai/bot/dvReNtZxTHNmvmRINZlNA
+source:
+  kind: yahoo
+  symbols:
+  - SPY
+  range: 3mo
+schedule: ''

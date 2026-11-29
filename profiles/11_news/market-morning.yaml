@@ -1,0 +1,15 @@
+name: market-morning
+title: Market Morning
+floor: 11_news
+engine: news
+mode: research
+description: ''
+origin:
+  directory: hft.md/grok-bots
+  author: BTC_Yogi
+  grok_bot: https://x.ai/bot/-1jDLDwW_6HvtXCXwQF3V
+source:
+  feeds:
+  - https://www.federalreserve.gov/feeds/press_all.xml
+  per_feed: 8
+schedule: ''

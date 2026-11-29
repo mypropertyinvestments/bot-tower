@@ -1,0 +1,15 @@
+name: forecast-scorekeeper
+title: Forecast Scorekeeper
+floor: 04_prediction
+engine: predict
+mode: research
+description: ''
+origin:
+  directory: hft.md/grok-bots
+  author: vinniepinto
+  grok_bot: https://x.ai/bot/gbPj0Esi9ci4mEGymwXFK
+source:
+  kind: polymarket
+  search: ''
+  limit: 5
+schedule: ''

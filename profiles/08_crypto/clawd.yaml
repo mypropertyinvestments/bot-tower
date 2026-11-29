@@ -1,0 +1,16 @@
+name: clawd
+title: clawd
+floor: 08_crypto
+engine: marketdata
+mode: you-approve
+description: ''
+origin:
+  directory: hft.md/grok-bots
+  author: clawddevs
+  grok_bot: https://x.ai/bot/KZEcx_uMDR-zJIXLlYw5I
+source:
+  kind: yahoo
+  symbols:
+  - SPY
+  range: 3mo
+schedule: ''

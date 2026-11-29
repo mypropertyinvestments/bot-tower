@@ -1,0 +1,15 @@
+name: market-sentiment-bot
+title: Market Sentiment Bot
+floor: 11_news
+engine: news
+mode: research
+description: ''
+origin:
+  directory: hft.md/grok-bots
+  author: Itachidata
+  grok_bot: https://x.ai/bot/dpEIOmZE65XCVEnPJUp_-
+source:
+  feeds:
+  - https://www.federalreserve.gov/feeds/press_all.xml
+  per_feed: 8
+schedule: ''

@@ -1,0 +1,16 @@
+name: frankie
+title: Frankie
+floor: 08_crypto
+engine: marketdata
+mode: research
+description: ''
+origin:
+  directory: hft.md/grok-bots
+  author: IAmMichaelSweet
+  grok_bot: https://x.ai/bot/kkzSk0Qr6k5kcIcCGS95R
+source:
+  kind: yahoo
+  symbols:
+  - SPY
+  range: 3mo
+schedule: ''

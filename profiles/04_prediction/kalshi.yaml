@@ -1,0 +1,15 @@
+name: kalshi
+title: Kalshi
+floor: 04_prediction
+engine: predict
+mode: research
+description: ''
+origin:
+  directory: hft.md/grok-bots
+  author: WorkWithJodi
+  grok_bot: https://x.ai/bot/qdwm8-zhhSfaenUa6DIjD
+source:
+  kind: polymarket
+  search: ''
+  limit: 5
+schedule: ''

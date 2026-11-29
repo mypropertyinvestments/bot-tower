@@ -1,0 +1,15 @@
+name: the-morning-light-newspaper
+title: The Morning Light (Newspaper)
+floor: 11_news
+engine: news
+mode: research
+description: ''
+origin:
+  directory: hft.md/grok-bots
+  author: ''
+  grok_bot: https://x.ai/bot/O3Egi46yuoheU_7h1pSt-
+source:
+  feeds:
+  - https://www.federalreserve.gov/feeds/press_all.xml
+  per_feed: 8
+schedule: ''

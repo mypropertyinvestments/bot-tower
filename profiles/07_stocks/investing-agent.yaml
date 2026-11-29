@@ -1,0 +1,18 @@
+name: investing-agent
+title: Investing Agent
+floor: 07_stocks
+engine: filings
+mode: you-approve
+description: ''
+origin:
+  directory: hft.md/grok-bots
+  author: VijarKohli
+  grok_bot: https://x.ai/bot/d8O5qFdVTuffqePhAVd1J
+source:
+  ciks: []
+  forms:
+  - 10-K
+  - 10-Q
+  - 8-K
+  - '4'
+schedule: ''

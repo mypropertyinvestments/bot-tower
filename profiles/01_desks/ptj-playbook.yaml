@@ -1,0 +1,14 @@
+name: ptj-playbook
+title: PTJ Playbook
+floor: 01_desks
+engine: desk
+mode: paper
+description: ''
+origin:
+  directory: hft.md/grok-bots
+  author: carm1nee
+  grok_bot: https://x.ai/bot/wEnNQIjLgh0PzSB8Od8ym
+source:
+  topic: daily desk brief
+  facts: {}
+schedule: ''

@@ -1,0 +1,15 @@
+name: market-research
+title: Market Research
+floor: 11_news
+engine: news
+mode: research
+description: ''
+origin:
+  directory: hft.md/grok-bots
+  author: Capital
+  grok_bot: https://x.ai/bot/t1l_On1VtkMYddCu5MqQB
+source:
+  feeds:
+  - https://www.federalreserve.gov/feeds/press_all.xml
+  per_feed: 8
+schedule: ''

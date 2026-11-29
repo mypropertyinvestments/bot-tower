@@ -1,0 +1,15 @@
+name: chief-of-staff
+title: Chief of Staff
+floor: 11_news
+engine: news
+mode: research
+description: ''
+origin:
+  directory: hft.md/grok-bots
+  author: maplewoodjeff
+  grok_bot: https://x.ai/bot/5xuys0uQSj797hyBbee7W
+source:
+  feeds:
+  - https://www.federalreserve.gov/feeds/press_all.xml
+  per_feed: 8
+schedule: ''

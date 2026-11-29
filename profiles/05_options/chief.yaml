@@ -1,0 +1,16 @@
+name: chief
+title: Chief
+floor: 05_options
+engine: marketdata
+mode: research
+description: ''
+origin:
+  directory: hft.md/grok-bots
+  author: Ericmcfar
+  grok_bot: https://x.ai/bot/nHYn9Fkzgb4kdVxjffvlc
+source:
+  kind: yahoo
+  symbols:
+  - SPY
+  range: 3mo
+schedule: ''

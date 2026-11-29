@@ -1,0 +1,16 @@
+name: bills-yo
+title: $$ Bills Yo
+floor: 08_crypto
+engine: marketdata
+mode: you-approve
+description: ''
+origin:
+  directory: hft.md/grok-bots
+  author: BiGSr
+  grok_bot: https://x.ai/bot/U-ATLBXuCZ5g-aUVZmc5D
+source:
+  kind: yahoo
+  symbols:
+  - SPY
+  range: 3mo
+schedule: ''

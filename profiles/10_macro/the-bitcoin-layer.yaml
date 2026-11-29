@@ -1,0 +1,16 @@
+name: the-bitcoin-layer
+title: The Bitcoin Layer
+floor: 10_macro
+engine: macro
+mode: research
+description: ''
+origin:
+  directory: hft.md/grok-bots
+  author: Tferriere
+  grok_bot: https://x.ai/bot/LS2cnDAX30vNkWNb1Rv_7
+source:
+  series:
+  - DGS10
+  - DGS2
+  - EFFR
+schedule: ''

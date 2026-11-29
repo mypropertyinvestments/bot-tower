@@ -1,0 +1,18 @@
+name: dividend-capture-desk
+title: Dividend Capture Desk
+floor: 07_stocks
+engine: filings
+mode: research
+description: ''
+origin:
+  directory: hft.md/grok-bots
+  author: jb_equities
+  grok_bot: https://x.ai/bot/cijom_J6Ub9miyE0wfirn
+source:
+  ciks: []
+  forms:
+  - 10-K
+  - 10-Q
+  - 8-K
+  - '4'
+schedule: ''

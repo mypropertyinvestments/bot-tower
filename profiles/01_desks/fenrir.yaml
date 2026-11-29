@@ -1,0 +1,14 @@
+name: fenrir
+title: Fenrir
+floor: 01_desks
+engine: desk
+mode: paper
+description: ''
+origin:
+  directory: hft.md/grok-bots
+  author: shantanugoel
+  grok_bot: https://x.ai/bot/FReKiR82_-lF359lhshpR
+source:
+  topic: daily desk brief
+  facts: {}
+schedule: ''

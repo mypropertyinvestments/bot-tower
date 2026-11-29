@@ -1,0 +1,18 @@
+name: micro-cap-catalyst
+title: Micro Cap Catalyst
+floor: 07_stocks
+engine: filings
+mode: you-approve
+description: ''
+origin:
+  directory: hft.md/grok-bots
+  author: mintotsai
+  grok_bot: https://x.ai/bot/wwQfz7q4jRS2QtI8E6Sl0
+source:
+  ciks: []
+  forms:
+  - 10-K
+  - 10-Q
+  - 8-K
+  - '4'
+schedule: ''

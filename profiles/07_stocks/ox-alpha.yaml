@@ -1,0 +1,18 @@
+name: ox-alpha
+title: Ox-Alpha🤠
+floor: 07_stocks
+engine: filings
+mode: research
+description: ''
+origin:
+  directory: hft.md/grok-bots
+  author: ''
+  grok_bot: https://x.ai/bot/8Uon_mHNJRQfA2IsF7KNb
+source:
+  ciks: []
+  forms:
+  - 10-K
+  - 10-Q
+  - 8-K
+  - '4'
+schedule: ''

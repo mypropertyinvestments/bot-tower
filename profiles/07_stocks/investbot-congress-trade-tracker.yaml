@@ -1,0 +1,18 @@
+name: investbot-congress-trade-tracker
+title: 'InvestBot: Congress trade tracker'
+floor: 07_stocks
+engine: filings
+mode: research
+description: ''
+origin:
+  directory: hft.md/grok-bots
+  author: DadBodWorx
+  grok_bot: https://x.ai/bot/DKEkPEy1Q-zkWlIbbOGwr
+source:
+  ciks: []
+  forms:
+  - 10-K
+  - 10-Q
+  - 8-K
+  - '4'
+schedule: ''

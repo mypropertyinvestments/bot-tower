@@ -1,0 +1,16 @@
+name: rsi-indicator-bot
+title: RSI Indicator Bot
+floor: 06_technicals
+engine: detector
+mode: you-approve
+description: ''
+origin:
+  directory: hft.md/grok-bots
+  author: rightwingink1
+  grok_bot: https://x.ai/bot/Cjn6YQ377TLVjJYGwkLEq
+source:
+  kind: yahoo
+  symbol: SPY
+  range: 3mo
+  rules: []
+schedule: ''

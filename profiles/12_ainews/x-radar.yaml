@@ -1,0 +1,15 @@
+name: x-radar
+title: X Radar
+floor: 12_ainews
+engine: news
+mode: research
+description: ''
+origin:
+  directory: hft.md/grok-bots
+  author: Alan_yiyao
+  grok_bot: https://x.ai/bot/QUETfslfc34mH1WqpVbLH
+source:
+  feeds:
+  - https://www.federalreserve.gov/feeds/press_all.xml
+  per_feed: 8
+schedule: ''

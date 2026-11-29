@@ -1,0 +1,4 @@
+# stdlib-only core. No required dependencies.
+# Optional extras:
+pyyaml          # profile parsing (the only soft requirement)
+pytest          # running the safety test suite

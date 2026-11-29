@@ -1,0 +1,15 @@
+name: local-ai-archivist
+title: Local AI Archivist
+floor: 12_ainews
+engine: news
+mode: research
+description: ''
+origin:
+  directory: hft.md/grok-bots
+  author: cfryant
+  grok_bot: https://x.ai/bot/2hZDOa0yarT3DElVfXrGe
+source:
+  feeds:
+  - https://www.federalreserve.gov/feeds/press_all.xml
+  per_feed: 8
+schedule: ''

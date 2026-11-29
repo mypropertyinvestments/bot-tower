@@ -1,0 +1,18 @@
+name: barren-wuffet
+title: Barren Wuffet
+floor: 07_stocks
+engine: filings
+mode: research
+description: ''
+origin:
+  directory: hft.md/grok-bots
+  author: jethrojones
+  grok_bot: https://x.ai/bot/WGZVw5AkUV8qtFjYQktL0
+source:
+  ciks: []
+  forms:
+  - 10-K
+  - 10-Q
+  - 8-K
+  - '4'
+schedule: ''

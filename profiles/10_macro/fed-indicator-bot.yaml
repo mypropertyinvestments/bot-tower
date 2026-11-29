@@ -1,0 +1,16 @@
+name: fed-indicator-bot
+title: Fed Indicator Bot
+floor: 10_macro
+engine: macro
+mode: research
+description: ''
+origin:
+  directory: hft.md/grok-bots
+  author: ___AlisonMarie
+  grok_bot: https://x.ai/bot/wsrDU3-LOEyxxMykXN-pJ
+source:
+  series:
+  - DGS10
+  - DGS2
+  - EFFR
+schedule: ''

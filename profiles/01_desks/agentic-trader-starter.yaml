@@ -1,0 +1,14 @@
+name: agentic-trader-starter
+title: Agentic Trader Starter
+floor: 01_desks
+engine: desk
+mode: research
+description: ''
+origin:
+  directory: hft.md/grok-bots
+  author: MurrLincoln
+  grok_bot: https://x.ai/bot/S7VvyfKxW0pP19XIZpQBo
+source:
+  topic: daily desk brief
+  facts: {}
+schedule: ''

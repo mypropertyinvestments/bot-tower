@@ -1,0 +1,15 @@
+name: morning-market-brief
+title: Morning Market Brief
+floor: 11_news
+engine: news
+mode: research
+description: ''
+origin:
+  directory: hft.md/grok-bots
+  author: davideverist350
+  grok_bot: https://x.ai/bot/bDtC23xInV7JQzWmLOR95
+source:
+  feeds:
+  - https://www.federalreserve.gov/feeds/press_all.xml
+  per_feed: 8
+schedule: ''

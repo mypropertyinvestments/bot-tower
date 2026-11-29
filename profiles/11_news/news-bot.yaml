@@ -1,0 +1,15 @@
+name: news-bot
+title: News Bot
+floor: 11_news
+engine: news
+mode: research
+description: ''
+origin:
+  directory: hft.md/grok-bots
+  author: DDuongTech
+  grok_bot: https://x.ai/bot/q4oVF0beUcMxwVZzHz_Nl
+source:
+  feeds:
+  - https://www.federalreserve.gov/feeds/press_all.xml
+  per_feed: 8
+schedule: ''

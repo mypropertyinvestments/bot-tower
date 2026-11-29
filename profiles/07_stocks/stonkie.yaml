@@ -1,0 +1,18 @@
+name: stonkie
+title: Stonkie
+floor: 07_stocks
+engine: filings
+mode: research
+description: ''
+origin:
+  directory: hft.md/grok-bots
+  author: thoughtsofdax
+  grok_bot: https://x.ai/bot/wwl0H_pZIaZOinxuT7VcR
+source:
+  ciks: []
+  forms:
+  - 10-K
+  - 10-Q
+  - 8-K
+  - '4'
+schedule: ''

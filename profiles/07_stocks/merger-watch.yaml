@@ -1,0 +1,18 @@
+name: merger-watch
+title: Merger Watch
+floor: 07_stocks
+engine: filings
+mode: research
+description: ''
+origin:
+  directory: hft.md/grok-bots
+  author: HowieMcMahan
+  grok_bot: https://x.ai/bot/Cr7MZCnOJ-XpWgwsEzV04
+source:
+  ciks: []
+  forms:
+  - 10-K
+  - 10-Q
+  - 8-K
+  - '4'
+schedule: ''

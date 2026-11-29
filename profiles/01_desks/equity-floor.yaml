@@ -1,0 +1,14 @@
+name: equity-floor
+title: Equity Floor
+floor: 01_desks
+engine: desk
+mode: research
+description: ''
+origin:
+  directory: hft.md/grok-bots
+  author: foobar1664
+  grok_bot: https://x.ai/bot/BrNtGdBpIkprn_Nr8Hy4f
+source:
+  topic: daily desk brief
+  facts: {}
+schedule: ''

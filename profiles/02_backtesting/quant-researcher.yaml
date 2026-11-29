@@ -1,0 +1,19 @@
+name: quant-researcher
+title: Quant Researcher
+floor: 02_backtesting
+engine: backtest
+mode: research
+description: ''
+origin:
+  directory: hft.md/grok-bots
+  author: Av1dlive
+  grok_bot: https://x.ai/bot/mthHv9pksQ6KNBr-hAc09
+source:
+  symbol: SPY
+  range: 1y
+  strategy:
+    type: sma_cross
+    params:
+    - 20
+    - 50
+schedule: ''

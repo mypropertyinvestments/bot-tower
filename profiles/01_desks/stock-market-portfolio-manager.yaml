@@ -1,0 +1,14 @@
+name: stock-market-portfolio-manager
+title: Stock Market Portfolio Manager
+floor: 01_desks
+engine: desk
+mode: research
+description: ''
+origin:
+  directory: hft.md/grok-bots
+  author: the___GAD
+  grok_bot: https://x.ai/bot/hsP8X6sbzyqEaVeX65C-z
+source:
+  topic: daily desk brief
+  facts: {}
+schedule: ''

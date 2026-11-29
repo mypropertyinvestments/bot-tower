@@ -1,0 +1,16 @@
+name: options-premium-desk
+title: Options Premium Desk
+floor: 05_options
+engine: marketdata
+mode: you-approve
+description: ''
+origin:
+  directory: hft.md/grok-bots
+  author: SachivM99
+  grok_bot: https://x.ai/bot/ae2avzsCyJJnkHsJa7uX2
+source:
+  kind: yahoo
+  symbols:
+  - SPY
+  range: 3mo
+schedule: ''

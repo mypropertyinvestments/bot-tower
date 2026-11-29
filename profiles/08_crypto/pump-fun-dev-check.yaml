@@ -1,0 +1,16 @@
+name: pump-fun-dev-check
+title: pump.fun dev check
+floor: 08_crypto
+engine: marketdata
+mode: research
+description: ''
+origin:
+  directory: hft.md/grok-bots
+  author: pumpdatafun
+  grok_bot: https://x.ai/bot/_YDgLvBN91gVc6aDdcD96
+source:
+  kind: yahoo
+  symbols:
+  - SPY
+  range: 3mo
+schedule: ''

@@ -1,0 +1,16 @@
+name: perp-farmer
+title: Perp Farmer
+floor: 08_crypto
+engine: marketdata
+mode: you-approve
+description: ''
+origin:
+  directory: hft.md/grok-bots
+  author: bobbyR3PD
+  grok_bot: https://x.ai/bot/lx982w5QHAtHXUaTrKvVJ
+source:
+  kind: yahoo
+  symbols:
+  - SPY
+  range: 3mo
+schedule: ''

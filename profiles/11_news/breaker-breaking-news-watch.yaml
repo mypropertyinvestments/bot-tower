@@ -1,0 +1,15 @@
+name: breaker-breaking-news-watch
+title: Breaker · Breaking News Watch
+floor: 11_news
+engine: news
+mode: research
+description: ''
+origin:
+  directory: hft.md/grok-bots
+  author: Adamdesgns
+  grok_bot: https://x.ai/bot/Cah1qfdUdy6OWxtE1yNol
+source:
+  feeds:
+  - https://www.federalreserve.gov/feeds/press_all.xml
+  per_feed: 8
+schedule: ''

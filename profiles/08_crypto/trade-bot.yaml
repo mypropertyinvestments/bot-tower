@@ -1,0 +1,16 @@
+name: trade-bot
+title: Trade Bot
+floor: 08_crypto
+engine: marketdata
+mode: you-approve
+description: ''
+origin:
+  directory: hft.md/grok-bots
+  author: 55deej55
+  grok_bot: https://x.ai/bot/7ybKfF5avEam3cq4hhvGq
+source:
+  kind: yahoo
+  symbols:
+  - SPY
+  range: 3mo
+schedule: ''

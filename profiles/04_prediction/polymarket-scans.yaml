@@ -1,0 +1,15 @@
+name: polymarket-scans
+title: Polymarket Scans
+floor: 04_prediction
+engine: predict
+mode: you-approve
+description: ''
+origin:
+  directory: hft.md/grok-bots
+  author: automaticslay
+  grok_bot: https://x.ai/bot/x_TnIafQbUyz5XbDGMz20
+source:
+  kind: polymarket
+  search: ''
+  limit: 5
+schedule: ''

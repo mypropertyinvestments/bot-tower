@@ -1,0 +1,15 @@
+name: ai-si-industry-signals
+title: AI/SI Industry Signals
+floor: 12_ainews
+engine: news
+mode: research
+description: ''
+origin:
+  directory: hft.md/grok-bots
+  author: DevOpsRobert
+  grok_bot: https://x.ai/bot/HsQr5Tf3yZ8Nr54O-hshf
+source:
+  feeds:
+  - https://www.federalreserve.gov/feeds/press_all.xml
+  per_feed: 8
+schedule: ''

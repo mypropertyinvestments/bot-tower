@@ -1,0 +1,18 @@
+name: stock-stu
+title: Stock Stu
+floor: 07_stocks
+engine: filings
+mode: research
+description: ''
+origin:
+  directory: hft.md/grok-bots
+  author: FrankFindsOut
+  grok_bot: https://x.ai/bot/5hC4ADaD6Gb37Db8FswXO
+source:
+  ciks: []
+  forms:
+  - 10-K
+  - 10-Q
+  - 8-K
+  - '4'
+schedule: ''

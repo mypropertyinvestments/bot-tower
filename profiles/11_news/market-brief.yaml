@@ -1,0 +1,15 @@
+name: market-brief
+title: Market Brief
+floor: 11_news
+engine: news
+mode: research
+description: ''
+origin:
+  directory: hft.md/grok-bots
+  author: atilaahmettaner
+  grok_bot: https://x.ai/bot/7KuzDNTqOKomzcZirrvdz
+source:
+  feeds:
+  - https://www.federalreserve.gov/feeds/press_all.xml
+  per_feed: 8
+schedule: ''

@@ -1,0 +1,15 @@
+name: tesla-news
+title: Tesla News
+floor: 11_news
+engine: news
+mode: research
+description: ''
+origin:
+  directory: hft.md/grok-bots
+  author: 3lectricBrawl
+  grok_bot: https://x.ai/bot/YKKB9Yx3p3c3wDZZtPA4S
+source:
+  feeds:
+  - https://www.federalreserve.gov/feeds/press_all.xml
+  per_feed: 8
+schedule: ''

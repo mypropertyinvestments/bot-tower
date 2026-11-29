@@ -1,0 +1,15 @@
+name: ai
+title: AI 뉴스 봇
+floor: 12_ainews
+engine: news
+mode: research
+description: ''
+origin:
+  directory: hft.md/grok-bots
+  author: hokkk01
+  grok_bot: https://x.ai/bot/QjlXhXmlHD7KpnHC7H11Q
+source:
+  feeds:
+  - https://www.federalreserve.gov/feeds/press_all.xml
+  per_feed: 8
+schedule: ''

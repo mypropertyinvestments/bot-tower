@@ -1,0 +1,16 @@
+name: web3-guide
+title: Web3 Guide
+floor: 08_crypto
+engine: marketdata
+mode: research
+description: ''
+origin:
+  directory: hft.md/grok-bots
+  author: qieblockchain
+  grok_bot: https://x.ai/bot/P51xpyJAB6Bb1zJAeyxtU
+source:
+  kind: yahoo
+  symbols:
+  - SPY
+  range: 3mo
+schedule: ''

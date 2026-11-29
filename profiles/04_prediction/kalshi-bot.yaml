@@ -1,0 +1,15 @@
+name: kalshi-bot
+title: Kalshi Bot
+floor: 04_prediction
+engine: predict
+mode: research
+description: ''
+origin:
+  directory: hft.md/grok-bots
+  author: QuState
+  grok_bot: https://x.ai/bot/Opkg9YD0R9Ck1n9NGaB2f
+source:
+  kind: polymarket
+  search: ''
+  limit: 5
+schedule: ''

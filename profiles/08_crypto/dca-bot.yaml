@@ -1,0 +1,16 @@
+name: dca-bot
+title: DCA Bot
+floor: 08_crypto
+engine: marketdata
+mode: you-approve
+description: ''
+origin:
+  directory: hft.md/grok-bots
+  author: Must_be_Ash
+  grok_bot: https://x.ai/bot/AV8qLbETDkgCNT8C4HPAf
+source:
+  kind: yahoo
+  symbols:
+  - SPY
+  range: 3mo
+schedule: ''

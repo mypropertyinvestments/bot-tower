@@ -1,0 +1,15 @@
+name: point-matinal-g-opolitique-crypto
+title: Point matinal géopolitique + crypto
+floor: 11_news
+engine: news
+mode: research
+description: ''
+origin:
+  directory: hft.md/grok-bots
+  author: arrmnt
+  grok_bot: https://x.ai/bot/2iVz13zCz8-_mn8kZ_CcK
+source:
+  feeds:
+  - https://www.federalreserve.gov/feeds/press_all.xml
+  per_feed: 8
+schedule: ''

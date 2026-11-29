@@ -1,0 +1,16 @@
+name: elliott-wave-pro
+title: Elliott Wave Pro
+floor: 06_technicals
+engine: detector
+mode: research
+description: ''
+origin:
+  directory: hft.md/grok-bots
+  author: BitrockLLC
+  grok_bot: https://x.ai/bot/SbsjQzSlRFqIXosjenXH7
+source:
+  kind: yahoo
+  symbol: SPY
+  range: 3mo
+  rules: []
+schedule: ''

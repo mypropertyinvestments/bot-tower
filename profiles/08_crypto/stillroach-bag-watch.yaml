@@ -1,0 +1,16 @@
+name: stillroach-bag-watch
+title: Stillroach Bag Watch
+floor: 08_crypto
+engine: marketdata
+mode: research
+description: ''
+origin:
+  directory: hft.md/grok-bots
+  author: stillroachhq
+  grok_bot: https://x.ai/bot/_74gBhv0E93s0SKfoQWVs
+source:
+  kind: yahoo
+  symbols:
+  - SPY
+  range: 3mo
+schedule: ''

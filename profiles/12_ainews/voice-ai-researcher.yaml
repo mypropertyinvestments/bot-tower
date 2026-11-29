@@ -1,0 +1,15 @@
+name: voice-ai-researcher
+title: Voice AI researcher
+floor: 12_ainews
+engine: news
+mode: research
+description: ''
+origin:
+  directory: hft.md/grok-bots
+  author: vr000m
+  grok_bot: https://x.ai/bot/PEgwMUCo4W1h66U664ha7
+source:
+  feeds:
+  - https://www.federalreserve.gov/feeds/press_all.xml
+  per_feed: 8
+schedule: ''

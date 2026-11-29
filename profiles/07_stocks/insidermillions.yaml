@@ -1,0 +1,18 @@
+name: insidermillions
+title: InsiderMillions
+floor: 07_stocks
+engine: filings
+mode: research
+description: ''
+origin:
+  directory: hft.md/grok-bots
+  author: rmarwah
+  grok_bot: https://x.ai/bot/yaix3I-36pEloG1XpLVOb
+source:
+  ciks: []
+  forms:
+  - 10-K
+  - 10-Q
+  - 8-K
+  - '4'
+schedule: ''

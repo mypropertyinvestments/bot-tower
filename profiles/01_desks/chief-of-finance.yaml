@@ -1,0 +1,14 @@
+name: chief-of-finance
+title: Chief of Finance
+floor: 01_desks
+engine: desk
+mode: you-approve
+description: ''
+origin:
+  directory: hft.md/grok-bots
+  author: my02sends
+  grok_bot: https://x.ai/bot/ruTLmsGJNMqgy-M0hSVvh
+source:
+  topic: daily desk brief
+  facts: {}
+schedule: ''

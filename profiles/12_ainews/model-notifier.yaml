@@ -1,0 +1,15 @@
+name: model-notifier
+title: Model Notifier
+floor: 12_ainews
+engine: news
+mode: research
+description: ''
+origin:
+  directory: hft.md/grok-bots
+  author: blueemi99
+  grok_bot: https://x.ai/bot/cCBzxPeJyseV7DiLYLW3S
+source:
+  feeds:
+  - https://www.federalreserve.gov/feeds/press_all.xml
+  per_feed: 8
+schedule: ''

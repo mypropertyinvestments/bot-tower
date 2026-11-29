@@ -1,0 +1,15 @@
+name: news-day-brief
+title: News Day Brief
+floor: 11_news
+engine: news
+mode: research
+description: ''
+origin:
+  directory: hft.md/grok-bots
+  author: marksoze
+  grok_bot: https://x.ai/bot/dqRd0b5Tl61lVkjtP6OrY
+source:
+  feeds:
+  - https://www.federalreserve.gov/feeds/press_all.xml
+  per_feed: 8
+schedule: ''

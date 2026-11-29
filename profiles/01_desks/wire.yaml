@@ -1,0 +1,14 @@
+name: wire
+title: Wire
+floor: 01_desks
+engine: desk
+mode: you-approve
+description: ''
+origin:
+  directory: hft.md/grok-bots
+  author: j6commission
+  grok_bot: https://x.ai/bot/y73FMiyQPFY_IdrbckyFj
+source:
+  topic: daily desk brief
+  facts: {}
+schedule: ''

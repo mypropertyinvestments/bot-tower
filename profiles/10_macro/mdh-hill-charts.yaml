@@ -1,0 +1,16 @@
+name: mdh-hill-charts
+title: MDH Hill Charts
+floor: 10_macro
+engine: macro
+mode: research
+description: ''
+origin:
+  directory: hft.md/grok-bots
+  author: MarinCountyman
+  grok_bot: https://x.ai/bot/Mmcfff6ubyzhSnqMAQ3NA
+source:
+  series:
+  - DGS10
+  - DGS2
+  - EFFR
+schedule: ''

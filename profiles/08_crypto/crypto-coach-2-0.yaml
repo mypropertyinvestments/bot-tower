@@ -1,0 +1,16 @@
+name: crypto-coach-2-0
+title: Crypto Coach 2.0
+floor: 08_crypto
+engine: marketdata
+mode: research
+description: ''
+origin:
+  directory: hft.md/grok-bots
+  author: ''
+  grok_bot: https://x.ai/bot/7sk1TKf3spNkOpMk7WLvU
+source:
+  kind: yahoo
+  symbols:
+  - SPY
+  range: 3mo
+schedule: ''

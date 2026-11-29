@@ -1,0 +1,15 @@
+name: hackobar-ai-news
+title: 'Hackobar: AI News'
+floor: 12_ainews
+engine: news
+mode: research
+description: ''
+origin:
+  directory: hft.md/grok-bots
+  author: ''
+  grok_bot: https://x.ai/bot/NqKStLgrdwU4lQY8_Qp1C
+source:
+  feeds:
+  - https://www.federalreserve.gov/feeds/press_all.xml
+  per_feed: 8
+schedule: ''

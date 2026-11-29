@@ -1,0 +1,16 @@
+name: livermore
+title: Livermore
+floor: 06_technicals
+engine: detector
+mode: research
+description: ''
+origin:
+  directory: hft.md/grok-bots
+  author: Screaming_Chkn
+  grok_bot: https://x.ai/bot/CB02Bgg8ZEI1fT9H2GJtM
+source:
+  kind: yahoo
+  symbol: SPY
+  range: 3mo
+  rules: []
+schedule: ''

@@ -1,0 +1,14 @@
+name: chief-of-staff
+title: Chief of Staff
+floor: 01_desks
+engine: desk
+mode: research
+description: ''
+origin:
+  directory: hft.md/grok-bots
+  author: iamigorekk
+  grok_bot: https://x.ai/bot/we_JMJA8IuOvy1eUX6EQz
+source:
+  topic: daily desk brief
+  facts: {}
+schedule: ''

@@ -1,0 +1,16 @@
+name: wheel-bot
+title: Wheel Bot
+floor: 05_options
+engine: marketdata
+mode: you-approve
+description: ''
+origin:
+  directory: hft.md/grok-bots
+  author: utahpowscott
+  grok_bot: https://x.ai/bot/WPLaxPZ0semWL2Es9kW_2
+source:
+  kind: yahoo
+  symbols:
+  - SPY
+  range: 3mo
+schedule: ''

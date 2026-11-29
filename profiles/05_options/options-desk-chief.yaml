@@ -1,0 +1,16 @@
+name: options-desk-chief
+title: Options Desk Chief
+floor: 05_options
+engine: marketdata
+mode: you-approve
+description: ''
+origin:
+  directory: hft.md/grok-bots
+  author: martin_pestak
+  grok_bot: https://x.ai/bot/v-wtDQ7dpFXNzd1P9Hz9a
+source:
+  kind: yahoo
+  symbols:
+  - SPY
+  range: 3mo
+schedule: ''

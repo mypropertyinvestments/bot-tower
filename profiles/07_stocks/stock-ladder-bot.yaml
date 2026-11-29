@@ -1,0 +1,18 @@
+name: stock-ladder-bot
+title: Stock Ladder Bot
+floor: 07_stocks
+engine: filings
+mode: you-approve
+description: ''
+origin:
+  directory: hft.md/grok-bots
+  author: jimaggie
+  grok_bot: https://x.ai/bot/qTPLJ7D8X0QwW1orQy3Bd
+source:
+  ciks: []
+  forms:
+  - 10-K
+  - 10-Q
+  - 8-K
+  - '4'
+schedule: ''

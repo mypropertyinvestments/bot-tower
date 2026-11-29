@@ -1,0 +1,15 @@
+name: sunday-open-brief
+title: Sunday Open Brief
+floor: 11_news
+engine: news
+mode: research
+description: ''
+origin:
+  directory: hft.md/grok-bots
+  author: josephstayhappy
+  grok_bot: https://x.ai/bot/Qoq125UpK6eAJ7LYruwh-
+source:
+  feeds:
+  - https://www.federalreserve.gov/feeds/press_all.xml
+  per_feed: 8
+schedule: ''

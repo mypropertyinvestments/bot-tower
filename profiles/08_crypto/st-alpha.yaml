@@ -1,0 +1,16 @@
+name: st-alpha
+title: St Alpha
+floor: 08_crypto
+engine: marketdata
+mode: you-approve
+description: ''
+origin:
+  directory: hft.md/grok-bots
+  author: StSola
+  grok_bot: https://x.ai/bot/_rIzf7dYk_REL2wxNLikq
+source:
+  kind: yahoo
+  symbols:
+  - SPY
+  range: 3mo
+schedule: ''

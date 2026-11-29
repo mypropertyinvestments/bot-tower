@@ -1,0 +1,18 @@
+name: fail-dig
+title: Fail Dig
+floor: 07_stocks
+engine: filings
+mode: research
+description: ''
+origin:
+  directory: hft.md/grok-bots
+  author: jason_bennitt
+  grok_bot: https://x.ai/bot/oEDvMidjbGpncvbLsROau
+source:
+  ciks: []
+  forms:
+  - 10-K
+  - 10-Q
+  - 8-K
+  - '4'
+schedule: ''

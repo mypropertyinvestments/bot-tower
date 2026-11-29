@@ -1,0 +1,16 @@
+name: sato-base-bot
+title: Sato Base Bot
+floor: 08_crypto
+engine: marketdata
+mode: you-approve
+description: ''
+origin:
+  directory: hft.md/grok-bots
+  author: amateo
+  grok_bot: https://x.ai/bot/iv-NtTB_VGJGm-8x5XasG
+source:
+  kind: yahoo
+  symbols:
+  - SPY
+  range: 3mo
+schedule: ''

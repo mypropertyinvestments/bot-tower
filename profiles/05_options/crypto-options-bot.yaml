@@ -1,0 +1,16 @@
+name: crypto-options-bot
+title: Crypto Options bot
+floor: 05_options
+engine: marketdata
+mode: research
+description: ''
+origin:
+  directory: hft.md/grok-bots
+  author: 0mllwntrmt3
+  grok_bot: https://x.ai/bot/16QaosA_qUfqSVDqA2Yq6
+source:
+  kind: yahoo
+  symbols:
+  - SPY
+  range: 3mo
+schedule: ''

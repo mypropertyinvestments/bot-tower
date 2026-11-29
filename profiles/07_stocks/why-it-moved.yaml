@@ -1,0 +1,18 @@
+name: why-it-moved
+title: Why It Moved
+floor: 07_stocks
+engine: filings
+mode: research
+description: ''
+origin:
+  directory: hft.md/grok-bots
+  author: LasinduLive
+  grok_bot: https://x.ai/bot/JPMCSfAbHhQ7PBmXT243C
+source:
+  ciks: []
+  forms:
+  - 10-K
+  - 10-Q
+  - 8-K
+  - '4'
+schedule: ''

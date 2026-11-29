@@ -1,0 +1,15 @@
+name: poly-252
+title: Poly
+floor: 04_prediction
+engine: predict
+mode: paper
+description: ''
+origin:
+  directory: hft.md/grok-bots
+  author: ''
+  grok_bot: https://x.ai/bot/4IlaHSIcKoh66e_Ck0taI
+source:
+  kind: polymarket
+  search: ''
+  limit: 5
+schedule: ''

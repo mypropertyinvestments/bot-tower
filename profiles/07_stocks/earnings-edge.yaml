@@ -1,0 +1,18 @@
+name: earnings-edge
+title: Earnings Edge
+floor: 07_stocks
+engine: filings
+mode: research
+description: ''
+origin:
+  directory: hft.md/grok-bots
+  author: ''
+  grok_bot: https://x.ai/bot/GeI_ABOYB6Qg1aW5yuJLL
+source:
+  ciks: []
+  forms:
+  - 10-K
+  - 10-Q
+  - 8-K
+  - '4'
+schedule: ''

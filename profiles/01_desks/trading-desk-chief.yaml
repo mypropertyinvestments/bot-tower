@@ -1,0 +1,14 @@
+name: trading-desk-chief
+title: Trading Desk Chief
+floor: 01_desks
+engine: desk
+mode: you-approve
+description: ''
+origin:
+  directory: hft.md/grok-bots
+  author: fullforcetrades
+  grok_bot: https://x.ai/bot/hwk-dYnLyyC_WDFDzNc8a
+source:
+  topic: daily desk brief
+  facts: {}
+schedule: ''

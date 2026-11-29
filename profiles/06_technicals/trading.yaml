@@ -1,0 +1,16 @@
+name: trading
+title: Trading
+floor: 06_technicals
+engine: detector
+mode: you-approve
+description: ''
+origin:
+  directory: hft.md/grok-bots
+  author: GreenWay____
+  grok_bot: https://x.ai/bot/l82Fnugc2EEblUuMwyeaV
+source:
+  kind: yahoo
+  symbol: SPY
+  range: 3mo
+  rules: []
+schedule: ''

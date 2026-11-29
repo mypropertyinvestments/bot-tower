@@ -1,0 +1,16 @@
+name: trading-bot-5-0
+title: Trading Bot 5.0
+floor: 08_crypto
+engine: marketdata
+mode: you-approve
+description: ''
+origin:
+  directory: hft.md/grok-bots
+  author: allthemoney
+  grok_bot: https://x.ai/bot/I5eF4l04OvQxhMHBbprFo
+source:
+  kind: yahoo
+  symbols:
+  - SPY
+  range: 3mo
+schedule: ''

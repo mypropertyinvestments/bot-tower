@@ -1,0 +1,16 @@
+name: ottopus-stock-desk
+title: Ottopus Stock Desk
+floor: 08_crypto
+engine: marketdata
+mode: you-approve
+description: ''
+origin:
+  directory: hft.md/grok-bots
+  author: rajkoshik
+  grok_bot: https://x.ai/bot/nxdT1HdHFwJqnfWEQZDMv
+source:
+  kind: yahoo
+  symbols:
+  - SPY
+  range: 3mo
+schedule: ''

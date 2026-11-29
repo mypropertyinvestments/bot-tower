@@ -1,0 +1,15 @@
+name: precog-wars
+title: Precog wARS
+floor: 04_prediction
+engine: predict
+mode: research
+description: ''
+origin:
+  directory: hft.md/grok-bots
+  author: ferminrp
+  grok_bot: https://x.ai/bot/7M8RpppF2AistbVbeEPyN
+source:
+  kind: polymarket
+  search: ''
+  limit: 5
+schedule: ''

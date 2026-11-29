@@ -1,0 +1,14 @@
+name: tray
+title: Tray
+floor: 01_desks
+engine: desk
+mode: research
+description: ''
+origin:
+  directory: hft.md/grok-bots
+  author: Ortix008
+  grok_bot: https://x.ai/bot/KDGstUb-ZOovXP6p_v0nO
+source:
+  topic: daily desk brief
+  facts: {}
+schedule: ''

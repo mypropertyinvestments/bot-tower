@@ -1,0 +1,14 @@
+name: quant-desk-lead
+title: Quant Desk Lead
+floor: 01_desks
+engine: desk
+mode: paper
+description: ''
+origin:
+  directory: hft.md/grok-bots
+  author: Av1dlive
+  grok_bot: https://x.ai/bot/n8nC9GmY6ZBdnTE0zRs1T
+source:
+  topic: daily desk brief
+  facts: {}
+schedule: ''

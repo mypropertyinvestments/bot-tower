@@ -1,0 +1,16 @@
+name: bitcoin-study-bot
+title: Bitcoin Study Bot
+floor: 08_crypto
+engine: marketdata
+mode: research
+description: ''
+origin:
+  directory: hft.md/grok-bots
+  author: V8Nemo
+  grok_bot: https://x.ai/bot/ARSWHiJwzVBk1GD7wJub8
+source:
+  kind: yahoo
+  symbols:
+  - SPY
+  range: 3mo
+schedule: ''

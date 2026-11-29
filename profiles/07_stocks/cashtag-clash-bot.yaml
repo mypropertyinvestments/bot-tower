@@ -1,0 +1,18 @@
+name: cashtag-clash-bot
+title: Cashtag Clash Bot
+floor: 07_stocks
+engine: filings
+mode: research
+description: ''
+origin:
+  directory: hft.md/grok-bots
+  author: PatNeville7
+  grok_bot: https://x.ai/bot/OI3Qx1BLhYxG27y_OccCW
+source:
+  ciks: []
+  forms:
+  - 10-K
+  - 10-Q
+  - 8-K
+  - '4'
+schedule: ''

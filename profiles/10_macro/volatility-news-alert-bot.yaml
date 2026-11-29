@@ -1,0 +1,16 @@
+name: volatility-news-alert-bot
+title: Volatility News Alert Bot
+floor: 10_macro
+engine: macro
+mode: research
+description: ''
+origin:
+  directory: hft.md/grok-bots
+  author: Gautamguptagg
+  grok_bot: https://x.ai/bot/dpOWi4yFIQHC074GJTD6s
+source:
+  series:
+  - DGS10
+  - DGS2
+  - EFFR
+schedule: ''

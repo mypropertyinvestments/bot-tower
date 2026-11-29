@@ -1,0 +1,15 @@
+name: pulse
+title: Pulse
+floor: 12_ainews
+engine: news
+mode: research
+description: ''
+origin:
+  directory: hft.md/grok-bots
+  author: saicherry220834
+  grok_bot: https://x.ai/bot/eSnmG73XXgZpkdDC1XfkM
+source:
+  feeds:
+  - https://www.federalreserve.gov/feeds/press_all.xml
+  per_feed: 8
+schedule: ''

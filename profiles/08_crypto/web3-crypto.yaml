@@ -1,0 +1,16 @@
+name: web3-crypto
+title: Web3 Crypto
+floor: 08_crypto
+engine: marketdata
+mode: research
+description: ''
+origin:
+  directory: hft.md/grok-bots
+  author: Raester41
+  grok_bot: https://x.ai/bot/F6GRww2AYVsAT2HajH5CK
+source:
+  kind: yahoo
+  symbols:
+  - SPY
+  range: 3mo
+schedule: ''

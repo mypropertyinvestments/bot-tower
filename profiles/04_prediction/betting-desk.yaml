@@ -1,0 +1,15 @@
+name: betting-desk
+title: Betting Desk
+floor: 04_prediction
+engine: predict
+mode: research
+description: ''
+origin:
+  directory: hft.md/grok-bots
+  author: investingjungle
+  grok_bot: https://x.ai/bot/cO_Eyf-3dMnc6eNiB4vMq
+source:
+  kind: polymarket
+  search: ''
+  limit: 5
+schedule: ''

@@ -1,0 +1,16 @@
+name: solana-bot
+title: Solana Bot
+floor: 08_crypto
+engine: marketdata
+mode: research
+description: ''
+origin:
+  directory: hft.md/grok-bots
+  author: Fairyofbraun
+  grok_bot: https://x.ai/bot/1dmvxRApMyVsvLMNUQ6ig
+source:
+  kind: yahoo
+  symbols:
+  - SPY
+  range: 3mo
+schedule: ''

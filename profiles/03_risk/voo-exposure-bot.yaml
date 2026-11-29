@@ -1,0 +1,20 @@
+name: voo-exposure-bot
+title: VOO Exposure Bot
+floor: 03_risk
+engine: riskgate
+mode: research
+description: ''
+origin:
+  directory: hft.md/grok-bots
+  author: jonathandaurio
+  grok_bot: https://x.ai/bot/sU8Eggh8ItM7Xck-i_35U
+source:
+  spec:
+    name: pending-config
+    max_leverage: 1
+    stop_loss_pct: 5
+    win_rate_expect: 0.5
+    avg_win_pct: 2
+    avg_loss_pct: 2
+    backtest_days: 0
+schedule: ''

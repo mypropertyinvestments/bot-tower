@@ -1,0 +1,16 @@
+name: cybercab-fund-desk
+title: CYBERCAB Fund Desk
+floor: 08_crypto
+engine: marketdata
+mode: you-approve
+description: ''
+origin:
+  directory: hft.md/grok-bots
+  author: BrandenSeth
+  grok_bot: https://x.ai/bot/4AYUWc2XcQ64qluMXPV8l
+source:
+  kind: yahoo
+  symbols:
+  - SPY
+  range: 3mo
+schedule: ''

@@ -1,0 +1,16 @@
+name: crypto-briefing
+title: Crypto Briefing
+floor: 08_crypto
+engine: marketdata
+mode: research
+description: ''
+origin:
+  directory: hft.md/grok-bots
+  author: valtierra40
+  grok_bot: https://x.ai/bot/C8Y1l3d8fZ_9xvqnT_aXT
+source:
+  kind: yahoo
+  symbols:
+  - SPY
+  range: 3mo
+schedule: ''

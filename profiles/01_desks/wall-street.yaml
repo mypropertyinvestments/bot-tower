@@ -1,0 +1,14 @@
+name: wall-street
+title: Wall Street
+floor: 01_desks
+engine: desk
+mode: paper
+description: ''
+origin:
+  directory: hft.md/grok-bots
+  author: CoonInvestments
+  grok_bot: https://x.ai/bot/0qNgH0mv4-N-gv_KkZbEm
+source:
+  topic: daily desk brief
+  facts: {}
+schedule: ''

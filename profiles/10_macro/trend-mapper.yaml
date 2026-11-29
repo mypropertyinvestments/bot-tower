@@ -1,0 +1,16 @@
+name: trend-mapper
+title: Trend Mapper
+floor: 10_macro
+engine: macro
+mode: research
+description: ''
+origin:
+  directory: hft.md/grok-bots
+  author: Truth_En_Love
+  grok_bot: https://x.ai/bot/x7moFNb-YV_GOCIQPiMv_
+source:
+  series:
+  - DGS10
+  - DGS2
+  - EFFR
+schedule: ''

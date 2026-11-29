@@ -1,0 +1,16 @@
+name: bot-69
+title: 全球宏观分析师
+floor: 10_macro
+engine: macro
+mode: research
+description: ''
+origin:
+  directory: hft.md/grok-bots
+  author: Fund_Monkey
+  grok_bot: https://x.ai/bot/08RSf587bOlWhbQai6A3I
+source:
+  series:
+  - DGS10
+  - DGS2
+  - EFFR
+schedule: ''

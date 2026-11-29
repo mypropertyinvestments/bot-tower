@@ -1,0 +1,16 @@
+name: tesla-bot
+title: Tesla Bot
+floor: 05_options
+engine: marketdata
+mode: research
+description: ''
+origin:
+  directory: hft.md/grok-bots
+  author: LeeMatt17631
+  grok_bot: https://x.ai/bot/g5J-pr8mBUjLbY2LktOl1
+source:
+  kind: yahoo
+  symbols:
+  - SPY
+  range: 3mo
+schedule: ''

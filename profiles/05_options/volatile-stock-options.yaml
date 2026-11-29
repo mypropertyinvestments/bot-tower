@@ -1,0 +1,16 @@
+name: volatile-stock-options
+title: Volatile Stock Options
+floor: 05_options
+engine: marketdata
+mode: research
+description: ''
+origin:
+  directory: hft.md/grok-bots
+  author: KVTay316
+  grok_bot: https://x.ai/bot/kuhoazDWLEsY-kXvHBwtU
+source:
+  kind: yahoo
+  symbols:
+  - SPY
+  range: 3mo
+schedule: ''

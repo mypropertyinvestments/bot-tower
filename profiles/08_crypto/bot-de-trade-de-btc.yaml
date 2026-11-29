@@ -1,0 +1,16 @@
+name: bot-de-trade-de-btc
+title: Bot de Trade de BTC
+floor: 08_crypto
+engine: marketdata
+mode: you-approve
+description: ''
+origin:
+  directory: hft.md/grok-bots
+  author: ducavendish
+  grok_bot: https://x.ai/bot/B_OUxX6wkqeNC99fx41Oy
+source:
+  kind: yahoo
+  symbols:
+  - SPY
+  range: 3mo
+schedule: ''

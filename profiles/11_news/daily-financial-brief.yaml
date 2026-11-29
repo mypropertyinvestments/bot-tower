@@ -1,0 +1,15 @@
+name: daily-financial-brief
+title: Daily Financial Brief
+floor: 11_news
+engine: news
+mode: research
+description: ''
+origin:
+  directory: hft.md/grok-bots
+  author: swetha_lochte
+  grok_bot: https://x.ai/bot/s2YEW2exxqk-BhcWfGziz
+source:
+  feeds:
+  - https://www.federalreserve.gov/feeds/press_all.xml
+  per_feed: 8
+schedule: ''

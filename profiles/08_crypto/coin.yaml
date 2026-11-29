@@ -1,0 +1,16 @@
+name: coin
+title: Coin
+floor: 08_crypto
+engine: marketdata
+mode: you-approve
+description: ''
+origin:
+  directory: hft.md/grok-bots
+  author: xtevan
+  grok_bot: https://x.ai/bot/QOQRcpreItQijaazrJ7wp
+source:
+  kind: yahoo
+  symbols:
+  - SPY
+  range: 3mo
+schedule: ''

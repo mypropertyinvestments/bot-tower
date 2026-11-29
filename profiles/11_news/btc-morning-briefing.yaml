@@ -1,0 +1,15 @@
+name: btc-morning-briefing
+title: BTC Morning Briefing
+floor: 11_news
+engine: news
+mode: research
+description: ''
+origin:
+  directory: hft.md/grok-bots
+  author: dearpronoia
+  grok_bot: https://x.ai/bot/wmi1_HJrCLNu9Te62f0TC
+source:
+  feeds:
+  - https://www.federalreserve.gov/feeds/press_all.xml
+  per_feed: 8
+schedule: ''

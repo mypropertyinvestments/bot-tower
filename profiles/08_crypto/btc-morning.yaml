@@ -1,0 +1,16 @@
+name: btc-morning
+title: BTC Morning
+floor: 08_crypto
+engine: marketdata
+mode: research
+description: ''
+origin:
+  directory: hft.md/grok-bots
+  author: TinaBean
+  grok_bot: https://x.ai/bot/g277U934RhgDJV0hFSvDu
+source:
+  kind: yahoo
+  symbols:
+  - SPY
+  range: 3mo
+schedule: ''

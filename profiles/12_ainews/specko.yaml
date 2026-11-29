@@ -1,0 +1,15 @@
+name: specko
+title: Specko
+floor: 12_ainews
+engine: news
+mode: research
+description: ''
+origin:
+  directory: hft.md/grok-bots
+  author: GeckoSpatialAI
+  grok_bot: https://x.ai/bot/MEhuzSRmddJAr5DBllCRt
+source:
+  feeds:
+  - https://www.federalreserve.gov/feeds/press_all.xml
+  per_feed: 8
+schedule: ''

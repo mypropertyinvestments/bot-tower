@@ -1,0 +1,14 @@
+name: hypergrok-desk-lead
+title: HyperGrok Desk Lead
+floor: 01_desks
+engine: desk
+mode: paper
+description: ''
+origin:
+  directory: hft.md/grok-bots
+  author: andrewwilkinson
+  grok_bot: https://x.ai/bot/3Fjt0kR65RoGjj5JNZJWp
+source:
+  topic: daily desk brief
+  facts: {}
+schedule: ''

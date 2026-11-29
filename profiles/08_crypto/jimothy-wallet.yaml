@@ -1,0 +1,16 @@
+name: jimothy-wallet
+title: Jimothy Wallet
+floor: 08_crypto
+engine: marketdata
+mode: research
+description: ''
+origin:
+  directory: hft.md/grok-bots
+  author: JimothyRac
+  grok_bot: https://x.ai/bot/U2iAqCj-InwvoOGA0mY9I
+source:
+  kind: yahoo
+  symbols:
+  - SPY
+  range: 3mo
+schedule: ''

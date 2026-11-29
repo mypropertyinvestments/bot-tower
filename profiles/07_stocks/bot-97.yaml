@@ -1,0 +1,18 @@
+name: bot-97
+title: 观潮
+floor: 07_stocks
+engine: filings
+mode: research
+description: ''
+origin:
+  directory: hft.md/grok-bots
+  author: wifibaby4u
+  grok_bot: https://x.ai/bot/nylU6e_GXKCzJvLLxN6qW
+source:
+  ciks: []
+  forms:
+  - 10-K
+  - 10-Q
+  - 8-K
+  - '4'
+schedule: ''

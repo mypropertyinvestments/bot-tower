@@ -1,0 +1,15 @@
+name: crypto-news-desk-2-0
+title: Crypto News Desk 2.0
+floor: 11_news
+engine: news
+mode: research
+description: ''
+origin:
+  directory: hft.md/grok-bots
+  author: allthemoney
+  grok_bot: https://x.ai/bot/232LlkmcsiCpE4rakVz5n
+source:
+  feeds:
+  - https://www.federalreserve.gov/feeds/press_all.xml
+  per_feed: 8
+schedule: ''

@@ -1,0 +1,15 @@
+name: stock-video-summaries
+title: Stock Video Summaries
+floor: 11_news
+engine: news
+mode: research
+description: ''
+origin:
+  directory: hft.md/grok-bots
+  author: edengil94
+  grok_bot: https://x.ai/bot/fEKm3hXOWNegRH_DKKYqg
+source:
+  feeds:
+  - https://www.federalreserve.gov/feeds/press_all.xml
+  per_feed: 8
+schedule: ''

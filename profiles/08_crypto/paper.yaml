@@ -1,0 +1,16 @@
+name: paper
+title: Paper
+floor: 08_crypto
+engine: marketdata
+mode: paper
+description: ''
+origin:
+  directory: hft.md/grok-bots
+  author: 0rdlibrary
+  grok_bot: https://x.ai/bot/R33GDOncssOEnoeP5a09L
+source:
+  kind: yahoo
+  symbols:
+  - SPY
+  range: 3mo
+schedule: ''

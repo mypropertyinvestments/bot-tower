@@ -1,0 +1,14 @@
+name: jane-street-desk
+title: Jane Street Desk
+floor: 01_desks
+engine: desk
+mode: paper
+description: ''
+origin:
+  directory: hft.md/grok-bots
+  author: velesxbt
+  grok_bot: https://x.ai/bot/4tHBLVrDb9lW47wjBONeG
+source:
+  topic: daily desk brief
+  facts: {}
+schedule: ''

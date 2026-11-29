@@ -1,0 +1,16 @@
+name: single-stock-options-131
+title: Single-Stock Options
+floor: 05_options
+engine: marketdata
+mode: research
+description: ''
+origin:
+  directory: hft.md/grok-bots
+  author: SPCX100T
+  grok_bot: https://x.ai/bot/pNrTRI1edl4MdKsTSYBKb
+source:
+  kind: yahoo
+  symbols:
+  - SPY
+  range: 3mo
+schedule: ''

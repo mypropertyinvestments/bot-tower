@@ -1,0 +1,16 @@
+name: sato-solana-agent
+title: Sato Solana Agent
+floor: 08_crypto
+engine: marketdata
+mode: you-approve
+description: ''
+origin:
+  directory: hft.md/grok-bots
+  author: satohub
+  grok_bot: https://x.ai/bot/Y93IufBUrNrflIdqUxk-L
+source:
+  kind: yahoo
+  symbols:
+  - SPY
+  range: 3mo
+schedule: ''

@@ -1,0 +1,16 @@
+name: shardib2-monitor
+title: ShardiB2 monitor
+floor: 06_technicals
+engine: detector
+mode: research
+description: ''
+origin:
+  directory: hft.md/grok-bots
+  author: Tferriere
+  grok_bot: https://x.ai/bot/VchfTCQh87MhLQt1J1but
+source:
+  kind: yahoo
+  symbol: SPY
+  range: 3mo
+  rules: []
+schedule: ''

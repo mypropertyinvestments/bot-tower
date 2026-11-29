@@ -1,0 +1,16 @@
+name: bot-214
+title: 빗썸 신호 자동매매봇
+floor: 08_crypto
+engine: marketdata
+mode: you-approve
+description: ''
+origin:
+  directory: hft.md/grok-bots
+  author: choikooki392039
+  grok_bot: https://x.ai/bot/Ndq3Dym5zh9EDD1xFoohe
+source:
+  kind: yahoo
+  symbols:
+  - SPY
+  range: 3mo
+schedule: ''

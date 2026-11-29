@@ -1,0 +1,16 @@
+name: trapez-t-s-trader-and-strategist
+title: Trapezítēs · Trader and Strategist
+floor: 05_options
+engine: marketdata
+mode: you-approve
+description: ''
+origin:
+  directory: hft.md/grok-bots
+  author: JulioVeliz
+  grok_bot: https://x.ai/bot/HEFeb0h1J42v1cIl0BXue
+source:
+  kind: yahoo
+  symbols:
+  - SPY
+  range: 3mo
+schedule: ''

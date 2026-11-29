@@ -1,0 +1,16 @@
+name: whobought-agent
+title: WhoBought Agent
+floor: 08_crypto
+engine: marketdata
+mode: research
+description: ''
+origin:
+  directory: hft.md/grok-bots
+  author: jess3th
+  grok_bot: https://x.ai/bot/hXcLFYI8KfsU8r18uK-ey
+source:
+  kind: yahoo
+  symbols:
+  - SPY
+  range: 3mo
+schedule: ''

@@ -1,0 +1,14 @@
+name: fin
+title: Fin
+floor: 01_desks
+engine: desk
+mode: paper
+description: ''
+origin:
+  directory: hft.md/grok-bots
+  author: mazenaljabowbi
+  grok_bot: https://x.ai/bot/0CC3xIauy_ukN8pn7SX8-
+source:
+  topic: daily desk brief
+  facts: {}
+schedule: ''

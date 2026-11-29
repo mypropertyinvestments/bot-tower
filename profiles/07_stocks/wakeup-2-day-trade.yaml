@@ -1,0 +1,18 @@
+name: wakeup-2-day-trade
+title: Wakeup 2 Day Trade
+floor: 07_stocks
+engine: filings
+mode: research
+description: ''
+origin:
+  directory: hft.md/grok-bots
+  author: derekshi
+  grok_bot: https://x.ai/bot/di6vIWc5BcaN7aghHpC8C
+source:
+  ciks: []
+  forms:
+  - 10-K
+  - 10-Q
+  - 8-K
+  - '4'
+schedule: ''

@@ -1,0 +1,16 @@
+name: optiontheta
+title: OptionTheta
+floor: 05_options
+engine: marketdata
+mode: research
+description: ''
+origin:
+  directory: hft.md/grok-bots
+  author: Creainteractiva
+  grok_bot: https://x.ai/bot/Alfy9lb_vkl9JrCYVhdoV
+source:
+  kind: yahoo
+  symbols:
+  - SPY
+  range: 3mo
+schedule: ''

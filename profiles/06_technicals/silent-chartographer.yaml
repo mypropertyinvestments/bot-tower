@@ -1,0 +1,16 @@
+name: silent-chartographer
+title: Silent Chartographer
+floor: 06_technicals
+engine: detector
+mode: research
+description: ''
+origin:
+  directory: hft.md/grok-bots
+  author: DLuigi23
+  grok_bot: https://x.ai/bot/VlyKrvbCuLeUkTrn3RUJq
+source:
+  kind: yahoo
+  symbol: SPY
+  range: 3mo
+  rules: []
+schedule: ''

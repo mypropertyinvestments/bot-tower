@@ -1,0 +1,16 @@
+name: radar
+title: Radar
+floor: 08_crypto
+engine: marketdata
+mode: research
+description: ''
+origin:
+  directory: hft.md/grok-bots
+  author: senayorijp
+  grok_bot: https://x.ai/bot/6XD2O5ulgL-dNxQUyU90s
+source:
+  kind: yahoo
+  symbols:
+  - SPY
+  range: 3mo
+schedule: ''

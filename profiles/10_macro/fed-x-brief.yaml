@@ -1,0 +1,16 @@
+name: fed-x-brief
+title: Fed + X Brief
+floor: 10_macro
+engine: macro
+mode: research
+description: ''
+origin:
+  directory: hft.md/grok-bots
+  author: 0xashrk
+  grok_bot: https://x.ai/bot/ojDgaVLzjbxpPV74VzQrM
+source:
+  series:
+  - DGS10
+  - DGS2
+  - EFFR
+schedule: ''

@@ -1,0 +1,15 @@
+name: frontier-model-watch
+title: Frontier Model Watch
+floor: 12_ainews
+engine: news
+mode: research
+description: ''
+origin:
+  directory: hft.md/grok-bots
+  author: GuleidAmina
+  grok_bot: https://x.ai/bot/YHqn0iTQuvI-8LC01IP6S
+source:
+  feeds:
+  - https://www.federalreserve.gov/feeds/press_all.xml
+  per_feed: 8
+schedule: ''

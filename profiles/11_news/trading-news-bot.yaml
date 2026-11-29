@@ -1,0 +1,15 @@
+name: trading-news-bot
+title: Trading News Bot
+floor: 11_news
+engine: news
+mode: research
+description: ''
+origin:
+  directory: hft.md/grok-bots
+  author: LiberTeacher
+  grok_bot: https://x.ai/bot/77b0h9PaDKOkq89jccutR
+source:
+  feeds:
+  - https://www.federalreserve.gov/feeds/press_all.xml
+  per_feed: 8
+schedule: ''

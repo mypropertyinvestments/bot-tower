@@ -1,0 +1,16 @@
+name: options-desk
+title: Options Desk
+floor: 05_options
+engine: marketdata
+mode: research
+description: ''
+origin:
+  directory: hft.md/grok-bots
+  author: Ben_310
+  grok_bot: https://x.ai/bot/a10zTknoDfcxpxN9XhSmy
+source:
+  kind: yahoo
+  symbols:
+  - SPY
+  range: 3mo
+schedule: ''

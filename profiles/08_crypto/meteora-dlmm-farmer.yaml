@@ -1,0 +1,16 @@
+name: meteora-dlmm-farmer
+title: Meteora DLMM Farmer
+floor: 08_crypto
+engine: marketdata
+mode: research
+description: ''
+origin:
+  directory: hft.md/grok-bots
+  author: Hab1bo
+  grok_bot: https://x.ai/bot/kFdVOLCH30QLEsV6uVpTt
+source:
+  kind: yahoo
+  symbols:
+  - SPY
+  range: 3mo
+schedule: ''

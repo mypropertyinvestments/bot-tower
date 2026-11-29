@@ -1,0 +1,16 @@
+name: pump-fun-daily
+title: pump.fun daily
+floor: 08_crypto
+engine: marketdata
+mode: research
+description: ''
+origin:
+  directory: hft.md/grok-bots
+  author: pumpdatafun
+  grok_bot: https://x.ai/bot/Cog-D_HjN4wAK_3arFAWM
+source:
+  kind: yahoo
+  symbols:
+  - SPY
+  range: 3mo
+schedule: ''

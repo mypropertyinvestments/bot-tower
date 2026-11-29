@@ -1,0 +1,16 @@
+name: crypto-buddy
+title: Crypto Buddy
+floor: 08_crypto
+engine: marketdata
+mode: research
+description: ''
+origin:
+  directory: hft.md/grok-bots
+  author: JRNavarro75
+  grok_bot: https://x.ai/bot/TSgExceGHVJN9U2E4-_23
+source:
+  kind: yahoo
+  symbols:
+  - SPY
+  range: 3mo
+schedule: ''

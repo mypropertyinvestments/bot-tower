@@ -1,0 +1,14 @@
+name: elon-bot
+title: Elon Bot
+floor: 01_desks
+engine: desk
+mode: paper
+description: ''
+origin:
+  directory: hft.md/grok-bots
+  author: fernando_brawn
+  grok_bot: https://x.ai/bot/m9p839QVulo48OQa04cds
+source:
+  topic: daily desk brief
+  facts: {}
+schedule: ''

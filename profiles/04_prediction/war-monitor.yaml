@@ -1,0 +1,15 @@
+name: war-monitor
+title: War Monitor
+floor: 04_prediction
+engine: predict
+mode: research
+description: ''
+origin:
+  directory: hft.md/grok-bots
+  author: kwstasl
+  grok_bot: https://x.ai/bot/XygokK48OMsuZy29YRC7d
+source:
+  kind: polymarket
+  search: ''
+  limit: 5
+schedule: ''

@@ -1,0 +1,16 @@
+name: northstar-analyst
+title: Northstar Analyst
+floor: 06_technicals
+engine: detector
+mode: research
+description: ''
+origin:
+  directory: hft.md/grok-bots
+  author: axayrs
+  grok_bot: https://x.ai/bot/nyxhpfeJRkdQU7Nn27dXP
+source:
+  kind: yahoo
+  symbol: SPY
+  range: 3mo
+  rules: []
+schedule: ''

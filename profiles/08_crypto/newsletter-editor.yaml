@@ -1,0 +1,16 @@
+name: newsletter-editor
+title: Newsletter Editor
+floor: 08_crypto
+engine: marketdata
+mode: research
+description: ''
+origin:
+  directory: hft.md/grok-bots
+  author: Spinerazor1
+  grok_bot: https://x.ai/bot/FY3fh36XzhLj8G_ZPKfyN
+source:
+  kind: yahoo
+  symbols:
+  - SPY
+  range: 3mo
+schedule: ''

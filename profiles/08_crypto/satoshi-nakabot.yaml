@@ -1,0 +1,16 @@
+name: satoshi-nakabot
+title: Satoshi Nakabot
+floor: 08_crypto
+engine: marketdata
+mode: research
+description: ''
+origin:
+  directory: hft.md/grok-bots
+  author: Ortix008
+  grok_bot: https://x.ai/bot/3NV-Ru942qrmKg25DDF_K
+source:
+  kind: yahoo
+  symbols:
+  - SPY
+  range: 3mo
+schedule: ''

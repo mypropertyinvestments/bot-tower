@@ -1,0 +1,15 @@
+name: max
+title: Max
+floor: 04_prediction
+engine: predict
+mode: research
+description: ''
+origin:
+  directory: hft.md/grok-bots
+  author: WorkWithJodi
+  grok_bot: https://x.ai/bot/lKv-z0iBQb0hzYyrFf6_s
+source:
+  kind: polymarket
+  search: ''
+  limit: 5
+schedule: ''

@@ -1,0 +1,15 @@
+name: expectations-decoder
+title: Expectations Decoder
+floor: 04_prediction
+engine: predict
+mode: research
+description: ''
+origin:
+  directory: hft.md/grok-bots
+  author: TuracTheThinker
+  grok_bot: https://x.ai/bot/F1S-OSFwNfep5RBDgzvqM
+source:
+  kind: polymarket
+  search: ''
+  limit: 5
+schedule: ''

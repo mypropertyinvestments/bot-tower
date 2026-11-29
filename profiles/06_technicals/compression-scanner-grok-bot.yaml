@@ -1,0 +1,16 @@
+name: compression-scanner-grok-bot
+title: Compression Scanner Grok bot
+floor: 06_technicals
+engine: detector
+mode: research
+description: ''
+origin:
+  directory: hft.md/grok-bots
+  author: rightwingink1
+  grok_bot: https://x.ai/bot/l4hipk4BQ-0Kn3ua16zQB
+source:
+  kind: yahoo
+  symbol: SPY
+  range: 3mo
+  rules: []
+schedule: ''

@@ -1,0 +1,18 @@
+name: dividend-steward
+title: Dividend Steward
+floor: 07_stocks
+engine: filings
+mode: research
+description: ''
+origin:
+  directory: hft.md/grok-bots
+  author: vinniepinto
+  grok_bot: https://x.ai/bot/mckGKjCVmCB0c6F_uzfas
+source:
+  ciks: []
+  forms:
+  - 10-K
+  - 10-Q
+  - 8-K
+  - '4'
+schedule: ''

@@ -1,0 +1,16 @@
+name: 9-ema-pullback-scanner
+title: 9 EMA Pullback Scanner
+floor: 06_technicals
+engine: detector
+mode: you-approve
+description: ''
+origin:
+  directory: hft.md/grok-bots
+  author: rightwingink1
+  grok_bot: https://x.ai/bot/QgvPQkHy3RwHJ7pPcKdPG
+source:
+  kind: yahoo
+  symbol: SPY
+  range: 3mo
+  rules: []
+schedule: ''

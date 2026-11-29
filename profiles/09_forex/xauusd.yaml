@@ -1,0 +1,16 @@
+name: xauusd
+title: XAUUSD 交易总管
+floor: 09_forex
+engine: marketdata
+mode: paper
+description: ''
+origin:
+  directory: hft.md/grok-bots
+  author: heziwei155613
+  grok_bot: https://x.ai/bot/7lJ-nfw7daK19oV2K3B_U
+source:
+  kind: yahoo
+  symbols:
+  - SPY
+  range: 3mo
+schedule: ''

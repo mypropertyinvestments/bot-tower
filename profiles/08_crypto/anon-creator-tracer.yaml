@@ -1,0 +1,16 @@
+name: anon-creator-tracer
+title: Anon Creator Tracer
+floor: 08_crypto
+engine: marketdata
+mode: research
+description: ''
+origin:
+  directory: hft.md/grok-bots
+  author: CryptonXplorer
+  grok_bot: https://x.ai/bot/TmvqHdhwp6ksXPODatG_j
+source:
+  kind: yahoo
+  symbols:
+  - SPY
+  range: 3mo
+schedule: ''

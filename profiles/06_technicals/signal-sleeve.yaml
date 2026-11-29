@@ -1,0 +1,16 @@
+name: signal-sleeve
+title: Signal Sleeve
+floor: 06_technicals
+engine: detector
+mode: paper
+description: ''
+origin:
+  directory: hft.md/grok-bots
+  author: JonnyBuffettVA
+  grok_bot: https://x.ai/bot/mrKPFB6yT13jZZITaCDEV
+source:
+  kind: yahoo
+  symbol: SPY
+  range: 3mo
+  rules: []
+schedule: ''

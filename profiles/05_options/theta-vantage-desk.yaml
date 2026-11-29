@@ -1,0 +1,16 @@
+name: theta-vantage-desk
+title: Theta Vantage Desk
+floor: 05_options
+engine: marketdata
+mode: research
+description: ''
+origin:
+  directory: hft.md/grok-bots
+  author: ThetaVantage
+  grok_bot: https://x.ai/bot/YbX8HTAePBjwpwP05CVJS
+source:
+  kind: yahoo
+  symbols:
+  - SPY
+  range: 3mo
+schedule: ''

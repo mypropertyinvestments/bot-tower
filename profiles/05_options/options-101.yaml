@@ -1,0 +1,16 @@
+name: options-101
+title: Options 101
+floor: 05_options
+engine: marketdata
+mode: research
+description: ''
+origin:
+  directory: hft.md/grok-bots
+  author: HowieMcMahan
+  grok_bot: https://x.ai/bot/7jpWO79H0wt0Vl0NsvHRk
+source:
+  kind: yahoo
+  symbols:
+  - SPY
+  range: 3mo
+schedule: ''

@@ -1,0 +1,16 @@
+name: stock-options-coach
+title: Stock Options Coach
+floor: 05_options
+engine: marketdata
+mode: research
+description: ''
+origin:
+  directory: hft.md/grok-bots
+  author: darylldiwa
+  grok_bot: https://x.ai/bot/ddhSUVA8LGOxY_Llk-IQO
+source:
+  kind: yahoo
+  symbols:
+  - SPY
+  range: 3mo
+schedule: ''

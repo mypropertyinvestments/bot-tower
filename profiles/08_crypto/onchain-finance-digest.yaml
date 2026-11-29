@@ -1,0 +1,16 @@
+name: onchain-finance-digest
+title: onchain finance digest
+floor: 08_crypto
+engine: marketdata
+mode: research
+description: ''
+origin:
+  directory: hft.md/grok-bots
+  author: 0xpili_
+  grok_bot: https://x.ai/bot/Zk7vS66aWiUNhtCz_4HYG
+source:
+  kind: yahoo
+  symbols:
+  - SPY
+  range: 3mo
+schedule: ''

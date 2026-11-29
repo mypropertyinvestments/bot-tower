@@ -1,0 +1,16 @@
+name: saylor-bot
+title: Saylor Bot
+floor: 08_crypto
+engine: marketdata
+mode: research
+description: ''
+origin:
+  directory: hft.md/grok-bots
+  author: BitsOfJT
+  grok_bot: https://x.ai/bot/wF9F3YpQa8AUbkky7T6Sr
+source:
+  kind: yahoo
+  symbols:
+  - SPY
+  range: 3mo
+schedule: ''

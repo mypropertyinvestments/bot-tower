@@ -1,0 +1,15 @@
+name: serenity
+title: Serenity 티커 알림
+floor: 11_news
+engine: news
+mode: research
+description: ''
+origin:
+  directory: hft.md/grok-bots
+  author: Krongggggg
+  grok_bot: https://x.ai/bot/ZYVnoJMU4earifCeQzJdQ
+source:
+  feeds:
+  - https://www.federalreserve.gov/feeds/press_all.xml
+  per_feed: 8
+schedule: ''

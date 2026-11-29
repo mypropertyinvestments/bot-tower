@@ -1,0 +1,15 @@
+name: ticker-wire
+title: Ticker Wire
+floor: 11_news
+engine: news
+mode: research
+description: ''
+origin:
+  directory: hft.md/grok-bots
+  author: CitiZenSleuthX
+  grok_bot: https://x.ai/bot/OA53XZkeW0g0HZEOim6iV
+source:
+  feeds:
+  - https://www.federalreserve.gov/feeds/press_all.xml
+  per_feed: 8
+schedule: ''

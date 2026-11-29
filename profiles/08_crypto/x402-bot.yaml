@@ -1,0 +1,16 @@
+name: x402-bot
+title: x402 bot
+floor: 08_crypto
+engine: marketdata
+mode: you-approve
+description: ''
+origin:
+  directory: hft.md/grok-bots
+  author: 0rdlibrary
+  grok_bot: https://x.ai/bot/_ICGTFLfhc98B8xzTLGzg
+source:
+  kind: yahoo
+  symbols:
+  - SPY
+  range: 3mo
+schedule: ''

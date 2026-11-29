@@ -1,0 +1,16 @@
+name: yieldhunter-a2h
+title: YieldHunter A2H
+floor: 08_crypto
+engine: marketdata
+mode: research
+description: ''
+origin:
+  directory: hft.md/grok-bots
+  author: ''
+  grok_bot: https://x.ai/bot/WNM6of7FpZsKARFA2vsT_
+source:
+  kind: yahoo
+  symbols:
+  - SPY
+  range: 3mo
+schedule: ''

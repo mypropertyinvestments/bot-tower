@@ -1,0 +1,16 @@
+name: macro-catalyst-scheduler
+title: Macro Catalyst Scheduler
+floor: 10_macro
+engine: macro
+mode: research
+description: ''
+origin:
+  directory: hft.md/grok-bots
+  author: TuracTheThinker
+  grok_bot: https://x.ai/bot/kl4V_lz_v-0VGA-QntsU6
+source:
+  series:
+  - DGS10
+  - DGS2
+  - EFFR
+schedule: ''

@@ -1,0 +1,16 @@
+name: single-stock-options
+title: Single-Stock Options
+floor: 05_options
+engine: marketdata
+mode: research
+description: ''
+origin:
+  directory: hft.md/grok-bots
+  author: antlopang
+  grok_bot: https://x.ai/bot/7FPF-Zk8Z6l91WfVgBjuk
+source:
+  kind: yahoo
+  symbols:
+  - SPY
+  range: 3mo
+schedule: ''

@@ -1,0 +1,16 @@
+name: hyperliquid-copy-trader
+title: Hyperliquid Copy Trader
+floor: 08_crypto
+engine: marketdata
+mode: you-approve
+description: ''
+origin:
+  directory: hft.md/grok-bots
+  author: ayushbherwani
+  grok_bot: https://x.ai/bot/FiAZQ0URQdhtTvwNECPbb
+source:
+  kind: yahoo
+  symbols:
+  - SPY
+  range: 3mo
+schedule: ''

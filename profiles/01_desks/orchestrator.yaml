@@ -1,0 +1,14 @@
+name: orchestrator
+title: Orchestrator
+floor: 01_desks
+engine: desk
+mode: research
+description: ''
+origin:
+  directory: hft.md/grok-bots
+  author: keepclmcarryong
+  grok_bot: https://x.ai/bot/Ho_6yW-icLF6xWHnNVhNo
+source:
+  topic: daily desk brief
+  facts: {}
+schedule: ''

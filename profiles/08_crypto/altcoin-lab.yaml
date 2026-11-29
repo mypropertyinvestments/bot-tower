@@ -1,0 +1,16 @@
+name: altcoin-lab
+title: Altcoin Lab
+floor: 08_crypto
+engine: marketdata
+mode: research
+description: ''
+origin:
+  directory: hft.md/grok-bots
+  author: MasonVersluis
+  grok_bot: https://x.ai/bot/ZXWIbr-Q57BjR6KVCh8oj
+source:
+  kind: yahoo
+  symbols:
+  - SPY
+  range: 3mo
+schedule: ''

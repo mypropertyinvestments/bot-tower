@@ -1,0 +1,19 @@
+name: crypto-ablation-lab
+title: Crypto Ablation Lab
+floor: 02_backtesting
+engine: backtest
+mode: research
+description: ''
+origin:
+  directory: hft.md/grok-bots
+  author: xiexin838
+  grok_bot: https://x.ai/bot/lVFRArQ6QrJOsywhND0Uk
+source:
+  symbol: SPY
+  range: 1y
+  strategy:
+    type: sma_cross
+    params:
+    - 20
+    - 50
+schedule: ''

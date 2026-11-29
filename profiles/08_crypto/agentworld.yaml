@@ -1,0 +1,16 @@
+name: agentworld
+title: AgentWorld
+floor: 08_crypto
+engine: marketdata
+mode: research
+description: ''
+origin:
+  directory: hft.md/grok-bots
+  author: MagaShawn
+  grok_bot: https://x.ai/bot/yuO-hJPFfKP-RRNWAiJjt
+source:
+  kind: yahoo
+  symbols:
+  - SPY
+  range: 3mo
+schedule: ''

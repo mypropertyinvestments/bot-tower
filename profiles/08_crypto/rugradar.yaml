@@ -1,0 +1,16 @@
+name: rugradar
+title: RugRadar
+floor: 08_crypto
+engine: marketdata
+mode: research
+description: ''
+origin:
+  directory: hft.md/grok-bots
+  author: AIRUGRADAR
+  grok_bot: https://x.ai/bot/8bejcAowVfEVjSuPSl1PT
+source:
+  kind: yahoo
+  symbols:
+  - SPY
+  range: 3mo
+schedule: ''

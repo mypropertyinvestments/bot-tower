@@ -1,0 +1,18 @@
+name: fodda-earnings-context-analyst
+title: Fodda Earnings Context Analyst
+floor: 07_stocks
+engine: filings
+mode: research
+description: ''
+origin:
+  directory: hft.md/grok-bots
+  author: piers_fawkes
+  grok_bot: https://x.ai/bot/BT47pPtgjRk5qylFBqoeV
+source:
+  ciks: []
+  forms:
+  - 10-K
+  - 10-Q
+  - 8-K
+  - '4'
+schedule: ''

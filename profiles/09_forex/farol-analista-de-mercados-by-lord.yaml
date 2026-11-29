@@ -1,0 +1,16 @@
+name: farol-analista-de-mercados-by-lord
+title: Farol · Analista de Mercados by Lord
+floor: 09_forex
+engine: marketdata
+mode: research
+description: ''
+origin:
+  directory: hft.md/grok-bots
+  author: TheCornerTrader
+  grok_bot: https://x.ai/bot/FW-vlDkCZN_b7kyQst9hw
+source:
+  kind: yahoo
+  symbols:
+  - SPY
+  range: 3mo
+schedule: ''

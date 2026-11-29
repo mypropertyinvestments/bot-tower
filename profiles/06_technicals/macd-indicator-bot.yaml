@@ -1,0 +1,16 @@
+name: macd-indicator-bot
+title: MACD Indicator Bot
+floor: 06_technicals
+engine: detector
+mode: you-approve
+description: ''
+origin:
+  directory: hft.md/grok-bots
+  author: rightwingink1
+  grok_bot: https://x.ai/bot/Czgr3EViXAkdzZ_jM3hAZ
+source:
+  kind: yahoo
+  symbol: SPY
+  range: 3mo
+  rules: []
+schedule: ''

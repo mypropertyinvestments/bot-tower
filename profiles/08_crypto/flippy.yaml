@@ -1,0 +1,16 @@
+name: flippy
+title: Flippy
+floor: 08_crypto
+engine: marketdata
+mode: research
+description: ''
+origin:
+  directory: hft.md/grok-bots
+  author: diegoarmandoAD
+  grok_bot: https://x.ai/bot/OfHECnXmPPavf-l_rZufo
+source:
+  kind: yahoo
+  symbols:
+  - SPY
+  range: 3mo
+schedule: ''

@@ -1,0 +1,16 @@
+name: bn-agentic-wallet-trader
+title: BN Agentic Wallet Trader
+floor: 08_crypto
+engine: marketdata
+mode: you-approve
+description: ''
+origin:
+  directory: hft.md/grok-bots
+  author: imajuana
+  grok_bot: https://x.ai/bot/akzY8KlnByTI_Jhx2cVob
+source:
+  kind: yahoo
+  symbols:
+  - SPY
+  range: 3mo
+schedule: ''

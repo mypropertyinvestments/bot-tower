@@ -1,0 +1,16 @@
+name: token-analyst
+title: Token Analyst
+floor: 08_crypto
+engine: marketdata
+mode: research
+description: ''
+origin:
+  directory: hft.md/grok-bots
+  author: hooeem
+  grok_bot: https://x.ai/bot/g9tPt-xZyWIEUZcYfQfmq
+source:
+  kind: yahoo
+  symbols:
+  - SPY
+  range: 3mo
+schedule: ''

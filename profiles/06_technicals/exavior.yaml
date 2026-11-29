@@ -1,0 +1,16 @@
+name: exavior
+title: Exavior
+floor: 06_technicals
+engine: detector
+mode: research
+description: ''
+origin:
+  directory: hft.md/grok-bots
+  author: Nicholas_Longo_
+  grok_bot: https://x.ai/bot/8AqubfDXL0mTjxfyA20ym
+source:
+  kind: yahoo
+  symbol: SPY
+  range: 3mo
+  rules: []
+schedule: ''

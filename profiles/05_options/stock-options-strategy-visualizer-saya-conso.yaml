@@ -1,0 +1,16 @@
+name: stock-options-strategy-visualizer-saya-conso
+title: Stock Options Strategy Visualizer (Saya Console)
+floor: 05_options
+engine: marketdata
+mode: research
+description: ''
+origin:
+  directory: hft.md/grok-bots
+  author: SayaConsole
+  grok_bot: https://x.ai/bot/72fTf6QYBltnUuZ-OI51m
+source:
+  kind: yahoo
+  symbols:
+  - SPY
+  range: 3mo
+schedule: ''

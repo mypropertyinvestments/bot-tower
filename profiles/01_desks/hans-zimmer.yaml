@@ -1,0 +1,14 @@
+name: hans-zimmer
+title: hans zimmer
+floor: 01_desks
+engine: desk
+mode: paper
+description: ''
+origin:
+  directory: hft.md/grok-bots
+  author: 0rdlibrary
+  grok_bot: https://x.ai/bot/tlMpwlAUeDm1kVvjsMxa8
+source:
+  topic: daily desk brief
+  facts: {}
+schedule: ''

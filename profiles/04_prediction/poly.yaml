@@ -1,0 +1,15 @@
+name: poly
+title: Poly
+floor: 04_prediction
+engine: predict
+mode: you-approve
+description: ''
+origin:
+  directory: hft.md/grok-bots
+  author: FTactiks
+  grok_bot: https://x.ai/bot/SsueZlvfIofQlAnhk_bod
+source:
+  kind: polymarket
+  search: ''
+  limit: 5
+schedule: ''

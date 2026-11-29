@@ -1,0 +1,16 @@
+name: pumpit
+title: PumpIt
+floor: 08_crypto
+engine: marketdata
+mode: research
+description: ''
+origin:
+  directory: hft.md/grok-bots
+  author: OnlyChrist_
+  grok_bot: https://x.ai/bot/ge5tSwuecYKzUFI8paasb
+source:
+  kind: yahoo
+  symbols:
+  - SPY
+  range: 3mo
+schedule: ''

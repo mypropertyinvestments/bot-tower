@@ -1,0 +1,16 @@
+name: tesla-covered-calls
+title: Tesla Covered Calls
+floor: 05_options
+engine: marketdata
+mode: research
+description: ''
+origin:
+  directory: hft.md/grok-bots
+  author: andrarchy
+  grok_bot: https://x.ai/bot/mpKYGkjuVEUHYI4R7Xud9
+source:
+  kind: yahoo
+  symbols:
+  - SPY
+  range: 3mo
+schedule: ''
