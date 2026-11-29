@@ -10,6 +10,8 @@ origin:
   author: Capital
   grok_bot: https://x.ai/bot/t1l_On1VtkMYddCu5MqQB
 source:
-  feeds: https://feeds.a.dj.com/rss/RSSMarketsMain.xml
+  feeds:
+  - https://feeds.marketwatch.com/marketwatch/topstories/
+  - https://www.federalreserve.gov/feeds/press_monetary.xml
   per_feed: 8
 schedule: '*/45 * * * *'

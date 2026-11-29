@@ -11,11 +11,11 @@ origin:
   grok_bot: https://x.ai/bot/s8D5AA4QaeGe-c5peTxz9
 source:
   ciks:
-  - '0001640147'
+  - 0000886982
   forms:
   - 10-K
   - 10-Q
   - 8-K
   - '4'
-  symbol: SNOW
+  symbol: GS
 schedule: 0 21 * * 1-5

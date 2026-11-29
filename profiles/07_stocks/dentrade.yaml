@@ -11,11 +11,11 @@ origin:
   grok_bot: https://x.ai/bot/XayB4rqAREYwJcPmKwtSP
 source:
   ciks:
-  - 0001327068
+  - 0001318605
   forms:
   - 10-K
   - 10-Q
   - 8-K
   - '4'
-  symbol: USO
+  symbol: TSLA
 schedule: 0 21 * * 1-5

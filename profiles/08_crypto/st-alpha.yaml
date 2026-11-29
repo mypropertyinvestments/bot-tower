@@ -1,8 +1,8 @@
 name: st-alpha
 title: St Alpha
 floor: 08_crypto
-engine: marketdata
-mode: you-approve
+engine: alpaca
+mode: paper
 description: Memecoin and Pump.fun trader that weighs social signals and charts equally.
 origin:
   directory: hft.md/grok-bots
@@ -11,7 +11,40 @@ origin:
 source:
   kind: hyperliquid
   symbols:
-  - WIF
+  - ETH
+  symbol: ETHUSD
   interval: 1h
   hours: 72
 schedule: '*/20 * * * *'
+rules:
+- indicator: bb_break
+  period: 20
+  sd: 2
+  side: long
+  if:
+    sma: 200
+    side: above
+symbol: ETHUSD
+risk:
+  notional_pct: 0.5
+  max_notional: 500
+  stop_loss_pct: 4
+  take_profit_pct: 8
+actions:
+- snapshot
+- signal
+- manage
+short_leg: 'unavailable: Alpaca crypto is spot-only (no margin)'
+evidence:
+  rule: R_bb_long
+  side: long
+  window: 2y
+  sessions: 60
+  trades: 155
+  win_pct: 56.8
+  avg_pct: 1.151
+  pf: 1.664
+  max_dd_pct: 19.75
+  verdict: marginal
+  source: audit/b60*.json
+evidence_gate: pass

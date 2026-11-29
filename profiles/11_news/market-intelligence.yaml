@@ -10,6 +10,8 @@ origin:
   author: Av1dlive
   grok_bot: https://x.ai/bot/fikscKtQ-EYcDksv-L6dW
 source:
-  feeds: https://feeds.a.dj.com/rss/RSSMarketsMain.xml
+  feeds:
+  - https://www.cnbc.com/id/100003114/device/rss/rss.html
+  - https://www.cnbc.com/id/100003114/device/rss/rss.html
   per_feed: 8
 schedule: '*/45 * * * *'

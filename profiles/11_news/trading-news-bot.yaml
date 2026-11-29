@@ -10,6 +10,8 @@ origin:
   author: LiberTeacher
   grok_bot: https://x.ai/bot/77b0h9PaDKOkq89jccutR
 source:
-  feeds: https://www.federalreserve.gov/feeds/press_monetary.xml
+  feeds:
+  - https://seekingalpha.com/market_currents.xml
+  - https://feeds.a.dj.com/rss/RSSMarketsMain.xml
   per_feed: 8
 schedule: '*/45 * * * *'

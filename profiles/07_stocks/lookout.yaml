@@ -11,8 +11,8 @@ origin:
   grok_bot: https://x.ai/bot/Z-MJ5cMI3YSzacMAPaC9P
 source:
   ciks:
-  - 0000909832
+  - 0001594805
   forms:
   - 13F-HR
-  symbol: COST
+  symbol: SHOP
 schedule: 0 21 * * 1-5

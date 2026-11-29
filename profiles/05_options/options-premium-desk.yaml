@@ -10,9 +10,9 @@ origin:
   author: SachivM99
   grok_bot: https://x.ai/bot/ae2avzsCyJJnkHsJa7uX2
 source:
-  kind: yahoo
+  kind: options
+  symbol: UBER
   symbols:
-  - PLTR
-  range: 3mo
-  option_intent: directional
+  - UBER
+  structure: cash_secured_put
 schedule: 45 14 * * 1-5

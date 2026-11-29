@@ -10,9 +10,9 @@ origin:
   author: SayaConsole
   grok_bot: https://x.ai/bot/72fTf6QYBltnUuZ-OI51m
 source:
-  kind: yahoo
+  kind: options
+  symbol: KO
   symbols:
-  - PFE
-  range: 3mo
-  option_intent: directional
+  - KO
+  structure: atm
 schedule: 45 14 * * 1-5

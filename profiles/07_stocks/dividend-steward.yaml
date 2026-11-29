@@ -11,11 +11,11 @@ origin:
   grok_bot: https://x.ai/bot/mckGKjCVmCB0c6F_uzfas
 source:
   ciks:
-  - 0000002488
+  - 0000886982
   forms:
   - 10-K
   - 10-Q
   - 8-K
   - '4'
-  symbol: AMD
+  symbol: GS
 schedule: 0 21 * * 1-5

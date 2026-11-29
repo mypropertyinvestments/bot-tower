@@ -11,11 +11,11 @@ origin:
   grok_bot: https://x.ai/bot/uDOZ5nRFJFFOelPE9Alee
 source:
   ciks:
-  - 0000078003
+  - '0000723125'
   forms:
   - 10-K
   - 10-Q
   - 8-K
   - '4'
-  symbol: PFE
+  symbol: MU
 schedule: 0 21 * * 1-5

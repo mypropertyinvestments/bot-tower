@@ -1,8 +1,8 @@
 name: silent-chartographer
 title: Silent Chartographer
 floor: 06_technicals
-engine: detector
-mode: research
+engine: alpaca
+mode: paper
 description: Predictive technical analysis for a small crypto trading team.
 origin:
   directory: hft.md/grok-bots
@@ -10,11 +10,42 @@ origin:
   grok_bot: https://x.ai/bot/VlyKrvbCuLeUkTrn3RUJq
 source:
   kind: yahoo
-  symbol: GS
+  symbol: SHOP
   range: 3mo
 schedule: '*/30 14-20 * * 1-5'
 rules:
-- indicator: ema_cross
-  fast: 20
-  slow: 50
+- indicator: donchian_break
+  period: 20
   side: long
+  if:
+    sma: 200
+    side: above
+- indicator: donchian_break
+  period: 20
+  side: short
+  if:
+    sma: 200
+    side: below
+symbol: SHOP
+risk:
+  notional_pct: 0.5
+  max_notional: 500
+  stop_loss_pct: 3
+  take_profit_pct: 6
+actions:
+- snapshot
+- signal
+- manage
+evidence:
+  rule: R_don_long
+  side: long
+  window: 2y
+  sessions: 60
+  trades: 453
+  win_pct: 46.1
+  avg_pct: 0.886
+  pf: 1.365
+  max_dd_pct: 33.3
+  verdict: marginal
+  source: audit/b60*.json
+evidence_gate: pass

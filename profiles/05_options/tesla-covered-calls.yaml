@@ -10,9 +10,9 @@ origin:
   author: andrarchy
   grok_bot: https://x.ai/bot/mpKYGkjuVEUHYI4R7Xud9
 source:
-  kind: yahoo
+  kind: options
+  symbol: XOM
   symbols:
-  - CRM
-  range: 3mo
-  option_intent: income
+  - XOM
+  structure: covered_call
 schedule: 45 14 * * 1-5

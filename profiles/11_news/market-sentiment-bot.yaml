@@ -9,6 +9,8 @@ origin:
   author: Itachidata
   grok_bot: https://x.ai/bot/dpEIOmZE65XCVEnPJUp_-
 source:
-  feeds: https://www.federalreserve.gov/feeds/press_monetary.xml
+  feeds:
+  - https://feeds.a.dj.com/rss/RSSMarketsMain.xml
+  - https://www.federalreserve.gov/feeds/press_monetary.xml
   per_feed: 8
 schedule: '*/45 * * * *'

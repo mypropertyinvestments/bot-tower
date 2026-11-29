@@ -10,9 +10,9 @@ origin:
   author: martin_pestak
   grok_bot: https://x.ai/bot/v-wtDQ7dpFXNzd1P9Hz9a
 source:
-  kind: yahoo
+  kind: options
+  symbol: HOOD
   symbols:
-  - SOFI
-  range: 3mo
-  option_intent: directional
+  - HOOD
+  structure: atm
 schedule: 45 14 * * 1-5

@@ -10,9 +10,9 @@ origin:
   author: Ben_310
   grok_bot: https://x.ai/bot/a10zTknoDfcxpxN9XhSmy
 source:
-  kind: yahoo
+  kind: options
+  symbol: COIN
   symbols:
-  - GS
-  range: 3mo
-  option_intent: directional
+  - COIN
+  structure: cash_secured_put
 schedule: 45 14 * * 1-5

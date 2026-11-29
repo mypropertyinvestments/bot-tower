@@ -10,9 +10,9 @@ origin:
   author: 0mllwntrmt3
   grok_bot: https://x.ai/bot/16QaosA_qUfqSVDqA2Yq6
 source:
-  kind: yahoo
+  kind: options
+  symbol: PFE
   symbols:
-  - AMD
-  range: 3mo
-  option_intent: directional
+  - PFE
+  structure: atm
 schedule: 45 14 * * 1-5

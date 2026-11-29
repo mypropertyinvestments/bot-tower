@@ -54,7 +54,7 @@ pip install -r requirements.txt   # stdlib-only core; optional extras listed
 python3 tower.py doctor
 
 # run a bot
-python3 tower.py run bot profiles/floor07_stocks/edgar-watch.yaml
+python3 tower.py run profiles/07_stocks/ai-trading-bot.yaml
 
 # list all 315
 python3 tower.py list | head -30
@@ -65,10 +65,10 @@ python3 tower.py list | head -30
 ```
 tower.py              # CLI: doctor / list / run / cron-gen
 core/                 # 12 engines (see core/README.md)
-profiles/             # 315 bot configs, 12 floor dirs
-schedules/            # generated crontab blocks
+profiles/             # 315 bot configs in 12 floor dirs (01_desks .. 12_ainews)
+schedules/            # generated crontab blocks (python3 tower.py cron-gen)
 docs/                 # per-floor guides + rebuild notes
-tests/                # engine smoke tests
+tests/                # safety invariants (python3 -m pytest tests/ -q)
 ```
 
 ## The 12 engines

@@ -11,11 +11,11 @@ origin:
   grok_bot: https://x.ai/bot/LWliATKdIaUzfVLubwqsI
 source:
   ciks:
-  - 0000354950
+  - 0000019617
   forms:
   - 10-K
   - 10-Q
   - 8-K
   - '4'
-  symbol: HD
+  symbol: JPM
 schedule: 0 21 * * 1-5

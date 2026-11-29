@@ -10,9 +10,9 @@ origin:
   author: HowieMcMahan
   grok_bot: https://x.ai/bot/7jpWO79H0wt0Vl0NsvHRk
 source:
-  kind: yahoo
+  kind: options
+  symbol: PFE
   symbols:
-  - PEP
-  range: 3mo
-  option_intent: directional
+  - PFE
+  structure: atm
 schedule: 45 14 * * 1-5

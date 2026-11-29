@@ -9,7 +9,7 @@ origin:
   author: techbudsolution
   grok_bot: https://x.ai/bot/h0fwNRjOa5K247LKQqyfA
 source:
-  symbol: SNOW
+  symbol: SPY
   kind: yahoo
   range: 3mo
 schedule: 15 21 * * 1-5
@@ -22,3 +22,5 @@ spec:
   avg_win_pct: 2
   avg_loss_pct: 2
   backtest_days: 0
+actions:
+- snapshot

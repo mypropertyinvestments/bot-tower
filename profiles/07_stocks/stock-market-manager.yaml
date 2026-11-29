@@ -11,11 +11,11 @@ origin:
   grok_bot: https://x.ai/bot/GeY2fjGe-eWx7UAwp6vr3
 source:
   ciks:
-  - 0001744489
+  - 0001783879
   forms:
   - 10-K
   - 10-Q
   - 8-K
   - '4'
-  symbol: DIS
+  symbol: HOOD
 schedule: 0 21 * * 1-5

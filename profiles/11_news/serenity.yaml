@@ -9,6 +9,8 @@ origin:
   author: Krongggggg
   grok_bot: https://x.ai/bot/ZYVnoJMU4earifCeQzJdQ
 source:
-  feeds: https://www.federalreserve.gov/feeds/press_monetary.xml
+  feeds:
+  - https://seekingalpha.com/market_currents.xml
+  - https://seekingalpha.com/market_currents.xml
   per_feed: 8
 schedule: '*/45 * * * *'

@@ -9,9 +9,9 @@ origin:
   author: swartzendruber
   grok_bot: https://x.ai/bot/O9GVEhA_dlBr1uxomyy8L
 source:
-  kind: yahoo
+  kind: options
+  symbol: DIS
   symbols:
-  - RIVN
-  range: 3mo
-  option_intent: directional
+  - DIS
+  structure: atm
 schedule: 45 14 * * 1-5

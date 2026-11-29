@@ -10,9 +10,9 @@ origin:
   author: darylldiwa
   grok_bot: https://x.ai/bot/ddhSUVA8LGOxY_Llk-IQO
 source:
-  kind: yahoo
+  kind: options
+  symbol: CAT
   symbols:
-  - COIN
-  range: 3mo
-  option_intent: directional
+  - CAT
+  structure: atm
 schedule: 45 14 * * 1-5

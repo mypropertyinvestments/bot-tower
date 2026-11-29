@@ -1,8 +1,8 @@
 name: macd-indicator-bot
 title: MACD Indicator Bot
 floor: 06_technicals
-engine: detector
-mode: you-approve
+engine: alpaca
+mode: paper
 description: Finds MACD setups on your watchlist and writes order tickets. Places
   no orders.
 origin:
@@ -11,7 +11,7 @@ origin:
   grok_bot: https://x.ai/bot/Czgr3EViXAkdzZ_jM3hAZ
 source:
   kind: yahoo
-  symbol: META
+  symbol: SHOP
   range: 3mo
 schedule: '*/30 14-20 * * 1-5'
 rules:
@@ -20,3 +20,36 @@ rules:
   slow: 26
   signal: 9
   side: long
+  if:
+    sma: 200
+    side: above
+- indicator: gap_fade
+  k: 1.0
+  side: short
+  if:
+    sma: 200
+    side: below
+symbol: SHOP
+risk:
+  notional_pct: 0.5
+  max_notional: 500
+  stop_loss_pct: 3
+  take_profit_pct: 6
+actions:
+- snapshot
+- signal
+- manage
+evidence:
+  rule: ema20_50_long
+  side: long
+  window: 2y
+  sessions: 60
+  trades: 133
+  win_pct: 39.8
+  avg_pct: -0.094
+  pf: 0.967
+  max_dd_pct: 15.01
+  verdict: LOSES TO COSTS
+  source: audit/b60*.json
+evidence_gate: hold
+blocked_by: 60s / PF 0.97 / LOSES TO COSTS

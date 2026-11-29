@@ -11,9 +11,9 @@ origin:
   grok_bot: https://x.ai/bot/BT47pPtgjRk5qylFBqoeV
 source:
   ciks:
-  - '0000021344'
+  - 0001318605
   forms:
   - 8-K
   - 10-Q
-  symbol: KO
+  symbol: TSLA
 schedule: 0 21 * * 1-5

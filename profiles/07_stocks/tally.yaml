@@ -11,9 +11,9 @@ origin:
   grok_bot: https://x.ai/bot/LfbZIobKNU0t35NlE6NnR
 source:
   ciks:
-  - 0000012927
+  - 0001874178
   forms:
   - 8-K
   - 10-Q
-  symbol: BA
+  symbol: RIVN
 schedule: 0 21 * * 1-5

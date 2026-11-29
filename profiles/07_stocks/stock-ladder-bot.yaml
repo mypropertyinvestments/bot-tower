@@ -10,11 +10,11 @@ origin:
   grok_bot: https://x.ai/bot/qTPLJ7D8X0QwW1orQy3Bd
 source:
   ciks:
-  - 0001783879
+  - '0001543151'
   forms:
   - 10-K
   - 10-Q
   - 8-K
   - '4'
-  symbol: HOOD
+  symbol: UBER
 schedule: 0 21 * * 1-5

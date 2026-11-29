@@ -9,6 +9,8 @@ origin:
   author: DDuongTech
   grok_bot: https://x.ai/bot/q4oVF0beUcMxwVZzHz_Nl
 source:
-  feeds: https://feeds.a.dj.com/rss/RSSMarketsMain.xml
+  feeds:
+  - https://seekingalpha.com/market_currents.xml
+  - https://feeds.a.dj.com/rss/RSSMarketsMain.xml
   per_feed: 8
 schedule: '*/45 * * * *'

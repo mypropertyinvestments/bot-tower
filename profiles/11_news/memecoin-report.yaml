@@ -10,6 +10,7 @@ origin:
   grok_bot: https://x.ai/bot/KtMjZLEGpkN0K6XuLH2UJ
 source:
   feeds:
-  - https://www.federalreserve.gov/feeds/press_monetary.xml
+  - https://www.coindesk.com/arc/outboundfeeds/rss/
+  - https://cointelegraph.com/rss
   per_feed: 8
 schedule: '*/45 * * * *'

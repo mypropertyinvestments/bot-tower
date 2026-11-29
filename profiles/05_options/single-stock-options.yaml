@@ -9,9 +9,9 @@ origin:
   author: antlopang
   grok_bot: https://x.ai/bot/7FPF-Zk8Z6l91WfVgBjuk
 source:
-  kind: yahoo
+  kind: options
+  symbol: XOM
   symbols:
-  - SPY
-  range: 3mo
-  option_intent: directional
+  - XOM
+  structure: cash_secured_put
 schedule: 45 14 * * 1-5

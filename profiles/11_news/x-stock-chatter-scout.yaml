@@ -10,6 +10,8 @@ origin:
   author: zhouruijin
   grok_bot: https://x.ai/bot/5DzzCf1rJdUI4i_b4dgNg
 source:
-  feeds: https://cointelegraph.com/rss
+  feeds:
+  - https://feeds.a.dj.com/rss/RSSMarketsMain.xml
+  - https://www.cnbc.com/id/100003114/device/rss/rss.html
   per_feed: 8
 schedule: '*/45 * * * *'

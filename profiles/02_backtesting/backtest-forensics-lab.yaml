@@ -10,7 +10,7 @@ origin:
   author: TuracTheThinker
   grok_bot: https://x.ai/bot/p7oqGCeaRvTirZ0dcZdpP
 source:
-  symbol: GOOGL
+  symbol: PLTR
   range: 1y
 schedule: 0 22 * * 0
 strategy:

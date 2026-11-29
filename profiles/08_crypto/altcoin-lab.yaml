@@ -1,8 +1,8 @@
 name: altcoin-lab
 title: Altcoin Lab
 floor: 08_crypto
-engine: marketdata
-mode: research
+engine: alpaca
+mode: paper
 description: Type any altcoin and get one sourced research report ending in a clear
   verdict.
 origin:
@@ -12,7 +12,40 @@ origin:
 source:
   kind: hyperliquid
   symbols:
-  - DOT
+  - ETH
+  symbol: ETHUSD
   interval: 1h
   hours: 72
 schedule: '*/20 * * * *'
+rules:
+- indicator: near_52w_high
+  lookback: 252
+  within_pct: 5
+  side: long
+  if:
+    sma: 200
+    side: above
+symbol: ETHUSD
+risk:
+  notional_pct: 0.5
+  max_notional: 500
+  stop_loss_pct: 4
+  take_profit_pct: 8
+actions:
+- snapshot
+- signal
+- manage
+short_leg: 'unavailable: Alpaca crypto is spot-only (no margin)'
+evidence:
+  rule: R_don_long
+  side: long
+  window: 2y
+  sessions: 60
+  trades: 453
+  win_pct: 46.1
+  avg_pct: 0.886
+  pf: 1.365
+  max_dd_pct: 33.3
+  verdict: marginal
+  source: audit/b60*.json
+evidence_gate: pass

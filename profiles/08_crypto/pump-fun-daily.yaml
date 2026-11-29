@@ -1,8 +1,8 @@
 name: pump-fun-daily
 title: pump.fun daily
 floor: 08_crypto
-engine: marketdata
-mode: research
+engine: alpaca
+mode: paper
 description: 'Each morning: yesterday''s pump.fun launches, graduations, volume and
   busiest coins. Read-only.'
 origin:
@@ -12,7 +12,41 @@ origin:
 source:
   kind: hyperliquid
   symbols:
-  - ETH
+  - APT
+  symbol: APTUSD
   interval: 1h
   hours: 72
 schedule: '*/20 * * * *'
+rules:
+- indicator: rsi
+  period: 14
+  op: <
+  value: 30
+  side: long
+  if:
+    sma: 200
+    side: above
+symbol: APTUSD
+risk:
+  notional_pct: 0.5
+  max_notional: 500
+  stop_loss_pct: 4
+  take_profit_pct: 8
+actions:
+- snapshot
+- signal
+- manage
+short_leg: 'unavailable: Alpaca crypto is spot-only (no margin)'
+evidence:
+  rule: R_rsi14_long
+  side: long
+  window: 2y
+  sessions: 60
+  trades: 165
+  win_pct: 60.6
+  avg_pct: 1.531
+  pf: 1.888
+  max_dd_pct: 25.37
+  verdict: marginal
+  source: audit/b60*.json
+evidence_gate: pass

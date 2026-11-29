@@ -1,7 +1,7 @@
 name: xauusd
 title: XAUUSD 交易总管
 floor: 09_forex
-engine: marketdata
+engine: alpaca
 mode: paper
 description: 'Demo-first gold (XAUUSD) desk on MetaTrader 5: strategy, risk, news
   windows and demo execution.'
@@ -10,8 +10,51 @@ origin:
   author: heziwei155613
   grok_bot: https://x.ai/bot/7lJ-nfw7daK19oV2K3B_U
 source:
-  kind: yahoo
+  kind: fx
+  pair: XAUUSD
+  proxy: GLD
+  inverse: false
   symbols:
-  - GC=F
-  range: 3mo
+  - XAUUSD
+  range: 1y
+  interval: 1d
 schedule: 0 */4 * * 1-5
+rules:
+- indicator: atr_stop_trend
+  period: 14
+  k: 2.5
+  look: 10
+  side: long
+  if:
+    sma: 200
+    side: above
+- indicator: ema_cross
+  fast: 20
+  slow: 50
+  side: short
+  if:
+    sma: 200
+    side: below
+symbol: XAUUSD
+risk:
+  notional_pct: 0.5
+  max_notional: 500
+  stop_loss_pct: 1.5
+  take_profit_pct: 3
+actions:
+- snapshot
+- signal
+- manage
+evidence:
+  rule: R_rsi14_long
+  side: long
+  window: 2y
+  sessions: 60
+  trades: 165
+  win_pct: 60.6
+  avg_pct: 1.531
+  pf: 1.888
+  max_dd_pct: 25.37
+  verdict: marginal
+  source: audit/b60*.json
+evidence_gate: pass

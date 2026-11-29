@@ -11,8 +11,8 @@ origin:
   grok_bot: https://x.ai/bot/59E4HVpZ7VlukrgkCDqnf
 source:
   ciks:
-  - 0000078003
+  - 0000354950
   forms:
   - 13F-HR
-  symbol: PFE
+  symbol: HD
 schedule: 0 21 * * 1-5

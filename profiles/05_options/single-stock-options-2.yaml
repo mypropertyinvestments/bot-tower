@@ -9,9 +9,9 @@ origin:
   author: SPCX100T
   grok_bot: https://x.ai/bot/pNrTRI1edl4MdKsTSYBKb
 source:
-  kind: yahoo
+  kind: options
+  symbol: XOM
   symbols:
-  - SPY
-  range: 3mo
-  option_intent: directional
+  - XOM
+  structure: atm
 schedule: 45 14 * * 1-5

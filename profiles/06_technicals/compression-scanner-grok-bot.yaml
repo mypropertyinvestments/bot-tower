@@ -1,8 +1,8 @@
 name: compression-scanner-grok-bot
 title: Compression Scanner Grok bot
 floor: 06_technicals
-engine: detector
-mode: research
+engine: alpaca
+mode: paper
 description: Finds tight price compression before a breakout and returns a labelled
   chart with the breakout line and invalidation.
 origin:
@@ -11,10 +11,42 @@ origin:
   grok_bot: https://x.ai/bot/l4hipk4BQ-0Kn3ua16zQB
 source:
   kind: yahoo
-  symbol: USO
+  symbol: HOOD
   range: 3mo
 schedule: '*/30 14-20 * * 1-5'
 rules:
-- indicator: range_break
-  lookback: 20
+- indicator: donchian_break
+  period: 20
   side: long
+  if:
+    sma: 200
+    side: above
+- indicator: donchian_break
+  period: 20
+  side: short
+  if:
+    sma: 200
+    side: below
+symbol: HOOD
+risk:
+  notional_pct: 0.5
+  max_notional: 500
+  stop_loss_pct: 3
+  take_profit_pct: 6
+actions:
+- snapshot
+- signal
+- manage
+evidence:
+  rule: R_don_long
+  side: long
+  window: 2y
+  sessions: 60
+  trades: 453
+  win_pct: 46.1
+  avg_pct: 0.886
+  pf: 1.365
+  max_dd_pct: 33.3
+  verdict: marginal
+  source: audit/b60*.json
+evidence_gate: pass

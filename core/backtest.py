@@ -16,15 +16,17 @@ def backtest(closes, strategy, fee=0.00045, slip=0.0002):
     entry = None
     for i in range(len(closes)-1):
         sig = strategy(i, closes)
-        px_next = closes[i+1] * (1 + slip)
+        # slippage must be paid in the adverse direction on BOTH sides, or it cancels out
+        px_buy = closes[i+1] * (1 + slip)
+        px_sell = closes[i+1] * (1 - slip)
         if sig == "long" and pos == 0:
-            pos = cash * (1 - fee) / px_next
-            cash = 0.0; entry = px_next
+            pos = cash * (1 - fee) / px_buy
+            cash = 0.0; entry = px_buy
         elif sig == "flat" and pos > 0:
-            cash = pos * px_next * (1 - fee)
-            trades.append(px_next/entry - 1 if entry else 0)
+            cash = pos * px_sell * (1 - fee)
+            trades.append(px_sell/entry - 1 if entry else 0)
             pos = 0.0; entry = None
-        equity.append(cash + pos * px_next)
+        equity.append(cash + pos * px_sell)
     if pos > 0 and entry:
         trades.append(closes[-1]*(1-slip)/entry - 1)
     r = [e/Equity0 - 1 for e, Equity0 in zip(equity, [equity[0]]*len(equity))] if equity else []

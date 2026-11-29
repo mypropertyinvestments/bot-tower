@@ -1,121 +1,211 @@
 {
- "ts": "2026-11-29T12:17:12Z",
+ "ts": "2026-11-29T12:54:15Z",
  "summary": {
-  "windows": 105,
-  "trades": 105,
-  "wins": 43,
-  "win_rate": 41.0,
-  "avg_pnl_per_trade_pct": -0.557,
-  "avg_pnl_per_bot_pct": -3.438,
-  "bots_profitable": 10,
+  "windows": 272,
+  "trades": 272,
+  "wins": 106,
+  "win_rate": 39.0,
+  "avg_pnl_per_trade_pct": -0.614,
+  "avg_pnl_per_bot_pct": -9.822,
+  "bots_profitable": 2,
   "bots_tested": 17,
-  "total_pnl_pct": -58.449,
-  "baseline_avg_pct": -0.382,
-  "beat_baseline": 2,
+  "total_pnl_pct": -166.972,
+  "baseline_avg_pct": 0.172,
+  "beat_baseline": 75,
   "long": 101,
-  "short": 4,
+  "short": 171,
   "rule_sets_tested": 17,
   "cost_rt_pct": 0.13,
   "horizon_h": 6,
   "replay_days": 10,
   "no_lookahead": true,
   "per_bot": {
+   "9-ema-pullback-scanner": {
+    "n": 67,
+    "wins": 22,
+    "pnl": -35.651
+   },
+   "vwap-indicator-bot": {
+    "n": 42,
+    "wins": 10,
+    "pnl": -45.641
+   },
    "bollinger-bands-bot": {
-    "n": 26,
-    "wins": 11,
-    "pnl": -9.325
+    "n": 27,
+    "wins": 12,
+    "pnl": -6.628
+   },
+   "chart-signals": {
+    "n": 4,
+    "wins": 2,
+    "pnl": -7.062
+   },
+   "compression-scanner-grok-bot": {
+    "n": 31,
+    "wins": 16,
+    "pnl": 11.73
+   },
+   "elliott-wave-pro": {
+    "n": 4,
+    "wins": 2,
+    "pnl": -7.062
+   },
+   "exavior": {
+    "n": 4,
+    "wins": 2,
+    "pnl": -7.062
+   },
+   "livermore": {
+    "n": 31,
+    "wins": 16,
+    "pnl": 11.73
+   },
+   "northstar-analyst": {
+    "n": 4,
+    "wins": 2,
+    "pnl": -7.062
    },
    "rsi-indicator-bot": {
     "n": 24,
     "wins": 10,
     "pnl": -9.335
    },
-   "9-ema-pullback-scanner": {
-    "n": 22,
-    "wins": 6,
-    "pnl": -16.925
-   },
-   "vwap-indicator-bot": {
-    "n": 13,
-    "wins": 4,
-    "pnl": -9.553
-   },
-   "chart-signals": {
-    "n": 1,
-    "wins": 1,
-    "pnl": 0.131
-   },
-   "elliott-wave-pro": {
-    "n": 1,
-    "wins": 1,
-    "pnl": 0.131
-   },
-   "exavior": {
-    "n": 1,
-    "wins": 1,
-    "pnl": 0.131
-   },
-   "northstar-analyst": {
-    "n": 1,
-    "wins": 1,
-    "pnl": 0.131
-   },
    "shardib2-monitor": {
-    "n": 1,
-    "wins": 1,
-    "pnl": 0.131
+    "n": 4,
+    "wins": 2,
+    "pnl": -7.062
    },
    "signal-sleeve": {
-    "n": 1,
-    "wins": 1,
-    "pnl": 0.131
+    "n": 4,
+    "wins": 2,
+    "pnl": -7.062
    },
    "silent-chartographer": {
-    "n": 1,
-    "wins": 1,
-    "pnl": 0.131
+    "n": 4,
+    "wins": 2,
+    "pnl": -7.062
    },
    "stochastic-indicator-bot": {
-    "n": 1,
-    "wins": 1,
-    "pnl": 0.131
+    "n": 4,
+    "wins": 2,
+    "pnl": -7.062
    },
    "stockbroker-trade-ideas-watchlists": {
-    "n": 1,
-    "wins": 1,
-    "pnl": 0.131
+    "n": 4,
+    "wins": 2,
+    "pnl": -7.062
    },
    "trading": {
-    "n": 1,
-    "wins": 1,
-    "pnl": 0.131
-   },
-   "compression-scanner-grok-bot": {
     "n": 4,
-    "wins": 1,
-    "pnl": -4.975
-   },
-   "livermore": {
-    "n": 4,
-    "wins": 1,
-    "pnl": -4.975
+    "wins": 2,
+    "pnl": -7.062
    },
    "macd-indicator-bot": {
-    "n": 2,
+    "n": 10,
     "wins": 0,
-    "pnl": -4.671
+    "pnl": -22.557
    }
   }
  },
  "rows": [
   {
    "symbol": "SPY",
+   "bot": "9-ema-pullback-scanner",
+   "cut": "2026-11-12T14:30:00+00:00",
+   "side": "short",
+   "detail": "rally into EMA9 757.68, rejected",
+   "baseline_pct": -0.034,
+   "pnl_pct": -0.096
+  },
+  {
+   "symbol": "SPY",
+   "bot": "9-ema-pullback-scanner",
+   "cut": "2026-11-13T14:30:00+00:00",
+   "side": "short",
+   "detail": "rally into EMA9 756.80, rejected",
+   "baseline_pct": 0.557,
+   "pnl_pct": -0.687
+  },
+  {
+   "symbol": "SPY",
+   "bot": "vwap-indicator-bot",
+   "cut": "2026-11-13T14:30:00+00:00",
+   "side": "short",
+   "detail": "rally into EMA20 756.01, rejected",
+   "baseline_pct": 0.557,
+   "pnl_pct": -0.687
+  },
+  {
+   "symbol": "SPY",
+   "bot": "9-ema-pullback-scanner",
+   "cut": "2026-11-16T14:30:00+00:00",
+   "side": "short",
+   "detail": "rally into EMA9 752.01, rejected",
+   "baseline_pct": -0.542,
+   "pnl_pct": 0.412
+  },
+  {
+   "symbol": "SPY",
    "bot": "bollinger-bands-bot",
    "cut": "2026-11-16T14:30:00+00:00",
    "side": "long",
    "detail": "RSI(14)=29.1 < 30",
    "baseline_pct": -0.542,
    "pnl_pct": -0.672
+  },
+  {
+   "symbol": "SPY",
+   "bot": "chart-signals",
+   "cut": "2026-11-16T14:30:00+00:00",
+   "side": "short",
+   "detail": "ema20/ema50 down cross",
+   "baseline_pct": -0.542,
+   "pnl_pct": 0.412
+  },
+  {
+   "symbol": "SPY",
+   "bot": "compression-scanner-grok-bot",
+   "cut": "2026-11-16T14:30:00+00:00",
+   "side": "short",
+   "detail": "break below 750.07 on 20-bar range",
+   "baseline_pct": -0.542,
+   "pnl_pct": 0.412
+  },
+  {
+   "symbol": "SPY",
+   "bot": "elliott-wave-pro",
+   "cut": "2026-11-16T14:30:00+00:00",
+   "side": "short",
+   "detail": "ema20/ema50 down cross",
+   "baseline_pct": -0.542,
+   "pnl_pct": 0.412
+  },
+  {
+   "symbol": "SPY",
+   "bot": "exavior",
+   "cut": "2026-11-16T14:30:00+00:00",
+   "side": "short",
+   "detail": "ema20/ema50 down cross",
+   "baseline_pct": -0.542,
+   "pnl_pct": 0.412
+  },
+  {
+   "symbol": "SPY",
+   "bot": "livermore",
+   "cut": "2026-11-16T14:30:00+00:00",
+   "side": "short",
+   "detail": "break below 750.07 on 20-bar range",
+   "baseline_pct": -0.542,
+   "pnl_pct": 0.412
+  },
+  {
+   "symbol": "SPY",
+   "bot": "northstar-analyst",
+   "cut": "2026-11-16T14:30:00+00:00",
+   "side": "short",
+   "detail": "ema20/ema50 down cross",
+   "baseline_pct": -0.542,
+   "pnl_pct": 0.412
   },
   {
    "symbol": "SPY",
@@ -128,12 +218,93 @@
   },
   {
    "symbol": "SPY",
+   "bot": "shardib2-monitor",
+   "cut": "2026-11-16T14:30:00+00:00",
+   "side": "short",
+   "detail": "ema20/ema50 down cross",
+   "baseline_pct": -0.542,
+   "pnl_pct": 0.412
+  },
+  {
+   "symbol": "SPY",
+   "bot": "signal-sleeve",
+   "cut": "2026-11-16T14:30:00+00:00",
+   "side": "short",
+   "detail": "ema20/ema50 down cross",
+   "baseline_pct": -0.542,
+   "pnl_pct": 0.412
+  },
+  {
+   "symbol": "SPY",
+   "bot": "silent-chartographer",
+   "cut": "2026-11-16T14:30:00+00:00",
+   "side": "short",
+   "detail": "ema20/ema50 down cross",
+   "baseline_pct": -0.542,
+   "pnl_pct": 0.412
+  },
+  {
+   "symbol": "SPY",
+   "bot": "stochastic-indicator-bot",
+   "cut": "2026-11-16T14:30:00+00:00",
+   "side": "short",
+   "detail": "ema20/ema50 down cross",
+   "baseline_pct": -0.542,
+   "pnl_pct": 0.412
+  },
+  {
+   "symbol": "SPY",
+   "bot": "stockbroker-trade-ideas-watchlists",
+   "cut": "2026-11-16T14:30:00+00:00",
+   "side": "short",
+   "detail": "ema20/ema50 down cross",
+   "baseline_pct": -0.542,
+   "pnl_pct": 0.412
+  },
+  {
+   "symbol": "SPY",
+   "bot": "trading",
+   "cut": "2026-11-16T14:30:00+00:00",
+   "side": "short",
+   "detail": "ema20/ema50 down cross",
+   "baseline_pct": -0.542,
+   "pnl_pct": 0.412
+  },
+  {
+   "symbol": "SPY",
+   "bot": "vwap-indicator-bot",
+   "cut": "2026-11-16T14:30:00+00:00",
+   "side": "short",
+   "detail": "rally into EMA20 753.56, rejected",
+   "baseline_pct": -0.542,
+   "pnl_pct": 0.412
+  },
+  {
+   "symbol": "SPY",
    "bot": "bollinger-bands-bot",
    "cut": "2026-11-17T14:30:00+00:00",
    "side": "long",
    "detail": "RSI(14)=27.4 < 30",
    "baseline_pct": -0.574,
    "pnl_pct": -0.704
+  },
+  {
+   "symbol": "SPY",
+   "bot": "compression-scanner-grok-bot",
+   "cut": "2026-11-17T14:30:00+00:00",
+   "side": "short",
+   "detail": "break below 739.32 on 20-bar range",
+   "baseline_pct": -0.574,
+   "pnl_pct": 0.444
+  },
+  {
+   "symbol": "SPY",
+   "bot": "livermore",
+   "cut": "2026-11-17T14:30:00+00:00",
+   "side": "short",
+   "detail": "break below 739.32 on 20-bar range",
+   "baseline_pct": -0.574,
+   "pnl_pct": 0.444
   },
   {
    "symbol": "SPY",
@@ -161,6 +332,15 @@
    "detail": "RSI(14)=27.6 < 30",
    "baseline_pct": -0.216,
    "pnl_pct": -0.346
+  },
+  {
+   "symbol": "SPY",
+   "bot": "9-ema-pullback-scanner",
+   "cut": "2026-11-19T14:30:00+00:00",
+   "side": "short",
+   "detail": "rally into EMA9 731.43, rejected",
+   "baseline_pct": -2.042,
+   "pnl_pct": 1.912
   },
   {
    "symbol": "SPY",
@@ -170,6 +350,24 @@
    "detail": "RSI(14)=16.5 < 30",
    "baseline_pct": -2.757,
    "pnl_pct": -2.887
+  },
+  {
+   "symbol": "SPY",
+   "bot": "compression-scanner-grok-bot",
+   "cut": "2026-11-20T14:30:00+00:00",
+   "side": "short",
+   "detail": "break below 715.78 on 20-bar range",
+   "baseline_pct": -2.757,
+   "pnl_pct": 2.627
+  },
+  {
+   "symbol": "SPY",
+   "bot": "livermore",
+   "cut": "2026-11-20T14:30:00+00:00",
+   "side": "short",
+   "detail": "break below 715.78 on 20-bar range",
+   "baseline_pct": -2.757,
+   "pnl_pct": 2.627
   },
   {
    "symbol": "SPY",
@@ -200,6 +398,33 @@
   },
   {
    "symbol": "SPY",
+   "bot": "9-ema-pullback-scanner",
+   "cut": "2026-11-24T14:30:00+00:00",
+   "side": "short",
+   "detail": "rally into EMA9 718.24, rejected",
+   "baseline_pct": 0.561,
+   "pnl_pct": -0.691
+  },
+  {
+   "symbol": "SPY",
+   "bot": "vwap-indicator-bot",
+   "cut": "2026-11-24T14:30:00+00:00",
+   "side": "short",
+   "detail": "rally into EMA20 718.17, rejected",
+   "baseline_pct": 0.561,
+   "pnl_pct": -0.691
+  },
+  {
+   "symbol": "SPY",
+   "bot": "9-ema-pullback-scanner",
+   "cut": "2026-11-25T14:30:00+00:00",
+   "side": "short",
+   "detail": "rally into EMA9 714.04, rejected",
+   "baseline_pct": 2.591,
+   "pnl_pct": -2.721
+  },
+  {
+   "symbol": "SPY",
    "bot": "bollinger-bands-bot",
    "cut": "2026-11-25T14:30:00+00:00",
    "side": "long",
@@ -209,12 +434,39 @@
   },
   {
    "symbol": "SPY",
+   "bot": "macd-indicator-bot",
+   "cut": "2026-11-25T14:30:00+00:00",
+   "side": "short",
+   "detail": "MACD -2.681 x under signal -2.380",
+   "baseline_pct": 2.591,
+   "pnl_pct": -2.721
+  },
+  {
+   "symbol": "SPY",
    "bot": "rsi-indicator-bot",
    "cut": "2026-11-25T14:30:00+00:00",
    "side": "long",
    "detail": "RSI(14)=19.5 < 30",
    "baseline_pct": 2.591,
    "pnl_pct": 2.461
+  },
+  {
+   "symbol": "SPY",
+   "bot": "vwap-indicator-bot",
+   "cut": "2026-11-25T14:30:00+00:00",
+   "side": "short",
+   "detail": "rally into EMA20 716.11, rejected",
+   "baseline_pct": 2.591,
+   "pnl_pct": -2.721
+  },
+  {
+   "symbol": "QQQ",
+   "bot": "9-ema-pullback-scanner",
+   "cut": "2026-11-12T14:30:00+00:00",
+   "side": "short",
+   "detail": "rally into EMA9 687.65, rejected",
+   "baseline_pct": 0.261,
+   "pnl_pct": -0.391
   },
   {
    "symbol": "QQQ",
@@ -308,12 +560,57 @@
   },
   {
    "symbol": "QQQ",
+   "bot": "9-ema-pullback-scanner",
+   "cut": "2026-11-13T14:30:00+00:00",
+   "side": "short",
+   "detail": "rally into EMA9 686.03, rejected",
+   "baseline_pct": 0.693,
+   "pnl_pct": -0.823
+  },
+  {
+   "symbol": "QQQ",
+   "bot": "vwap-indicator-bot",
+   "cut": "2026-11-13T14:30:00+00:00",
+   "side": "short",
+   "detail": "rally into EMA20 684.74, rejected",
+   "baseline_pct": 0.693,
+   "pnl_pct": -0.823
+  },
+  {
+   "symbol": "QQQ",
+   "bot": "9-ema-pullback-scanner",
+   "cut": "2026-11-16T14:30:00+00:00",
+   "side": "short",
+   "detail": "rally into EMA9 677.32, rejected",
+   "baseline_pct": -0.34,
+   "pnl_pct": 0.21
+  },
+  {
+   "symbol": "QQQ",
    "bot": "bollinger-bands-bot",
    "cut": "2026-11-16T14:30:00+00:00",
    "side": "long",
    "detail": "RSI(14)=27.3 < 30",
    "baseline_pct": -0.34,
    "pnl_pct": -0.47
+  },
+  {
+   "symbol": "QQQ",
+   "bot": "compression-scanner-grok-bot",
+   "cut": "2026-11-16T14:30:00+00:00",
+   "side": "short",
+   "detail": "break below 675.22 on 20-bar range",
+   "baseline_pct": -0.34,
+   "pnl_pct": 0.21
+  },
+  {
+   "symbol": "QQQ",
+   "bot": "livermore",
+   "cut": "2026-11-16T14:30:00+00:00",
+   "side": "short",
+   "detail": "break below 675.22 on 20-bar range",
+   "baseline_pct": -0.34,
+   "pnl_pct": 0.21
   },
   {
    "symbol": "QQQ",
@@ -326,12 +623,39 @@
   },
   {
    "symbol": "QQQ",
+   "bot": "vwap-indicator-bot",
+   "cut": "2026-11-16T14:30:00+00:00",
+   "side": "short",
+   "detail": "rally into EMA20 680.20, rejected",
+   "baseline_pct": -0.34,
+   "pnl_pct": 0.21
+  },
+  {
+   "symbol": "QQQ",
    "bot": "bollinger-bands-bot",
    "cut": "2026-11-17T14:30:00+00:00",
    "side": "long",
    "detail": "RSI(14)=29.3 < 30",
    "baseline_pct": -0.211,
    "pnl_pct": -0.341
+  },
+  {
+   "symbol": "QQQ",
+   "bot": "compression-scanner-grok-bot",
+   "cut": "2026-11-17T14:30:00+00:00",
+   "side": "short",
+   "detail": "break below 661.85 on 20-bar range",
+   "baseline_pct": -0.211,
+   "pnl_pct": 0.081
+  },
+  {
+   "symbol": "QQQ",
+   "bot": "livermore",
+   "cut": "2026-11-17T14:30:00+00:00",
+   "side": "short",
+   "detail": "break below 661.85 on 20-bar range",
+   "baseline_pct": -0.211,
+   "pnl_pct": 0.081
   },
   {
    "symbol": "QQQ",
@@ -380,6 +704,24 @@
   },
   {
    "symbol": "QQQ",
+   "bot": "compression-scanner-grok-bot",
+   "cut": "2026-11-20T14:30:00+00:00",
+   "side": "short",
+   "detail": "break below 645.10 on 20-bar range",
+   "baseline_pct": -3.509,
+   "pnl_pct": 3.379
+  },
+  {
+   "symbol": "QQQ",
+   "bot": "livermore",
+   "cut": "2026-11-20T14:30:00+00:00",
+   "side": "short",
+   "detail": "break below 645.10 on 20-bar range",
+   "baseline_pct": -3.509,
+   "pnl_pct": 3.379
+  },
+  {
+   "symbol": "QQQ",
    "bot": "rsi-indicator-bot",
    "cut": "2026-11-20T14:30:00+00:00",
    "side": "long",
@@ -407,6 +749,33 @@
   },
   {
    "symbol": "QQQ",
+   "bot": "9-ema-pullback-scanner",
+   "cut": "2026-11-24T14:30:00+00:00",
+   "side": "short",
+   "detail": "rally into EMA9 643.95, rejected",
+   "baseline_pct": 0.447,
+   "pnl_pct": -0.577
+  },
+  {
+   "symbol": "QQQ",
+   "bot": "vwap-indicator-bot",
+   "cut": "2026-11-24T14:30:00+00:00",
+   "side": "short",
+   "detail": "rally into EMA20 643.91, rejected",
+   "baseline_pct": 0.447,
+   "pnl_pct": -0.577
+  },
+  {
+   "symbol": "QQQ",
+   "bot": "9-ema-pullback-scanner",
+   "cut": "2026-11-25T14:30:00+00:00",
+   "side": "short",
+   "detail": "rally into EMA9 633.33, rejected",
+   "baseline_pct": 3.818,
+   "pnl_pct": -3.948
+  },
+  {
+   "symbol": "QQQ",
    "bot": "bollinger-bands-bot",
    "cut": "2026-11-25T14:30:00+00:00",
    "side": "long",
@@ -416,12 +785,30 @@
   },
   {
    "symbol": "QQQ",
+   "bot": "macd-indicator-bot",
+   "cut": "2026-11-25T14:30:00+00:00",
+   "side": "short",
+   "detail": "MACD -5.023 x under signal -3.665",
+   "baseline_pct": 3.818,
+   "pnl_pct": -3.948
+  },
+  {
+   "symbol": "QQQ",
    "bot": "rsi-indicator-bot",
    "cut": "2026-11-25T14:30:00+00:00",
    "side": "long",
    "detail": "RSI(14)=16.0 < 30",
    "baseline_pct": 3.818,
    "pnl_pct": 3.688
+  },
+  {
+   "symbol": "QQQ",
+   "bot": "vwap-indicator-bot",
+   "cut": "2026-11-25T14:30:00+00:00",
+   "side": "short",
+   "detail": "rally into EMA20 637.99, rejected",
+   "baseline_pct": 3.818,
+   "pnl_pct": -3.948
   },
   {
    "symbol": "AAPL",
@@ -480,11 +867,56 @@
   {
    "symbol": "AAPL",
    "bot": "9-ema-pullback-scanner",
+   "cut": "2026-11-16T14:30:00+00:00",
+   "side": "short",
+   "detail": "rally into EMA9 356.33, rejected",
+   "baseline_pct": -0.297,
+   "pnl_pct": 0.167
+  },
+  {
+   "symbol": "AAPL",
+   "bot": "compression-scanner-grok-bot",
+   "cut": "2026-11-16T14:30:00+00:00",
+   "side": "short",
+   "detail": "break below 354.11 on 20-bar range",
+   "baseline_pct": -0.297,
+   "pnl_pct": 0.167
+  },
+  {
+   "symbol": "AAPL",
+   "bot": "livermore",
+   "cut": "2026-11-16T14:30:00+00:00",
+   "side": "short",
+   "detail": "break below 354.11 on 20-bar range",
+   "baseline_pct": -0.297,
+   "pnl_pct": 0.167
+  },
+  {
+   "symbol": "AAPL",
+   "bot": "vwap-indicator-bot",
+   "cut": "2026-11-16T14:30:00+00:00",
+   "side": "short",
+   "detail": "rally into EMA20 355.47, rejected",
+   "baseline_pct": -0.297,
+   "pnl_pct": 0.167
+  },
+  {
+   "symbol": "AAPL",
+   "bot": "9-ema-pullback-scanner",
    "cut": "2026-11-17T14:30:00+00:00",
    "side": "long",
    "detail": "pullback to EMA9 353.70, held",
    "baseline_pct": -0.597,
    "pnl_pct": -0.727
+  },
+  {
+   "symbol": "AAPL",
+   "bot": "vwap-indicator-bot",
+   "cut": "2026-11-17T14:30:00+00:00",
+   "side": "short",
+   "detail": "rally into EMA20 354.23, rejected",
+   "baseline_pct": -0.597,
+   "pnl_pct": 0.467
   },
   {
    "symbol": "AAPL",
@@ -506,6 +938,15 @@
   },
   {
    "symbol": "AAPL",
+   "bot": "9-ema-pullback-scanner",
+   "cut": "2026-11-19T14:30:00+00:00",
+   "side": "short",
+   "detail": "rally into EMA9 351.75, rejected",
+   "baseline_pct": 0.112,
+   "pnl_pct": -0.242
+  },
+  {
+   "symbol": "AAPL",
    "bot": "bollinger-bands-bot",
    "cut": "2026-11-19T14:30:00+00:00",
    "side": "long",
@@ -515,12 +956,39 @@
   },
   {
    "symbol": "AAPL",
+   "bot": "compression-scanner-grok-bot",
+   "cut": "2026-11-19T14:30:00+00:00",
+   "side": "short",
+   "detail": "break below 350.48 on 20-bar range",
+   "baseline_pct": 0.112,
+   "pnl_pct": -0.242
+  },
+  {
+   "symbol": "AAPL",
+   "bot": "livermore",
+   "cut": "2026-11-19T14:30:00+00:00",
+   "side": "short",
+   "detail": "break below 350.48 on 20-bar range",
+   "baseline_pct": 0.112,
+   "pnl_pct": -0.242
+  },
+  {
+   "symbol": "AAPL",
    "bot": "rsi-indicator-bot",
    "cut": "2026-11-19T14:30:00+00:00",
    "side": "long",
    "detail": "RSI(14)=29.1 < 30",
    "baseline_pct": 0.112,
    "pnl_pct": -0.018
+  },
+  {
+   "symbol": "AAPL",
+   "bot": "vwap-indicator-bot",
+   "cut": "2026-11-19T14:30:00+00:00",
+   "side": "short",
+   "detail": "rally into EMA20 352.46, rejected",
+   "baseline_pct": 0.112,
+   "pnl_pct": -0.242
   },
   {
    "symbol": "AAPL",
@@ -595,6 +1063,159 @@
    "pnl_pct": 0.655
   },
   {
+   "symbol": "AAPL",
+   "bot": "9-ema-pullback-scanner",
+   "cut": "2026-11-25T14:30:00+00:00",
+   "side": "short",
+   "detail": "rally into EMA9 350.88, rejected",
+   "baseline_pct": 2.62,
+   "pnl_pct": -2.75
+  },
+  {
+   "symbol": "AAPL",
+   "bot": "chart-signals",
+   "cut": "2026-11-25T14:30:00+00:00",
+   "side": "short",
+   "detail": "ema20/ema50 down cross",
+   "baseline_pct": 2.62,
+   "pnl_pct": -2.75
+  },
+  {
+   "symbol": "AAPL",
+   "bot": "elliott-wave-pro",
+   "cut": "2026-11-25T14:30:00+00:00",
+   "side": "short",
+   "detail": "ema20/ema50 down cross",
+   "baseline_pct": 2.62,
+   "pnl_pct": -2.75
+  },
+  {
+   "symbol": "AAPL",
+   "bot": "exavior",
+   "cut": "2026-11-25T14:30:00+00:00",
+   "side": "short",
+   "detail": "ema20/ema50 down cross",
+   "baseline_pct": 2.62,
+   "pnl_pct": -2.75
+  },
+  {
+   "symbol": "AAPL",
+   "bot": "northstar-analyst",
+   "cut": "2026-11-25T14:30:00+00:00",
+   "side": "short",
+   "detail": "ema20/ema50 down cross",
+   "baseline_pct": 2.62,
+   "pnl_pct": -2.75
+  },
+  {
+   "symbol": "AAPL",
+   "bot": "shardib2-monitor",
+   "cut": "2026-11-25T14:30:00+00:00",
+   "side": "short",
+   "detail": "ema20/ema50 down cross",
+   "baseline_pct": 2.62,
+   "pnl_pct": -2.75
+  },
+  {
+   "symbol": "AAPL",
+   "bot": "signal-sleeve",
+   "cut": "2026-11-25T14:30:00+00:00",
+   "side": "short",
+   "detail": "ema20/ema50 down cross",
+   "baseline_pct": 2.62,
+   "pnl_pct": -2.75
+  },
+  {
+   "symbol": "AAPL",
+   "bot": "silent-chartographer",
+   "cut": "2026-11-25T14:30:00+00:00",
+   "side": "short",
+   "detail": "ema20/ema50 down cross",
+   "baseline_pct": 2.62,
+   "pnl_pct": -2.75
+  },
+  {
+   "symbol": "AAPL",
+   "bot": "stochastic-indicator-bot",
+   "cut": "2026-11-25T14:30:00+00:00",
+   "side": "short",
+   "detail": "ema20/ema50 down cross",
+   "baseline_pct": 2.62,
+   "pnl_pct": -2.75
+  },
+  {
+   "symbol": "AAPL",
+   "bot": "stockbroker-trade-ideas-watchlists",
+   "cut": "2026-11-25T14:30:00+00:00",
+   "side": "short",
+   "detail": "ema20/ema50 down cross",
+   "baseline_pct": 2.62,
+   "pnl_pct": -2.75
+  },
+  {
+   "symbol": "AAPL",
+   "bot": "trading",
+   "cut": "2026-11-25T14:30:00+00:00",
+   "side": "short",
+   "detail": "ema20/ema50 down cross",
+   "baseline_pct": 2.62,
+   "pnl_pct": -2.75
+  },
+  {
+   "symbol": "AAPL",
+   "bot": "vwap-indicator-bot",
+   "cut": "2026-11-25T14:30:00+00:00",
+   "side": "short",
+   "detail": "rally into EMA20 350.37, rejected",
+   "baseline_pct": 2.62,
+   "pnl_pct": -2.75
+  },
+  {
+   "symbol": "NVDA",
+   "bot": "9-ema-pullback-scanner",
+   "cut": "2026-11-12T14:30:00+00:00",
+   "side": "short",
+   "detail": "rally into EMA9 172.44, rejected",
+   "baseline_pct": 0.588,
+   "pnl_pct": -0.718
+  },
+  {
+   "symbol": "NVDA",
+   "bot": "compression-scanner-grok-bot",
+   "cut": "2026-11-12T14:30:00+00:00",
+   "side": "short",
+   "detail": "break below 167.53 on 20-bar range",
+   "baseline_pct": 0.588,
+   "pnl_pct": -0.718
+  },
+  {
+   "symbol": "NVDA",
+   "bot": "livermore",
+   "cut": "2026-11-12T14:30:00+00:00",
+   "side": "short",
+   "detail": "break below 167.53 on 20-bar range",
+   "baseline_pct": 0.588,
+   "pnl_pct": -0.718
+  },
+  {
+   "symbol": "NVDA",
+   "bot": "vwap-indicator-bot",
+   "cut": "2026-11-12T14:30:00+00:00",
+   "side": "short",
+   "detail": "rally into EMA20 174.85, rejected",
+   "baseline_pct": 0.588,
+   "pnl_pct": -0.718
+  },
+  {
+   "symbol": "NVDA",
+   "bot": "9-ema-pullback-scanner",
+   "cut": "2026-11-13T14:30:00+00:00",
+   "side": "short",
+   "detail": "rally into EMA9 165.64, rejected",
+   "baseline_pct": 1.588,
+   "pnl_pct": -1.718
+  },
+  {
    "symbol": "NVDA",
    "bot": "bollinger-bands-bot",
    "cut": "2026-11-13T14:30:00+00:00",
@@ -602,6 +1223,33 @@
    "detail": "RSI(14)=25.6 < 30",
    "baseline_pct": 1.588,
    "pnl_pct": 1.458
+  },
+  {
+   "symbol": "NVDA",
+   "bot": "compression-scanner-grok-bot",
+   "cut": "2026-11-13T14:30:00+00:00",
+   "side": "short",
+   "detail": "break below 163.97 on 20-bar range",
+   "baseline_pct": 1.588,
+   "pnl_pct": -1.718
+  },
+  {
+   "symbol": "NVDA",
+   "bot": "livermore",
+   "cut": "2026-11-13T14:30:00+00:00",
+   "side": "short",
+   "detail": "break below 163.97 on 20-bar range",
+   "baseline_pct": 1.588,
+   "pnl_pct": -1.718
+  },
+  {
+   "symbol": "NVDA",
+   "bot": "macd-indicator-bot",
+   "cut": "2026-11-13T14:30:00+00:00",
+   "side": "short",
+   "detail": "MACD -4.722 x under signal -4.505",
+   "baseline_pct": 1.588,
+   "pnl_pct": -1.718
   },
   {
    "symbol": "NVDA",
@@ -615,11 +1263,74 @@
   {
    "symbol": "NVDA",
    "bot": "9-ema-pullback-scanner",
+   "cut": "2026-11-16T14:30:00+00:00",
+   "side": "short",
+   "detail": "rally into EMA9 162.32, rejected",
+   "baseline_pct": -2.137,
+   "pnl_pct": 2.007
+  },
+  {
+   "symbol": "NVDA",
+   "bot": "compression-scanner-grok-bot",
+   "cut": "2026-11-16T14:30:00+00:00",
+   "side": "short",
+   "detail": "break below 160.24 on 20-bar range",
+   "baseline_pct": -2.137,
+   "pnl_pct": 2.007
+  },
+  {
+   "symbol": "NVDA",
+   "bot": "livermore",
+   "cut": "2026-11-16T14:30:00+00:00",
+   "side": "short",
+   "detail": "break below 160.24 on 20-bar range",
+   "baseline_pct": -2.137,
+   "pnl_pct": 2.007
+  },
+  {
+   "symbol": "NVDA",
+   "bot": "compression-scanner-grok-bot",
+   "cut": "2026-11-17T14:30:00+00:00",
+   "side": "short",
+   "detail": "break below 155.13 on 20-bar range",
+   "baseline_pct": 1.171,
+   "pnl_pct": -1.301
+  },
+  {
+   "symbol": "NVDA",
+   "bot": "livermore",
+   "cut": "2026-11-17T14:30:00+00:00",
+   "side": "short",
+   "detail": "break below 155.13 on 20-bar range",
+   "baseline_pct": 1.171,
+   "pnl_pct": -1.301
+  },
+  {
+   "symbol": "NVDA",
+   "bot": "9-ema-pullback-scanner",
+   "cut": "2026-11-18T14:30:00+00:00",
+   "side": "short",
+   "detail": "rally into EMA9 154.79, rejected",
+   "baseline_pct": -1.908,
+   "pnl_pct": 1.778
+  },
+  {
+   "symbol": "NVDA",
+   "bot": "9-ema-pullback-scanner",
    "cut": "2026-11-19T14:30:00+00:00",
    "side": "long",
    "detail": "pullback to EMA9 152.57, held",
    "baseline_pct": -4.895,
    "pnl_pct": -5.025
+  },
+  {
+   "symbol": "NVDA",
+   "bot": "9-ema-pullback-scanner",
+   "cut": "2026-11-20T14:30:00+00:00",
+   "side": "short",
+   "detail": "rally into EMA9 147.30, rejected",
+   "baseline_pct": -9.321,
+   "pnl_pct": 9.191
   },
   {
    "symbol": "NVDA",
@@ -629,6 +1340,24 @@
    "detail": "RSI(14)=16.7 < 30",
    "baseline_pct": -9.321,
    "pnl_pct": -9.451
+  },
+  {
+   "symbol": "NVDA",
+   "bot": "compression-scanner-grok-bot",
+   "cut": "2026-11-20T14:30:00+00:00",
+   "side": "short",
+   "detail": "break below 146.00 on 20-bar range",
+   "baseline_pct": -9.321,
+   "pnl_pct": 9.191
+  },
+  {
+   "symbol": "NVDA",
+   "bot": "livermore",
+   "cut": "2026-11-20T14:30:00+00:00",
+   "side": "short",
+   "detail": "break below 146.00 on 20-bar range",
+   "baseline_pct": -9.321,
+   "pnl_pct": 9.191
   },
   {
    "symbol": "NVDA",
@@ -647,6 +1376,15 @@
    "detail": "pullback to EMA9 141.97, held",
    "baseline_pct": -2.827,
    "pnl_pct": -2.957
+  },
+  {
+   "symbol": "NVDA",
+   "bot": "bollinger-bands-bot",
+   "cut": "2026-11-23T14:30:00+00:00",
+   "side": "short",
+   "detail": "169.99 above upper band 166.35",
+   "baseline_pct": -2.827,
+   "pnl_pct": 2.697
   },
   {
    "symbol": "NVDA",
@@ -686,6 +1424,33 @@
   },
   {
    "symbol": "NVDA",
+   "bot": "9-ema-pullback-scanner",
+   "cut": "2026-11-24T14:30:00+00:00",
+   "side": "short",
+   "detail": "rally into EMA9 158.06, rejected",
+   "baseline_pct": 1.984,
+   "pnl_pct": -2.114
+  },
+  {
+   "symbol": "NVDA",
+   "bot": "vwap-indicator-bot",
+   "cut": "2026-11-24T14:30:00+00:00",
+   "side": "short",
+   "detail": "rally into EMA20 154.01, rejected",
+   "baseline_pct": 1.984,
+   "pnl_pct": -2.114
+  },
+  {
+   "symbol": "NVDA",
+   "bot": "9-ema-pullback-scanner",
+   "cut": "2026-11-25T14:30:00+00:00",
+   "side": "short",
+   "detail": "rally into EMA9 152.52, rejected",
+   "baseline_pct": 4.181,
+   "pnl_pct": -4.311
+  },
+  {
+   "symbol": "NVDA",
    "bot": "bollinger-bands-bot",
    "cut": "2026-11-25T14:30:00+00:00",
    "side": "long",
@@ -703,6 +1468,15 @@
    "pnl_pct": 4.051
   },
   {
+   "symbol": "NVDA",
+   "bot": "vwap-indicator-bot",
+   "cut": "2026-11-25T14:30:00+00:00",
+   "side": "short",
+   "detail": "rally into EMA20 152.79, rejected",
+   "baseline_pct": 4.181,
+   "pnl_pct": -4.311
+  },
+  {
    "symbol": "MSFT",
    "bot": "9-ema-pullback-scanner",
    "cut": "2026-11-12T14:30:00+00:00",
@@ -713,12 +1487,84 @@
   },
   {
    "symbol": "MSFT",
+   "bot": "9-ema-pullback-scanner",
+   "cut": "2026-11-13T14:30:00+00:00",
+   "side": "short",
+   "detail": "rally into EMA9 524.01, rejected",
+   "baseline_pct": 0.492,
+   "pnl_pct": -0.622
+  },
+  {
+   "symbol": "MSFT",
+   "bot": "9-ema-pullback-scanner",
+   "cut": "2026-11-16T14:30:00+00:00",
+   "side": "short",
+   "detail": "rally into EMA9 523.15, rejected",
+   "baseline_pct": -0.107,
+   "pnl_pct": -0.023
+  },
+  {
+   "symbol": "MSFT",
+   "bot": "compression-scanner-grok-bot",
+   "cut": "2026-11-16T14:30:00+00:00",
+   "side": "short",
+   "detail": "break below 519.46 on 20-bar range",
+   "baseline_pct": -0.107,
+   "pnl_pct": -0.023
+  },
+  {
+   "symbol": "MSFT",
+   "bot": "livermore",
+   "cut": "2026-11-16T14:30:00+00:00",
+   "side": "short",
+   "detail": "break below 519.46 on 20-bar range",
+   "baseline_pct": -0.107,
+   "pnl_pct": -0.023
+  },
+  {
+   "symbol": "MSFT",
+   "bot": "vwap-indicator-bot",
+   "cut": "2026-11-16T14:30:00+00:00",
+   "side": "short",
+   "detail": "rally into EMA20 524.92, rejected",
+   "baseline_pct": -0.107,
+   "pnl_pct": -0.023
+  },
+  {
+   "symbol": "MSFT",
+   "bot": "9-ema-pullback-scanner",
+   "cut": "2026-11-17T14:30:00+00:00",
+   "side": "short",
+   "detail": "rally into EMA9 518.10, rejected",
+   "baseline_pct": -0.251,
+   "pnl_pct": 0.121
+  },
+  {
+   "symbol": "MSFT",
    "bot": "bollinger-bands-bot",
    "cut": "2026-11-17T14:30:00+00:00",
    "side": "long",
    "detail": "507.58 below lower band 513.45",
    "baseline_pct": -0.251,
    "pnl_pct": -0.381
+  },
+  {
+   "symbol": "MSFT",
+   "bot": "compression-scanner-grok-bot",
+   "cut": "2026-11-17T14:30:00+00:00",
+   "side": "short",
+   "detail": "break below 517.74 on 20-bar range",
+   "baseline_pct": -0.251,
+   "pnl_pct": 0.121
+  },
+  {
+   "symbol": "MSFT",
+   "bot": "livermore",
+   "cut": "2026-11-17T14:30:00+00:00",
+   "side": "short",
+   "detail": "break below 517.74 on 20-bar range",
+   "baseline_pct": -0.251,
+   "pnl_pct": 0.121
   },
   {
    "symbol": "MSFT",
@@ -740,6 +1586,24 @@
   },
   {
    "symbol": "MSFT",
+   "bot": "compression-scanner-grok-bot",
+   "cut": "2026-11-20T14:30:00+00:00",
+   "side": "short",
+   "detail": "break below 498.16 on 20-bar range",
+   "baseline_pct": -2.489,
+   "pnl_pct": 2.359
+  },
+  {
+   "symbol": "MSFT",
+   "bot": "livermore",
+   "cut": "2026-11-20T14:30:00+00:00",
+   "side": "short",
+   "detail": "break below 498.16 on 20-bar range",
+   "baseline_pct": -2.489,
+   "pnl_pct": 2.359
+  },
+  {
+   "symbol": "MSFT",
    "bot": "9-ema-pullback-scanner",
    "cut": "2026-11-23T14:30:00+00:00",
    "side": "long",
@@ -758,6 +1622,33 @@
   },
   {
    "symbol": "MSFT",
+   "bot": "9-ema-pullback-scanner",
+   "cut": "2026-11-24T14:30:00+00:00",
+   "side": "short",
+   "detail": "rally into EMA9 495.37, rejected",
+   "baseline_pct": 0.402,
+   "pnl_pct": -0.532
+  },
+  {
+   "symbol": "MSFT",
+   "bot": "vwap-indicator-bot",
+   "cut": "2026-11-24T14:30:00+00:00",
+   "side": "short",
+   "detail": "rally into EMA20 497.37, rejected",
+   "baseline_pct": 0.402,
+   "pnl_pct": -0.532
+  },
+  {
+   "symbol": "MSFT",
+   "bot": "9-ema-pullback-scanner",
+   "cut": "2026-11-25T14:30:00+00:00",
+   "side": "short",
+   "detail": "rally into EMA9 492.56, rejected",
+   "baseline_pct": 2.21,
+   "pnl_pct": -2.34
+  },
+  {
+   "symbol": "MSFT",
    "bot": "bollinger-bands-bot",
    "cut": "2026-11-25T14:30:00+00:00",
    "side": "long",
@@ -767,12 +1658,48 @@
   },
   {
    "symbol": "MSFT",
+   "bot": "compression-scanner-grok-bot",
+   "cut": "2026-11-25T14:30:00+00:00",
+   "side": "short",
+   "detail": "break below 483.84 on 20-bar range",
+   "baseline_pct": 2.21,
+   "pnl_pct": -2.34
+  },
+  {
+   "symbol": "MSFT",
+   "bot": "livermore",
+   "cut": "2026-11-25T14:30:00+00:00",
+   "side": "short",
+   "detail": "break below 483.84 on 20-bar range",
+   "baseline_pct": 2.21,
+   "pnl_pct": -2.34
+  },
+  {
+   "symbol": "MSFT",
+   "bot": "macd-indicator-bot",
+   "cut": "2026-11-25T14:30:00+00:00",
+   "side": "short",
+   "detail": "MACD -3.201 x under signal -2.835",
+   "baseline_pct": 2.21,
+   "pnl_pct": -2.34
+  },
+  {
+   "symbol": "MSFT",
    "bot": "rsi-indicator-bot",
    "cut": "2026-11-25T14:30:00+00:00",
    "side": "long",
    "detail": "RSI(14)=24.4 < 30",
    "baseline_pct": 2.21,
    "pnl_pct": 2.08
+  },
+  {
+   "symbol": "MSFT",
+   "bot": "vwap-indicator-bot",
+   "cut": "2026-11-25T14:30:00+00:00",
+   "side": "short",
+   "detail": "rally into EMA20 495.20, rejected",
+   "baseline_pct": 2.21,
+   "pnl_pct": -2.34
   },
   {
    "symbol": "TSLA",
@@ -803,12 +1730,84 @@
   },
   {
    "symbol": "TSLA",
+   "bot": "9-ema-pullback-scanner",
+   "cut": "2026-11-13T14:30:00+00:00",
+   "side": "short",
+   "detail": "rally into EMA9 392.05, rejected",
+   "baseline_pct": 0.576,
+   "pnl_pct": -0.706
+  },
+  {
+   "symbol": "TSLA",
+   "bot": "macd-indicator-bot",
+   "cut": "2026-11-13T14:30:00+00:00",
+   "side": "short",
+   "detail": "MACD 4.228 x under signal 4.433",
+   "baseline_pct": 0.576,
+   "pnl_pct": -0.706
+  },
+  {
+   "symbol": "TSLA",
+   "bot": "vwap-indicator-bot",
+   "cut": "2026-11-13T14:30:00+00:00",
+   "side": "short",
+   "detail": "rally into EMA20 388.59, rejected",
+   "baseline_pct": 0.576,
+   "pnl_pct": -0.706
+  },
+  {
+   "symbol": "TSLA",
+   "bot": "9-ema-pullback-scanner",
+   "cut": "2026-11-16T14:30:00+00:00",
+   "side": "short",
+   "detail": "rally into EMA9 388.38, rejected",
+   "baseline_pct": 0.521,
+   "pnl_pct": -0.651
+  },
+  {
+   "symbol": "TSLA",
    "bot": "bollinger-bands-bot",
    "cut": "2026-11-16T14:30:00+00:00",
    "side": "long",
    "detail": "377.81 below lower band 383.47",
    "baseline_pct": 0.521,
    "pnl_pct": 0.391
+  },
+  {
+   "symbol": "TSLA",
+   "bot": "compression-scanner-grok-bot",
+   "cut": "2026-11-16T14:30:00+00:00",
+   "side": "short",
+   "detail": "break below 387.90 on 20-bar range",
+   "baseline_pct": 0.521,
+   "pnl_pct": -0.651
+  },
+  {
+   "symbol": "TSLA",
+   "bot": "livermore",
+   "cut": "2026-11-16T14:30:00+00:00",
+   "side": "short",
+   "detail": "break below 387.90 on 20-bar range",
+   "baseline_pct": 0.521,
+   "pnl_pct": -0.651
+  },
+  {
+   "symbol": "TSLA",
+   "bot": "vwap-indicator-bot",
+   "cut": "2026-11-16T14:30:00+00:00",
+   "side": "short",
+   "detail": "rally into EMA20 388.43, rejected",
+   "baseline_pct": 0.521,
+   "pnl_pct": -0.651
+  },
+  {
+   "symbol": "TSLA",
+   "bot": "9-ema-pullback-scanner",
+   "cut": "2026-11-17T14:30:00+00:00",
+   "side": "short",
+   "detail": "rally into EMA9 381.17, rejected",
+   "baseline_pct": -0.236,
+   "pnl_pct": 0.106
   },
   {
    "symbol": "TSLA",
@@ -821,12 +1820,66 @@
   },
   {
    "symbol": "TSLA",
+   "bot": "vwap-indicator-bot",
+   "cut": "2026-11-18T14:30:00+00:00",
+   "side": "short",
+   "detail": "rally into EMA20 382.00, rejected",
+   "baseline_pct": 0.477,
+   "pnl_pct": -0.607
+  },
+  {
+   "symbol": "TSLA",
+   "bot": "9-ema-pullback-scanner",
+   "cut": "2026-11-19T14:30:00+00:00",
+   "side": "short",
+   "detail": "rally into EMA9 382.36, rejected",
+   "baseline_pct": -1.763,
+   "pnl_pct": 1.633
+  },
+  {
+   "symbol": "TSLA",
+   "bot": "vwap-indicator-bot",
+   "cut": "2026-11-19T14:30:00+00:00",
+   "side": "short",
+   "detail": "rally into EMA20 382.50, rejected",
+   "baseline_pct": -1.763,
+   "pnl_pct": 1.633
+  },
+  {
+   "symbol": "TSLA",
+   "bot": "9-ema-pullback-scanner",
+   "cut": "2026-11-20T14:30:00+00:00",
+   "side": "short",
+   "detail": "rally into EMA9 375.48, rejected",
+   "baseline_pct": -4.82,
+   "pnl_pct": 4.69
+  },
+  {
+   "symbol": "TSLA",
    "bot": "bollinger-bands-bot",
    "cut": "2026-11-20T14:30:00+00:00",
    "side": "long",
    "detail": "RSI(14)=21.1 < 30",
    "baseline_pct": -4.82,
    "pnl_pct": -4.95
+  },
+  {
+   "symbol": "TSLA",
+   "bot": "compression-scanner-grok-bot",
+   "cut": "2026-11-20T14:30:00+00:00",
+   "side": "short",
+   "detail": "break below 374.43 on 20-bar range",
+   "baseline_pct": -4.82,
+   "pnl_pct": 4.69
+  },
+  {
+   "symbol": "TSLA",
+   "bot": "livermore",
+   "cut": "2026-11-20T14:30:00+00:00",
+   "side": "short",
+   "detail": "break below 374.43 on 20-bar range",
+   "baseline_pct": -4.82,
+   "pnl_pct": 4.69
   },
   {
    "symbol": "TSLA",
@@ -884,6 +1937,15 @@
   },
   {
    "symbol": "TSLA",
+   "bot": "9-ema-pullback-scanner",
+   "cut": "2026-11-24T14:30:00+00:00",
+   "side": "short",
+   "detail": "rally into EMA9 380.48, rejected",
+   "baseline_pct": 2.004,
+   "pnl_pct": -2.134
+  },
+  {
+   "symbol": "TSLA",
    "bot": "vwap-indicator-bot",
    "cut": "2026-11-24T14:30:00+00:00",
    "side": "long",
@@ -893,12 +1955,66 @@
   },
   {
    "symbol": "TSLA",
+   "bot": "9-ema-pullback-scanner",
+   "cut": "2026-11-25T14:30:00+00:00",
+   "side": "short",
+   "detail": "rally into EMA9 378.57, rejected",
+   "baseline_pct": 4.725,
+   "pnl_pct": -4.855
+  },
+  {
+   "symbol": "TSLA",
    "bot": "bollinger-bands-bot",
    "cut": "2026-11-25T14:30:00+00:00",
    "side": "long",
    "detail": "RSI(14)=20.8 < 30",
    "baseline_pct": 4.725,
    "pnl_pct": 4.595
+  },
+  {
+   "symbol": "TSLA",
+   "bot": "chart-signals",
+   "cut": "2026-11-25T14:30:00+00:00",
+   "side": "short",
+   "detail": "ema20/ema50 down cross",
+   "baseline_pct": 4.725,
+   "pnl_pct": -4.855
+  },
+  {
+   "symbol": "TSLA",
+   "bot": "elliott-wave-pro",
+   "cut": "2026-11-25T14:30:00+00:00",
+   "side": "short",
+   "detail": "ema20/ema50 down cross",
+   "baseline_pct": 4.725,
+   "pnl_pct": -4.855
+  },
+  {
+   "symbol": "TSLA",
+   "bot": "exavior",
+   "cut": "2026-11-25T14:30:00+00:00",
+   "side": "short",
+   "detail": "ema20/ema50 down cross",
+   "baseline_pct": 4.725,
+   "pnl_pct": -4.855
+  },
+  {
+   "symbol": "TSLA",
+   "bot": "macd-indicator-bot",
+   "cut": "2026-11-25T14:30:00+00:00",
+   "side": "short",
+   "detail": "MACD 0.795 x under signal 1.400",
+   "baseline_pct": 4.725,
+   "pnl_pct": -4.855
+  },
+  {
+   "symbol": "TSLA",
+   "bot": "northstar-analyst",
+   "cut": "2026-11-25T14:30:00+00:00",
+   "side": "short",
+   "detail": "ema20/ema50 down cross",
+   "baseline_pct": 4.725,
+   "pnl_pct": -4.855
   },
   {
    "symbol": "TSLA",
@@ -910,6 +2026,123 @@
    "pnl_pct": 4.595
   },
   {
+   "symbol": "TSLA",
+   "bot": "shardib2-monitor",
+   "cut": "2026-11-25T14:30:00+00:00",
+   "side": "short",
+   "detail": "ema20/ema50 down cross",
+   "baseline_pct": 4.725,
+   "pnl_pct": -4.855
+  },
+  {
+   "symbol": "TSLA",
+   "bot": "signal-sleeve",
+   "cut": "2026-11-25T14:30:00+00:00",
+   "side": "short",
+   "detail": "ema20/ema50 down cross",
+   "baseline_pct": 4.725,
+   "pnl_pct": -4.855
+  },
+  {
+   "symbol": "TSLA",
+   "bot": "silent-chartographer",
+   "cut": "2026-11-25T14:30:00+00:00",
+   "side": "short",
+   "detail": "ema20/ema50 down cross",
+   "baseline_pct": 4.725,
+   "pnl_pct": -4.855
+  },
+  {
+   "symbol": "TSLA",
+   "bot": "stochastic-indicator-bot",
+   "cut": "2026-11-25T14:30:00+00:00",
+   "side": "short",
+   "detail": "ema20/ema50 down cross",
+   "baseline_pct": 4.725,
+   "pnl_pct": -4.855
+  },
+  {
+   "symbol": "TSLA",
+   "bot": "stockbroker-trade-ideas-watchlists",
+   "cut": "2026-11-25T14:30:00+00:00",
+   "side": "short",
+   "detail": "ema20/ema50 down cross",
+   "baseline_pct": 4.725,
+   "pnl_pct": -4.855
+  },
+  {
+   "symbol": "TSLA",
+   "bot": "trading",
+   "cut": "2026-11-25T14:30:00+00:00",
+   "side": "short",
+   "detail": "ema20/ema50 down cross",
+   "baseline_pct": 4.725,
+   "pnl_pct": -4.855
+  },
+  {
+   "symbol": "TSLA",
+   "bot": "vwap-indicator-bot",
+   "cut": "2026-11-25T14:30:00+00:00",
+   "side": "short",
+   "detail": "rally into EMA20 378.10, rejected",
+   "baseline_pct": 4.725,
+   "pnl_pct": -4.855
+  },
+  {
+   "symbol": "AMD",
+   "bot": "9-ema-pullback-scanner",
+   "cut": "2026-11-13T14:30:00+00:00",
+   "side": "short",
+   "detail": "rally into EMA9 566.73, rejected",
+   "baseline_pct": -0.112,
+   "pnl_pct": -0.018
+  },
+  {
+   "symbol": "AMD",
+   "bot": "macd-indicator-bot",
+   "cut": "2026-11-13T14:30:00+00:00",
+   "side": "short",
+   "detail": "MACD 19.441 x under signal 22.071",
+   "baseline_pct": -0.112,
+   "pnl_pct": -0.018
+  },
+  {
+   "symbol": "AMD",
+   "bot": "vwap-indicator-bot",
+   "cut": "2026-11-13T14:30:00+00:00",
+   "side": "short",
+   "detail": "rally into EMA20 552.38, rejected",
+   "baseline_pct": -0.112,
+   "pnl_pct": -0.018
+  },
+  {
+   "symbol": "AMD",
+   "bot": "9-ema-pullback-scanner",
+   "cut": "2026-11-16T14:30:00+00:00",
+   "side": "short",
+   "detail": "rally into EMA9 533.36, rejected",
+   "baseline_pct": -0.243,
+   "pnl_pct": 0.113
+  },
+  {
+   "symbol": "AMD",
+   "bot": "compression-scanner-grok-bot",
+   "cut": "2026-11-16T14:30:00+00:00",
+   "side": "short",
+   "detail": "break below 525.90 on 20-bar range",
+   "baseline_pct": -0.243,
+   "pnl_pct": 0.113
+  },
+  {
+   "symbol": "AMD",
+   "bot": "livermore",
+   "cut": "2026-11-16T14:30:00+00:00",
+   "side": "short",
+   "detail": "break below 525.90 on 20-bar range",
+   "baseline_pct": -0.243,
+   "pnl_pct": 0.113
+  },
+  {
    "symbol": "AMD",
    "bot": "bollinger-bands-bot",
    "cut": "2026-11-17T14:30:00+00:00",
@@ -917,6 +2150,24 @@
    "detail": "RSI(14)=28.4 < 30",
    "baseline_pct": 0.325,
    "pnl_pct": 0.195
+  },
+  {
+   "symbol": "AMD",
+   "bot": "compression-scanner-grok-bot",
+   "cut": "2026-11-17T14:30:00+00:00",
+   "side": "short",
+   "detail": "break below 504.37 on 20-bar range",
+   "baseline_pct": 0.325,
+   "pnl_pct": -0.455
+  },
+  {
+   "symbol": "AMD",
+   "bot": "livermore",
+   "cut": "2026-11-17T14:30:00+00:00",
+   "side": "short",
+   "detail": "break below 504.37 on 20-bar range",
+   "baseline_pct": 0.325,
+   "pnl_pct": -0.455
   },
   {
    "symbol": "AMD",
@@ -947,12 +2198,39 @@
   },
   {
    "symbol": "AMD",
+   "bot": "9-ema-pullback-scanner",
+   "cut": "2026-11-20T14:30:00+00:00",
+   "side": "short",
+   "detail": "rally into EMA9 487.17, rejected",
+   "baseline_pct": -6.586,
+   "pnl_pct": 6.456
+  },
+  {
+   "symbol": "AMD",
    "bot": "bollinger-bands-bot",
    "cut": "2026-11-20T14:30:00+00:00",
    "side": "long",
    "detail": "RSI(14)=28.8 < 30",
    "baseline_pct": -6.586,
    "pnl_pct": -6.716
+  },
+  {
+   "symbol": "AMD",
+   "bot": "compression-scanner-grok-bot",
+   "cut": "2026-11-20T14:30:00+00:00",
+   "side": "short",
+   "detail": "break below 482.28 on 20-bar range",
+   "baseline_pct": -6.586,
+   "pnl_pct": 6.456
+  },
+  {
+   "symbol": "AMD",
+   "bot": "livermore",
+   "cut": "2026-11-20T14:30:00+00:00",
+   "side": "short",
+   "detail": "break below 482.28 on 20-bar range",
+   "baseline_pct": -6.586,
+   "pnl_pct": 6.456
   },
   {
    "symbol": "AMD",
@@ -974,12 +2252,75 @@
   },
   {
    "symbol": "AMD",
+   "bot": "9-ema-pullback-scanner",
+   "cut": "2026-11-24T14:30:00+00:00",
+   "side": "short",
+   "detail": "rally into EMA9 443.52, rejected",
+   "baseline_pct": 1.45,
+   "pnl_pct": -1.58
+  },
+  {
+   "symbol": "AMD",
+   "bot": "compression-scanner-grok-bot",
+   "cut": "2026-11-24T14:30:00+00:00",
+   "side": "short",
+   "detail": "break below 424.26 on 20-bar range",
+   "baseline_pct": 1.45,
+   "pnl_pct": -1.58
+  },
+  {
+   "symbol": "AMD",
+   "bot": "livermore",
+   "cut": "2026-11-24T14:30:00+00:00",
+   "side": "short",
+   "detail": "break below 424.26 on 20-bar range",
+   "baseline_pct": 1.45,
+   "pnl_pct": -1.58
+  },
+  {
+   "symbol": "AMD",
+   "bot": "macd-indicator-bot",
+   "cut": "2026-11-24T14:30:00+00:00",
+   "side": "short",
+   "detail": "MACD -15.722 x under signal -15.659",
+   "baseline_pct": 1.45,
+   "pnl_pct": -1.58
+  },
+  {
+   "symbol": "AMD",
+   "bot": "9-ema-pullback-scanner",
+   "cut": "2026-11-25T14:30:00+00:00",
+   "side": "short",
+   "detail": "rally into EMA9 410.90, rejected",
+   "baseline_pct": 8.562,
+   "pnl_pct": -8.692
+  },
+  {
+   "symbol": "AMD",
    "bot": "bollinger-bands-bot",
    "cut": "2026-11-25T14:30:00+00:00",
    "side": "long",
    "detail": "RSI(14)=18.3 < 30",
    "baseline_pct": 8.562,
    "pnl_pct": 8.432
+  },
+  {
+   "symbol": "AMD",
+   "bot": "compression-scanner-grok-bot",
+   "cut": "2026-11-25T14:30:00+00:00",
+   "side": "short",
+   "detail": "break below 397.98 on 20-bar range",
+   "baseline_pct": 8.562,
+   "pnl_pct": -8.692
+  },
+  {
+   "symbol": "AMD",
+   "bot": "livermore",
+   "cut": "2026-11-25T14:30:00+00:00",
+   "side": "short",
+   "detail": "break below 397.98 on 20-bar range",
+   "baseline_pct": 8.562,
+   "pnl_pct": -8.692
   },
   {
    "symbol": "AMD",
@@ -992,12 +2333,39 @@
   },
   {
    "symbol": "META",
+   "bot": "9-ema-pullback-scanner",
+   "cut": "2026-11-12T14:30:00+00:00",
+   "side": "short",
+   "detail": "rally into EMA9 633.46, rejected",
+   "baseline_pct": 0.294,
+   "pnl_pct": -0.424
+  },
+  {
+   "symbol": "META",
    "bot": "bollinger-bands-bot",
    "cut": "2026-11-12T14:30:00+00:00",
    "side": "long",
    "detail": "RSI(14)=26.7 < 30",
    "baseline_pct": 0.294,
    "pnl_pct": 0.164
+  },
+  {
+   "symbol": "META",
+   "bot": "compression-scanner-grok-bot",
+   "cut": "2026-11-12T14:30:00+00:00",
+   "side": "short",
+   "detail": "break below 628.76 on 20-bar range",
+   "baseline_pct": 0.294,
+   "pnl_pct": -0.424
+  },
+  {
+   "symbol": "META",
+   "bot": "livermore",
+   "cut": "2026-11-12T14:30:00+00:00",
+   "side": "short",
+   "detail": "break below 628.76 on 20-bar range",
+   "baseline_pct": 0.294,
+   "pnl_pct": -0.424
   },
   {
    "symbol": "META",
@@ -1010,6 +2378,15 @@
   },
   {
    "symbol": "META",
+   "bot": "vwap-indicator-bot",
+   "cut": "2026-11-12T14:30:00+00:00",
+   "side": "short",
+   "detail": "rally into EMA20 634.51, rejected",
+   "baseline_pct": 0.294,
+   "pnl_pct": -0.424
+  },
+  {
+   "symbol": "META",
    "bot": "9-ema-pullback-scanner",
    "cut": "2026-11-13T14:30:00+00:00",
    "side": "long",
@@ -1019,12 +2396,102 @@
   },
   {
    "symbol": "META",
+   "bot": "vwap-indicator-bot",
+   "cut": "2026-11-13T14:30:00+00:00",
+   "side": "short",
+   "detail": "rally into EMA20 629.45, rejected",
+   "baseline_pct": 2.18,
+   "pnl_pct": -2.31
+  },
+  {
+   "symbol": "META",
+   "bot": "9-ema-pullback-scanner",
+   "cut": "2026-11-16T14:30:00+00:00",
+   "side": "short",
+   "detail": "rally into EMA9 633.18, rejected",
+   "baseline_pct": 0.77,
+   "pnl_pct": -0.9
+  },
+  {
+   "symbol": "META",
+   "bot": "vwap-indicator-bot",
+   "cut": "2026-11-16T14:30:00+00:00",
+   "side": "short",
+   "detail": "rally into EMA20 632.52, rejected",
+   "baseline_pct": 0.77,
+   "pnl_pct": -0.9
+  },
+  {
+   "symbol": "META",
+   "bot": "9-ema-pullback-scanner",
+   "cut": "2026-11-17T14:30:00+00:00",
+   "side": "short",
+   "detail": "rally into EMA9 627.37, rejected",
+   "baseline_pct": -0.796,
+   "pnl_pct": 0.666
+  },
+  {
+   "symbol": "META",
+   "bot": "9-ema-pullback-scanner",
+   "cut": "2026-11-18T14:30:00+00:00",
+   "side": "short",
+   "detail": "rally into EMA9 621.04, rejected",
+   "baseline_pct": -0.071,
+   "pnl_pct": -0.059
+  },
+  {
+   "symbol": "META",
+   "bot": "compression-scanner-grok-bot",
+   "cut": "2026-11-18T14:30:00+00:00",
+   "side": "short",
+   "detail": "break below 617.16 on 20-bar range",
+   "baseline_pct": -0.071,
+   "pnl_pct": -0.059
+  },
+  {
+   "symbol": "META",
+   "bot": "livermore",
+   "cut": "2026-11-18T14:30:00+00:00",
+   "side": "short",
+   "detail": "break below 617.16 on 20-bar range",
+   "baseline_pct": -0.071,
+   "pnl_pct": -0.059
+  },
+  {
+   "symbol": "META",
+   "bot": "9-ema-pullback-scanner",
+   "cut": "2026-11-19T14:30:00+00:00",
+   "side": "short",
+   "detail": "rally into EMA9 616.85, rejected",
+   "baseline_pct": -3.294,
+   "pnl_pct": 3.164
+  },
+  {
+   "symbol": "META",
    "bot": "bollinger-bands-bot",
    "cut": "2026-11-20T14:30:00+00:00",
    "side": "long",
    "detail": "RSI(14)=17.8 < 30",
    "baseline_pct": -2.781,
    "pnl_pct": -2.911
+  },
+  {
+   "symbol": "META",
+   "bot": "compression-scanner-grok-bot",
+   "cut": "2026-11-20T14:30:00+00:00",
+   "side": "short",
+   "detail": "break below 596.19 on 20-bar range",
+   "baseline_pct": -2.781,
+   "pnl_pct": 2.651
+  },
+  {
+   "symbol": "META",
+   "bot": "livermore",
+   "cut": "2026-11-20T14:30:00+00:00",
+   "side": "short",
+   "detail": "break below 596.19 on 20-bar range",
+   "baseline_pct": -2.781,
+   "pnl_pct": 2.651
   },
   {
    "symbol": "META",
@@ -1052,6 +2519,42 @@
    "detail": "pullback to EMA20 589.86, held",
    "baseline_pct": 0.918,
    "pnl_pct": 0.788
+  },
+  {
+   "symbol": "META",
+   "bot": "9-ema-pullback-scanner",
+   "cut": "2026-11-24T14:30:00+00:00",
+   "side": "short",
+   "detail": "rally into EMA9 592.65, rejected",
+   "baseline_pct": -0.38,
+   "pnl_pct": 0.25
+  },
+  {
+   "symbol": "META",
+   "bot": "vwap-indicator-bot",
+   "cut": "2026-11-24T14:30:00+00:00",
+   "side": "short",
+   "detail": "rally into EMA20 593.30, rejected",
+   "baseline_pct": -0.38,
+   "pnl_pct": 0.25
+  },
+  {
+   "symbol": "META",
+   "bot": "9-ema-pullback-scanner",
+   "cut": "2026-11-25T14:30:00+00:00",
+   "side": "short",
+   "detail": "rally into EMA9 587.94, rejected",
+   "baseline_pct": 6.149,
+   "pnl_pct": -6.279
+  },
+  {
+   "symbol": "META",
+   "bot": "vwap-indicator-bot",
+   "cut": "2026-11-25T14:30:00+00:00",
+   "side": "short",
+   "detail": "rally into EMA20 590.54, rejected",
+   "baseline_pct": 6.149,
+   "pnl_pct": -6.279
   }
  ]
 }

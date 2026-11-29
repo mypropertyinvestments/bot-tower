@@ -10,7 +10,7 @@ origin:
   grok_bot: https://x.ai/bot/3XRSSn46guqC5O1r66aMi
 source:
   feeds:
-  - https://cointelegraph.com/rss
+  - https://www.coindesk.com/arc/outboundfeeds/rss/
   - https://www.coindesk.com/arc/outboundfeeds/rss/
   per_feed: 8
 schedule: '*/45 * * * *'

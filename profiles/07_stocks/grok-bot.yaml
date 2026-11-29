@@ -11,11 +11,11 @@ origin:
   grok_bot: https://x.ai/bot/MT6acytP70wHR526vPvM3
 source:
   ciks:
-  - 0001594805
+  - 0001874178
   forms:
   - 10-K
   - 10-Q
   - 8-K
   - '4'
-  symbol: SHOP
+  symbol: RIVN
 schedule: 0 21 * * 1-5

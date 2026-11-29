@@ -11,9 +11,9 @@ origin:
   grok_bot: https://x.ai/bot/1JYayaJyg0nYofCdzsF2Q
 source:
   ciks:
-  - 0000002488
+  - 0001783879
   forms:
   - 8-K
   - 10-Q
-  symbol: AMD
+  symbol: HOOD
 schedule: 0 21 * * 1-5

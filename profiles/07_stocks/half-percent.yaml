@@ -10,11 +10,11 @@ origin:
   grok_bot: https://x.ai/bot/rZJOfWHLK907evIorXd6K
 source:
   ciks:
-  - 0001744489
+  - 0000078003
   forms:
   - 10-K
   - 10-Q
   - 8-K
   - '4'
-  symbol: DIS
+  symbol: PFE
 schedule: 0 21 * * 1-5

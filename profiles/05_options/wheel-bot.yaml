@@ -9,9 +9,9 @@ origin:
   author: utahpowscott
   grok_bot: https://x.ai/bot/WPLaxPZ0semWL2Es9kW_2
 source:
-  kind: yahoo
+  kind: options
+  symbol: PLTR
   symbols:
-  - ORCL
-  range: 3mo
-  option_intent: income
+  - PLTR
+  structure: cash_secured_put
 schedule: 45 14 * * 1-5

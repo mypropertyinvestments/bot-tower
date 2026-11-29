@@ -11,9 +11,9 @@ origin:
   grok_bot: https://x.ai/bot/t1qudulqFK7nq4rOnxlem
 source:
   ciks:
-  - 0001594805
+  - 0000050863
   forms:
   - 8-K
   - 10-Q
-  symbol: SHOP
+  symbol: INTC
 schedule: 0 21 * * 1-5

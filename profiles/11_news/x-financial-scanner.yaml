@@ -9,6 +9,8 @@ origin:
   author: DennisW_15
   grok_bot: https://x.ai/bot/e3jmMweGAwbD4JlUCzHXy
 source:
-  feeds: https://cointelegraph.com/rss
+  feeds:
+  - https://www.cnbc.com/id/100003114/device/rss/rss.html
+  - https://www.investing.com/rss/news.rss
   per_feed: 8
 schedule: '*/45 * * * *'

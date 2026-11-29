@@ -11,11 +11,11 @@ origin:
   grok_bot: https://x.ai/bot/8Uon_mHNJRQfA2IsF7KNb
 source:
   ciks:
-  - 0001679788
+  - 0000078003
   forms:
   - 10-K
   - 10-Q
   - 8-K
   - '4'
-  symbol: COIN
+  symbol: PFE
 schedule: 0 21 * * 1-5

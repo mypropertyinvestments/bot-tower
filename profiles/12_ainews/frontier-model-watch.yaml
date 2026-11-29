@@ -10,7 +10,7 @@ origin:
   grok_bot: https://x.ai/bot/YHqn0iTQuvI-8LC01IP6S
 source:
   feeds:
-  - https://openai.com/news/rss.xml
-  - https://www.technologyreview.com/topic/artificial-intelligence/feed
+  - https://feeds.arstechnica.com/arstechnica/index
+  - https://techcrunch.com/feed/
   per_feed: 8
 schedule: 0 */3 * * *

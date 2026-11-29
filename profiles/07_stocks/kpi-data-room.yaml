@@ -11,11 +11,11 @@ origin:
   grok_bot: https://x.ai/bot/mJ6Ul7sJykXp0sGRHy1b4
 source:
   ciks:
-  - 0000018230
+  - 0000884394
   forms:
   - 10-K
   - 10-Q
   - 8-K
   - '4'
-  symbol: CAT
+  symbol: SPY
 schedule: 0 21 * * 1-5

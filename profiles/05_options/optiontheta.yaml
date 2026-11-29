@@ -10,9 +10,9 @@ origin:
   author: Creainteractiva
   grok_bot: https://x.ai/bot/Alfy9lb_vkl9JrCYVhdoV
 source:
-  kind: yahoo
+  kind: options
+  symbol: AMD
   symbols:
-  - SLV
-  range: 3mo
-  option_intent: income
+  - AMD
+  structure: cash_secured_put
 schedule: 45 14 * * 1-5

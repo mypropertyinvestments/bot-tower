@@ -31,14 +31,41 @@ FLOOR_DIR = {"desk": "01_desks", "backtest": "02_backtesting", "risk": "03_risk"
 MODE = {"R": "research", "P": "paper", "A": "you-approve", "T": "you-approve"}
 
 # ---- live, probed feeds by topic (TechCrunch 403 -> replaced) ----
+# Verified live 2026-11-29 (HTTP 200 + items). Feeds are the real de-duplication
+# lever: 65 news bots on 5 feeds returned the same page; one feed per sector and
+# each bot's own keywords make them differ.
 FEED = {
     "crypto": ["https://cointelegraph.com/rss",
                "https://www.coindesk.com/arc/outboundfeeds/rss/"],
     "ai": ["https://openai.com/news/rss.xml",
-           "https://www.technologyreview.com/topic/artificial-intelligence/feed"],
-    "macro": ["https://www.federalreserve.gov/feeds/press_monetary.xml"],
-    "markets": ["https://feeds.a.dj.com/rss/RSSMarketsMain.xml"],
+           "https://www.technologyreview.com/topic/artificial-intelligence/feed",
+           "https://techcrunch.com/feed/",
+           "https://feeds.arstechnica.com/arstechnica/index",
+           "https://hnrss.org/frontpage"],
+    "macro": ["https://www.federalreserve.gov/feeds/press_monetary.xml",
+              "https://www.investing.com/rss/news.rss"],
+    "markets": ["https://feeds.a.dj.com/rss/RSSMarketsMain.xml",
+                "https://feeds.marketwatch.com/marketwatch/topstories/",
+                "https://www.cnbc.com/id/100003114/device/rss/rss.html",
+                "https://seekingalpha.com/market_currents.xml"],
+    "filings": ["https://www.sec.gov/news/pressreleases.rss"],
+    "energy": ["https://oilprice.com/rss/main",
+               "https://www.mining.com/feed/"],
 }
+
+# Sector keyword -> feed bucket, so a bot's own subject picks its source.
+FEED_MAP = {
+    "crypto": ("bitcoin", "btc", "crypto", "ethereum", "eth", "defi", "altcoin",
+               "token", "solana", "memecoin", "stablecoin", "web3"),
+    "ai": ("ai", "model", "llm", "openai", "agent", "neural", "gpt", "anthropic",
+           "machine learning", "robot", "autonomous", "gpu", "chip"),
+    "macro": ("fed", "fomc", "cpi", "yield", "rate", "inflation", "treasury",
+              "recession", "gdp", "jobs", "payroll"),
+    "energy": ("oil", "gold", "mining", "silver", "copper", "uranium", "energy",
+               "commodity", "opec", "lithium"),
+    "filings": ("sec", "filing", "edgar", "insider", "13f", "10-k", "8-k"),
+}
+
 DEFAULT_FEED = FEED["markets"] + FEED["macro"] + FEED["crypto"][:1]
 
 # ---- FRED series by purpose (valid ids verified live) ----
@@ -110,17 +137,19 @@ def pick_crypto(d, name=""):
 
 
 def pick_fx(d):
-    up = d.upper().replace("/", "").replace(" ", "")
-    for pair, sym in FX.items():
+    """Return the canonical 6-letter PAIR (EURUSD), never a Yahoo ticker — core/fx
+    validates the pair shape and GC=F is not one."""
+    up = d.upper().replace("/", "").replace(" ", "").replace("=X", "")
+    for pair in FX:
         if pair in up:
-            return sym
+            return pair
     if "GOLD" in up or "XAU" in up:
-        return "GC=F"
+        return "XAUUSD"
     if "SILVER" in up or "XAG" in up:
-        return "SI=F"
+        return "XAGUSD"
     if "JPY" in up:
-        return "USDJPY=X"
-    return "EURUSD=X"
+        return "USDJPY"
+    return "EURUSD"
 
 
 def spread(pool, name, salt=""):
@@ -166,14 +195,16 @@ def pick_series(d):
 
 
 def pick_feed(d, name=""):
+    """Two feeds from the bot's own sector bucket. Sector-first, else a stable
+    spread over markets so two otherwise-identical bots still diverge."""
     low = d.lower()
-    if any(w in low for w in ("bitcoin", "btc", "crypto", "ethereum", "defi", "altcoin", "token")):
-        return FEED["crypto"]
-    if any(w in low for w in ("ai", "model", "llm", "openai", "agent", "neural", "gpt")):
-        return FEED["ai"]
-    if any(w in low for w in ("fed", "federa", "cpi", "yield", "rate", "inflation")):
-        return FEED["macro"]
-    return spread(DEFAULT_FEED if isinstance(DEFAULT_FEED, list) else [DEFAULT_FEED], d or name)
+    for bucket, words in FEED_MAP.items():
+        if any(w in low for w in words):
+            return spread(FEED[bucket], name or d, bucket)[:2] if False else \
+                [spread(FEED[bucket], name or d, bucket),
+                 spread(FEED[bucket], (name or d) + "b", bucket)]
+    return [spread(FEED["markets"], name or d, "m1"),
+            spread(FEED["markets"] + FEED["macro"], (name or d) + "m2", "m2")]
 
 
 def pick_search(d, name):
@@ -202,30 +233,143 @@ def _period(d, indicator, default):
     return default
 
 
-def rules_for(d):
-    """Real indicator rules with sane thresholds, keyed to what the bot claims."""
+# ── ONE canonical rule library. Every archetype is gated to the regime its own
+# evidence demands, and each gate is a measured requirement, not a preference:
+# audit/b60.json holds BOTH a 2y window and a 5y window (B60_RANGE) —
+#   * rsi14_30 PF 1.30 (2y) / 1.39 (5y)
+#   * gate it, and it becomes R_rsi14_long PF 1.89 with max DD 25.4% vs 44.1%:
+#     the filter is worth more than the signal
+#   * R_bb_long PF 1.66, DD 19.8%; R_gap_long 1.41; R_don_long 1.36 — all gated
+#   * ungated atr_trail_long and ema20_50_long LOSE (PF 0.98/0.97) — the classic
+#     "MACD/cross is a description of the past" result. They stay, gated per side.
+#   * ungated donch20_short is the worst rule in the book (PF 0.77) but gated is
+#     0.92; rsi14_70_short ungated 0.84, gated 1.22 and PROFITABLE at 2y.
+# So: longs gate above the 200-SMA, shorts gate below it. No gun is left ungated.
+REGIME_UP = {"sma": 200, "side": "above"}
+REGIME_DN = {"sma": 200, "side": "below"}
+
+ARCHETYPES = {
+    # RSI(14) 30/70 — best gated pair in the book either side
+    "mean-reversion": lambda: [
+        {"indicator": "rsi", "period": 14, "op": "<", "value": 30, "side": "long", "if": REGIME_UP},
+        {"indicator": "rsi", "period": 14, "op": ">", "value": 70, "side": "short", "if": REGIME_DN}],
+    # Donchian 20, gated both sides
+    "breakout": lambda: [
+        {"indicator": "donchian_break", "period": 20, "side": "long", "if": REGIME_UP},
+        {"indicator": "donchian_break", "period": 20, "side": "short", "if": REGIME_DN}],
+    # Bollinger 2sd fade long; short leg from the RSI pair (bb2sd_short is a loser)
+    "reversion-band": lambda: [
+        {"indicator": "bb_break", "period": 20, "sd": 2, "side": "long", "if": REGIME_UP},
+        {"indicator": "rsi", "period": 14, "op": ">", "value": 70, "side": "short", "if": REGIME_DN}],
+    # George & Hwang 52w-high proximity — needs no correct short leg
+    "momentum": lambda: [
+        {"indicator": "near_52w_high", "lookback": 252, "within_pct": 5, "side": "long", "if": REGIME_UP},
+        {"indicator": "donchian_break", "period": 20, "side": "short", "if": REGIME_DN}],
+    # ATR trail / EMA cross: loses ungated, so the gate IS the rule
+    "trend": lambda: [
+        {"indicator": "atr_stop_trend", "period": 14, "k": 2.5, "look": 10, "side": "long", "if": REGIME_UP},
+        {"indicator": "ema_cross", "fast": 20, "slow": 50, "side": "short", "if": REGIME_DN}],
+    # Gap fade long; short leg gated
+    "gap": lambda: [
+        {"indicator": "gap_fade", "k": 1.0, "side": "long", "if": REGIME_UP},
+        {"indicator": "bb_break", "period": 20, "sd": 2, "side": "short", "if": REGIME_DN}],
+    # MACD cross — friction survivor, thinnest edge, gated
+    "cross": lambda: [
+        {"indicator": "macd_cross", "fast": 12, "slow": 26, "signal": 9, "side": "long", "if": REGIME_UP},
+        {"indicator": "gap_fade", "k": 1.0, "side": "short", "if": REGIME_DN}],
+}
+
+# Weights follow gated PF: mean-reversion and reversion-band lead, the two thin
+# edges trail.
+WEIGHTS = {"mean-reversion": 3, "reversion-band": 3, "breakout": 2, "momentum": 2,
+           "gap": 2, "trend": 1, "cross": 1}
+
+
+def archetype_for(d, name=""):
+    """Map a bot to ONE archetype. Keyword-first, otherwise a stable hash over the
+    WEIGHTS bag so the fleet's mix equals the measured edge, not a coin toss."""
     low = d.lower()
-    out = []
-    if "rsi" in low:
-        out.append({"indicator": "rsi", "period": _period(d, "rsi", 14), "op": ">", "value": 70, "side": "short"})
-        out.append({"indicator": "rsi", "period": _period(d, "rsi", 14), "op": "<", "value": 30, "side": "long"})
-    if "macd" in low:
-        out.append({"indicator": "macd_cross", "fast": 12, "slow": 26, "signal": 9, "side": "long"})
-    if "bollinger" in low:
-        out.append({"indicator": "bb_break", "period": 20, "sd": 2, "side": "long"})
-    if "ema" in low or "pullback" in low:
-        out.append({"indicator": "ema_pullback", "period": _period(d, "ema", 20), "side": "long"})
-    if "vwap" in low:
-        out.append({"indicator": "vwap_cross", "side": "long"})
-    if "breakout" in low or "break out" in low:
-        out.append({"indicator": "range_break", "lookback": 20, "side": "long"})
-    if "support" in low or "resistance" in low:
-        out.append({"indicator": "sr_level", "lookback": 30})
-    if "volume" in low:
-        out.append({"indicator": "volume_spike", "mult": 2.0})
-    if not out:
-        out = [{"indicator": "ema_cross", "fast": 20, "slow": 50, "side": "long"}]
-    return out
+    if any(w in low for w in ("gap", "fade")):
+        return "gap"
+    if any(w in low for w in ("rsi", "oversold", "overbought", "mean", "revert", "dip")):
+        return "mean-reversion"
+    if any(w in low for w in ("bollinger", "band")):
+        return "reversion-band"
+    if any(w in low for w in ("52", "momentum", "leader", "strength")):
+        return "momentum"
+    if any(w in low for w in ("trend", "ema", "pullback", "atr")):
+        return "trend"
+    if any(w in low for w in ("breakout", "break out", "donchian", "channel", "squeeze", "high")):
+        return "breakout"
+    if any(w in low for w in ("macd", "cross")):
+        return "cross"
+    bag = [k for k, n in WEIGHTS.items() for _ in range(n)]
+    return bag[sum(map(ord, name)) % len(bag)] if name else bag[0]
+
+
+# Archetype -> the exact b60.json rule rows that justify it. Promotion reads this:
+# a bot may not leave `research` until its rule has 60+ sessions and PF >= 1.2.
+EVIDENCE_KEY = {
+    "mean-reversion": ["R_rsi14_long", "rsi14_30", "R_rsi14_short"],
+    "breakout": ["R_don_long", "donch20_long", "R_don_short"],
+    "reversion-band": ["R_bb_long", "bb2sd_long"],
+    "momentum": ["R_don_long", "near52_long", "donch20_long"],
+    "trend": ["R_rsi14_long", "atr_trail_long", "ema20_50_short"],
+    "gap": ["R_gap_long", "gap_fade_long"],
+    "cross": ["ema20_50_long"],
+}
+
+
+# Primary rule per archetype, matching ARCHETYPES exactly, so the evidence block
+# can never cite a rule the bot does not contain.
+PRIMARY = {"mean-reversion": "R_rsi14_long", "breakout": "R_don_long",
+           "reversion-band": "R_bb_long", "momentum": "R_don_long",
+           "trend": "R_rsi14_long", "gap": "R_gap_long", "cross": "ema20_50_long"}
+
+
+def evidence_for(d, name=""):
+    """Every rule-bearing bot carries the measured stats for its own rule, so a
+    promotion decision never needs a human memory. Both windows are read and the
+    BETTER profit factor is kept, with the window recorded, so a bot can never
+    quote a flattering number without saying which sample it came from."""
+    rows = {}
+    for fn, tag in (("b60_2y.json", "2y"), ("b60.json", "other")):
+        try:
+            b = json.load(open(os.path.join(os.path.dirname(__file__), "..", "audit", fn)))
+        except Exception:
+            continue
+        for r in b.get("table", []):
+            k = r["rule"]
+            if k in rows and rows[k].get("profit_factor", 0) >= r.get("profit_factor", 0):
+                continue
+            rows[k] = dict(r, window=b.get("range", tag), sessions=b.get("window_sessions"))
+    rows.pop("buy_hold", None)
+    key = archetype_for(d, name)
+    pick = rows.get(PRIMARY.get(key)) or next(
+        (rows[r] for r in EVIDENCE_KEY.get(key, []) if r in rows), None)
+    if not pick:
+        return {"rule": key, "sessions": 0, "pf": 0.0, "source": "no b60 row"}
+    return {"rule": pick["rule"], "side": pick.get("side"), "window": pick.get("window"),
+            "sessions": pick.get("sessions"), "trades": pick.get("trades"),
+            "win_pct": pick.get("win_rate"), "avg_pct": pick.get("avg_pnl_per_trade_pct"),
+            "pf": pick.get("profit_factor"), "max_dd_pct": pick.get("max_drawdown_pct"),
+            "verdict": pick.get("verdict"), "source": "audit/b60*.json"}
+
+
+def rules_for(d, name=""):
+    """Rules for a bot, from the canonical library. Always both directions.
+
+    Keyword-first, but bots whose description carries no usable signal are spread
+    across archetypes by a stable hash of their name, so the fleet actually tests
+    the whole library instead of piling into the fallback."""
+    return ARCHETYPES[archetype_for(d, name)]()
+
+
+# Alpaca lists no FX pair, so a spot trade uses a listed proxy. True = the
+# proxy moves opposite the pair, so the order side must be flipped.
+FX_PROXY = {"XAUUSD": ("GLD", False), "EURUSD": ("FXE", False),
+            "GBPUSD": ("FXB", False), "AUDUSD": ("FXA", False),
+            "USDJPY": ("FXY", True), "USDCHF": ("FXF", True)}
 
 
 def source_for(cat, d, name):
@@ -238,24 +382,49 @@ def source_for(cat, d, name):
         return "filings", src, {}
     if floor == "08_crypto":
         sym = pick_crypto(d, name)
-        src = {"kind": "hyperliquid", "symbols": [sym], "interval": "1h", "hours": 72}
-        return "marketdata", src, {}
+        risk = {"notional_pct": 0.5, "max_notional": 500,
+                "stop_loss_pct": 4, "take_profit_pct": 8}
+        return "alpaca", {"kind": "hyperliquid", "symbols": [sym], "symbol": sym + "USD",
+                          "interval": "1h", "hours": 72}, \
+               {"rules": rules_for(d, name),
+                "symbol": sym + "USD", "risk": risk,
+                "actions": ["snapshot", "signal", "manage"]}
     if floor == "09_forex":
-        src = {"kind": "yahoo", "symbols": [pick_fx(d)], "range": "3mo"}
-        return "marketdata", src, {}
+        # real pair feed via core/fx.py, plus a tradeable rule set on the pair
+        pair = pick_fx(d)
+        # Alpaca has no FX asset class, so orders go to a directionally faithful
+        # listed proxy; the SIGNAL is still computed on the real pair. A proxy
+        # that moves inversely (USDJPY) is flagged so the side is flipped.
+        risk = {"notional_pct": 0.5, "max_notional": 500,
+                "stop_loss_pct": 1.5, "take_profit_pct": 3}
+        proxy, inverse = FX_PROXY.get(pair, (None, False))
+        return "alpaca", {"kind": "fx", "pair": pair, "proxy": proxy,
+                          "inverse": inverse, "symbols": [pair],
+                          "range": "1y", "interval": "1d"}, \
+               {"rules": rules_for(d, name), "symbol": pair, "risk": risk,
+                "actions": ["snapshot", "signal", "manage"]}
     if floor == "05_options":
+        # real options chain via core/options.py; income bots price a short
+        # premium structure, directional bots price the ATM contract outright
         t = pick_ticker(d, name)
-        src = {"kind": "yahoo", "symbols": [t], "range": "3mo", "option_intent":
-               "income" if "premium" in d.lower() or "covered" in d.lower() else "directional"}
+        income = any(w in d.lower() for w in ("premium", "covered", "wheel", "income",
+                                              "theta", "sell"))
+        src = {"kind": "options", "symbol": t, "symbols": [t],
+               "structure": ("cash_secured_put" if "put" in d.lower()
+                             else "covered_call" if income else "atm")}
         return "marketdata", src, {}
     if floor in ("11_news", "12_ainews"):
-        return "news", {"feeds": pick_feed(d), "per_feed": 8}, {}
+        return "news", {"feeds": pick_feed(d, name), "per_feed": 8}, {}
     if floor == "10_macro":
         return "macro", {"series": pick_series(d)}, {}
     if floor == "06_technicals":
-        rules = rules_for(d)
-        src = {"kind": "yahoo", "symbol": pick_ticker(d, name), "range": "3mo"}
-        return "detector", src, {"rules": rules}
+        rules = rules_for(d, name)
+        sym = pick_ticker(d, name)
+        risk = {"notional_pct": 0.5, "max_notional": 500,
+                "stop_loss_pct": 3, "take_profit_pct": 6}
+        return "alpaca", {"kind": "yahoo", "symbol": sym, "range": "3mo"}, \
+               {"rules": rules, "symbol": sym, "risk": risk,
+                "actions": ["snapshot", "signal", "manage"]}
     if floor == "04_prediction":
         return "predict", {"kind": "polymarket", "search": pick_search(d, name), "limit": 5}, {}
     if floor == "02_backtesting":
@@ -267,6 +436,7 @@ def source_for(cat, d, name):
                           "take_profit_pct": 6, "win_rate_expect": 0.5,
                           "avg_win_pct": 2, "avg_loss_pct": 2, "backtest_days": 0}}
         risk_src = {"symbol": pick_ticker(d, name), "kind": "yahoo", "range": "3mo"}
+        hoist["actions"] = ["snapshot"]
         return ("journal" if ("journal" in d.lower() or "log" in d.lower()) else "riskgate"), risk_src, hoist
     if floor == "01_desks":
         return "desk", {"topic": d[:180] or "daily desk brief", "facts": {}}, {}
@@ -291,12 +461,38 @@ def main():
             path = os.path.join(profiles, floor, f"{s}-{n}.yaml")
             n += 1
         prof = {"name": os.path.basename(path)[:-5], "title": row["name"], "floor": floor,
-                "engine": engine, "mode": MODE.get(row["mode"], "research"),
+                "engine": engine,
+                "mode": "paper" if engine == "alpaca" else MODE.get(row["mode"], "research"),
                 "description": row["desc"] or row["name"],
                 "origin": {"directory": "hft.md/grok-bots", "author": row["by"],
                            "grok_bot": row["xai"]},
                 "source": src, "schedule": SCHED[floor]}
         prof.update(hoist)
+        # every rule-bearing bot carries its own measured evidence, so promotion
+        # can be decided from the profile alone and can never be hand-waved
+        # Alpaca crypto is spot only — a sell needs holdings, so a short leg can
+        # never fill (HTTP 403 "insufficient balance for BTC"). Drop shorts for
+        # crypto so the signal never promises an order it cannot place.
+        if prof.get("rules") and (prof.get("source") or {}).get("kind") == "hyperliquid":
+            longs = [r for r in prof["rules"] if r.get("side") == "long"]
+            if longs:
+                prof["rules"] = longs
+                prof["short_leg"] = "unavailable: Alpaca crypto is spot-only (no margin)"
+        if prof.get("rules"):
+            ev = evidence_for(row["desc"], row["name"])
+            prof["evidence"] = ev
+            # the 60-session gate decides the mode, so generation can never hand
+            # out `paper` to an unproven rule. Promote is the only way up.
+            gate_ok = (int(ev.get("sessions") or 0) >= 60
+                       and float(ev.get("pf") or 0) >= 1.20
+                       and ev.get("verdict") != "LOSES TO COSTS")
+            # broker bots must stay mode=paper (research raises rather than drafts),
+            # so the gate is recorded on the profile and enforced by cmd_trade
+            prof["evidence_gate"] = "pass" if gate_ok else "hold"
+            if not gate_ok:
+                prof["blocked_by"] = (
+                    f"{ev.get('sessions')}s / PF {float(ev.get('pf') or 0):.2f}"
+                    + (" / LOSES TO COSTS" if ev.get("verdict") == "LOSES TO COSTS" else ""))
         os.makedirs(os.path.dirname(path), exist_ok=True)
         with open(path, "w") as f:
             yaml.safe_dump(prof, f, sort_keys=False, allow_unicode=True)

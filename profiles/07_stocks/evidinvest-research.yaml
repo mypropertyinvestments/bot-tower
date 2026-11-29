@@ -11,11 +11,11 @@ origin:
   grok_bot: https://x.ai/bot/OLvVXT3zC22i8Ppd9paQ8
 source:
   ciks:
-  - 0001318605
+  - 0000070858
   forms:
   - 10-K
   - 10-Q
   - 8-K
   - '4'
-  symbol: TSLA
+  symbol: BAC
 schedule: 0 21 * * 1-5

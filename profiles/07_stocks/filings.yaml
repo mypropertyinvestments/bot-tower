@@ -11,11 +11,11 @@ origin:
   grok_bot: https://x.ai/bot/cIpI2VcBL3n_1x2e9fgub
 source:
   ciks:
-  - 0000078003
+  - 0001045810
   forms:
   - 10-K
   - 10-Q
   - 8-K
   - '4'
-  symbol: PFE
+  symbol: NVDA
 schedule: 0 21 * * 1-5

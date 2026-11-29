@@ -10,7 +10,7 @@ origin:
   author: traderwai_ai
   grok_bot: https://x.ai/bot/b4KrY6T7pRQr2NU68snzL
 source:
-  symbol: XOM
+  symbol: SOFI
   range: 1y
 schedule: 0 22 * * 0
 strategy:

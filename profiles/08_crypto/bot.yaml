@@ -1,8 +1,8 @@
 name: bot
 title: 빗썸 신호 자동매매봇
 floor: 08_crypto
-engine: marketdata
-mode: you-approve
+engine: alpaca
+mode: paper
 description: Executes Bithumb KRW spot trades from buy/sell signals. No withdrawals.
 origin:
   directory: hft.md/grok-bots
@@ -11,7 +11,39 @@ origin:
 source:
   kind: hyperliquid
   symbols:
-  - NEAR
+  - XRP
+  symbol: XRPUSD
   interval: 1h
   hours: 72
 schedule: '*/20 * * * *'
+rules:
+- indicator: donchian_break
+  period: 20
+  side: long
+  if:
+    sma: 200
+    side: above
+symbol: XRPUSD
+risk:
+  notional_pct: 0.5
+  max_notional: 500
+  stop_loss_pct: 4
+  take_profit_pct: 8
+actions:
+- snapshot
+- signal
+- manage
+short_leg: 'unavailable: Alpaca crypto is spot-only (no margin)'
+evidence:
+  rule: R_don_long
+  side: long
+  window: 2y
+  sessions: 60
+  trades: 453
+  win_pct: 46.1
+  avg_pct: 0.886
+  pf: 1.365
+  max_dd_pct: 33.3
+  verdict: marginal
+  source: audit/b60*.json
+evidence_gate: pass

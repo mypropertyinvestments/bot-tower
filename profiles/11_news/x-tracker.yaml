@@ -10,6 +10,8 @@ origin:
   author: easutter
   grok_bot: https://x.ai/bot/SL5E8kQoig79wIbvTDBP8
 source:
-  feeds: https://feeds.a.dj.com/rss/RSSMarketsMain.xml
+  feeds:
+  - https://feeds.marketwatch.com/marketwatch/topstories/
+  - https://seekingalpha.com/market_currents.xml
   per_feed: 8
 schedule: '*/45 * * * *'

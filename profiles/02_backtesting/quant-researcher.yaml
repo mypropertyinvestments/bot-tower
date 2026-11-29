@@ -10,7 +10,7 @@ origin:
   author: Av1dlive
   grok_bot: https://x.ai/bot/mthHv9pksQ6KNBr-hAc09
 source:
-  symbol: BA
+  symbol: GOOGL
   range: 1y
 schedule: 0 22 * * 0
 strategy:

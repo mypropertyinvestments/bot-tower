@@ -1,8 +1,8 @@
 name: farol-analista-de-mercados-by-lord
 title: Farol · Analista de Mercados by Lord
 floor: 09_forex
-engine: marketdata
-mode: research
+engine: alpaca
+mode: paper
 description: 'Market analyst for European and US indices and forex: summaries before
   and after each session, and alerts on strong moves.'
 origin:
@@ -10,8 +10,51 @@ origin:
   author: TheCornerTrader
   grok_bot: https://x.ai/bot/FW-vlDkCZN_b7kyQst9hw
 source:
-  kind: yahoo
+  kind: fx
+  pair: EURUSD
+  proxy: FXE
+  inverse: false
   symbols:
-  - EURUSD=X
-  range: 3mo
+  - EURUSD
+  range: 1y
+  interval: 1d
 schedule: 0 */4 * * 1-5
+rules:
+- indicator: bb_break
+  period: 20
+  sd: 2
+  side: long
+  if:
+    sma: 200
+    side: above
+- indicator: rsi
+  period: 14
+  op: '>'
+  value: 70
+  side: short
+  if:
+    sma: 200
+    side: below
+symbol: EURUSD
+risk:
+  notional_pct: 0.5
+  max_notional: 500
+  stop_loss_pct: 1.5
+  take_profit_pct: 3
+actions:
+- snapshot
+- signal
+- manage
+evidence:
+  rule: R_bb_long
+  side: long
+  window: 2y
+  sessions: 60
+  trades: 155
+  win_pct: 56.8
+  avg_pct: 1.151
+  pf: 1.664
+  max_dd_pct: 19.75
+  verdict: marginal
+  source: audit/b60*.json
+evidence_gate: pass

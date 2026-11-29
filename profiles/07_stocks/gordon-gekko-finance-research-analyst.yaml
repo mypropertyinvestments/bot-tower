@@ -11,11 +11,11 @@ origin:
   grok_bot: https://x.ai/bot/MpSBywr-R7dfRg0HeFeNu
 source:
   ciks:
-  - '0000723125'
+  - 0000093410
   forms:
   - 10-K
   - 10-Q
   - 8-K
   - '4'
-  symbol: MU
+  symbol: CVX
 schedule: 0 21 * * 1-5

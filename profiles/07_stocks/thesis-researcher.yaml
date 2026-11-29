@@ -11,11 +11,11 @@ origin:
   grok_bot: https://x.ai/bot/Onod9nAHBMU00jEyjFDP3
 source:
   ciks:
-  - '0000021344'
+  - 0001045810
   forms:
   - 10-K
   - 10-Q
   - 8-K
   - '4'
-  symbol: KO
+  symbol: NVDA
 schedule: 0 21 * * 1-5

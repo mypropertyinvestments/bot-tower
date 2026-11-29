@@ -10,11 +10,11 @@ origin:
   grok_bot: https://x.ai/bot/mY2-s86zj0ZuBPQc8iG6o
 source:
   ciks:
-  - 0001594805
+  - 0000059478
   forms:
   - 10-K
   - 10-Q
   - 8-K
   - '4'
-  symbol: SHOP
+  symbol: LLY
 schedule: 0 21 * * 1-5

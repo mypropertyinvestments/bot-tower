@@ -12,6 +12,6 @@ origin:
 source:
   feeds:
   - https://openai.com/news/rss.xml
-  - https://www.technologyreview.com/topic/artificial-intelligence/feed
+  - https://openai.com/news/rss.xml
   per_feed: 8
 schedule: 0 */3 * * *

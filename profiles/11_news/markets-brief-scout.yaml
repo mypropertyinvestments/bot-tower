@@ -9,6 +9,8 @@ origin:
   author: GainGlintGaz
   grok_bot: https://x.ai/bot/exSOooSSp0Pc4W_K9DQ4T
 source:
-  feeds: https://www.federalreserve.gov/feeds/press_monetary.xml
+  feeds:
+  - https://www.cnbc.com/id/100003114/device/rss/rss.html
+  - https://www.federalreserve.gov/feeds/press_monetary.xml
   per_feed: 8
 schedule: '*/45 * * * *'

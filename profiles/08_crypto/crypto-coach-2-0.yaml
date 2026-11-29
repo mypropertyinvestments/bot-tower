@@ -1,8 +1,8 @@
 name: crypto-coach-2-0
 title: Crypto Coach 2.0
 floor: 08_crypto
-engine: marketdata
-mode: research
+engine: alpaca
+mode: paper
 description: 'Friendly beginner teacher: basics, wallets, coins and scam red flags.
   No trading.'
 origin:
@@ -12,7 +12,39 @@ origin:
 source:
   kind: hyperliquid
   symbols:
-  - DOT
+  - SOL
+  symbol: SOLUSD
   interval: 1h
   hours: 72
 schedule: '*/20 * * * *'
+rules:
+- indicator: gap_fade
+  k: 1.0
+  side: long
+  if:
+    sma: 200
+    side: above
+symbol: SOLUSD
+risk:
+  notional_pct: 0.5
+  max_notional: 500
+  stop_loss_pct: 4
+  take_profit_pct: 8
+actions:
+- snapshot
+- signal
+- manage
+short_leg: 'unavailable: Alpaca crypto is spot-only (no margin)'
+evidence:
+  rule: R_gap_long
+  side: long
+  window: 2y
+  sessions: 60
+  trades: 756
+  win_pct: 52.6
+  avg_pct: 0.353
+  pf: 1.406
+  max_dd_pct: 29.9
+  verdict: marginal
+  source: audit/b60*.json
+evidence_gate: pass

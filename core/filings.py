@@ -21,9 +21,14 @@ def recent(cik, forms=("10-K","10-Q","8-K","13F-HR","SC 13D","4"), n=10):
     out = []
     for i, form in enumerate(r.get("form", [])[:60]):
         if form in forms:
+            acc = str(r.get("accessionNumber", [""])[i] or "")
+            doc = str(r.get("primaryDocument", [""])[i] or "").lstrip("/")
+            # EDGAR document URLs live under /Archives/edgar/data/<cik>/<accession-nodash>/
+            nodash = acc.replace("-", "")
+            url = (f"https://www.sec.gov/Archives/edgar/data/{int(cik10)}/{nodash}/{doc}"
+                   if acc and doc else "")
             out.append({"form": form, "date": r["filingDate"][i],
-                        "doc": "https://www.sec.gov" + r.get("primaryDocument", [""])[i] if r.get("primaryDocument") else "",
-                        "accession": r.get("accessionNumber", [""])[i]})
+                        "doc": url, "accession": acc})
         if len(out) >= n: break
     return out
 

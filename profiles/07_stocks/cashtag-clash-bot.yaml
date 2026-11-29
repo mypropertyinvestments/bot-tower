@@ -11,11 +11,11 @@ origin:
   grok_bot: https://x.ai/bot/OI3Qx1BLhYxG27y_OccCW
 source:
   ciks:
-  - '0001222333'
+  - 0001326801
   forms:
   - 10-K
   - 10-Q
   - 8-K
   - '4'
-  symbol: GLD
+  symbol: META
 schedule: 0 21 * * 1-5

@@ -11,11 +11,11 @@ origin:
   grok_bot: https://x.ai/bot/nylU6e_GXKCzJvLLxN6qW
 source:
   ciks:
-  - 0000019617
+  - '0000021344'
   forms:
   - 10-K
   - 10-Q
   - 8-K
   - '4'
-  symbol: JPM
+  symbol: KO
 schedule: 0 21 * * 1-5

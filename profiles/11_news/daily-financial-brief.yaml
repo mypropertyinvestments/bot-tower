@@ -12,5 +12,6 @@ origin:
 source:
   feeds:
   - https://www.federalreserve.gov/feeds/press_monetary.xml
+  - https://www.federalreserve.gov/feeds/press_monetary.xml
   per_feed: 8
 schedule: '*/45 * * * *'

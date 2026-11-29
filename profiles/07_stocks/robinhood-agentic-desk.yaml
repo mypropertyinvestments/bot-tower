@@ -11,11 +11,11 @@ origin:
   grok_bot: https://x.ai/bot/_IfsM7j6azkC8f1bkwocM
 source:
   ciks:
-  - 0001341439
+  - 0001108524
   forms:
   - 10-K
   - 10-Q
   - 8-K
   - '4'
-  symbol: ORCL
+  symbol: CRM
 schedule: 0 21 * * 1-5

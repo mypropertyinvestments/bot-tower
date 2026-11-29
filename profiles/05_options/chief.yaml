@@ -10,9 +10,9 @@ origin:
   author: Ericmcfar
   grok_bot: https://x.ai/bot/nHYn9Fkzgb4kdVxjffvlc
 source:
-  kind: yahoo
+  kind: options
+  symbol: CVX
   symbols:
-  - RIVN
-  range: 3mo
-  option_intent: income
+  - CVX
+  structure: covered_call
 schedule: 45 14 * * 1-5

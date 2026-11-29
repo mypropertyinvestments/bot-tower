@@ -10,11 +10,11 @@ origin:
   grok_bot: https://x.ai/bot/lU7J1rVgIRu-QbxNL6kbX
 source:
   ciks:
-  - 0001744489
+  - 0001327068
   forms:
   - 10-K
   - 10-Q
   - 8-K
   - '4'
-  symbol: DIS
+  symbol: USO
 schedule: 0 21 * * 1-5

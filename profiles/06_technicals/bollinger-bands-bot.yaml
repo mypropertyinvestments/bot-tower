@@ -1,8 +1,8 @@
 name: bollinger-bands-bot
 title: Bollinger Bands Bot
 floor: 06_technicals
-engine: detector
-mode: you-approve
+engine: alpaca
+mode: paper
 description: Finds Bollinger Band mean-reversion setups on your watchlist and writes
   an order ticket for each.
 origin:
@@ -11,21 +11,46 @@ origin:
   grok_bot: https://x.ai/bot/fDmwgQ07GDRQrE-gZTgwN
 source:
   kind: yahoo
-  symbol: INTC
+  symbol: UNH
   range: 3mo
 schedule: '*/30 14-20 * * 1-5'
 rules:
 - indicator: rsi
   period: 14
-  op: '>'
-  value: 70
-  side: short
-- indicator: rsi
-  period: 14
   op: <
   value: 30
   side: long
-- indicator: bb_break
-  period: 20
-  sd: 2
+  if:
+    sma: 200
+    side: above
+- indicator: rsi
+  period: 14
+  op: '>'
+  value: 70
+  side: short
+  if:
+    sma: 200
+    side: below
+symbol: UNH
+risk:
+  notional_pct: 0.5
+  max_notional: 500
+  stop_loss_pct: 3
+  take_profit_pct: 6
+actions:
+- snapshot
+- signal
+- manage
+evidence:
+  rule: R_rsi14_long
   side: long
+  window: 2y
+  sessions: 60
+  trades: 165
+  win_pct: 60.6
+  avg_pct: 1.531
+  pf: 1.888
+  max_dd_pct: 25.37
+  verdict: marginal
+  source: audit/b60*.json
+evidence_gate: pass

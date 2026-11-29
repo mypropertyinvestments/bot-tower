@@ -11,11 +11,11 @@ origin:
   grok_bot: https://x.ai/bot/JPMCSfAbHhQ7PBmXT243C
 source:
   ciks:
-  - 0000059478
+  - '0000731766'
   forms:
   - 10-K
   - 10-Q
   - 8-K
   - '4'
-  symbol: LLY
+  symbol: UNH
 schedule: 0 21 * * 1-5

@@ -11,11 +11,11 @@ origin:
   grok_bot: https://x.ai/bot/ALjahPEPDK2pDzcpwIOfC
 source:
   ciks:
-  - 0000050863
+  - 0000012927
   forms:
   - 10-K
   - 10-Q
   - 8-K
   - '4'
-  symbol: INTC
+  symbol: BA
 schedule: 0 21 * * 1-5

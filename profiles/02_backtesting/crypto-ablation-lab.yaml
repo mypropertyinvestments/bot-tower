@@ -10,7 +10,7 @@ origin:
   author: xiexin838
   grok_bot: https://x.ai/bot/lVFRArQ6QrJOsywhND0Uk
 source:
-  symbol: TSLA
+  symbol: GOOGL
   range: 1y
 schedule: 0 22 * * 0
 strategy:

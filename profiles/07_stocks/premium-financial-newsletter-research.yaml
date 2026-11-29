@@ -11,11 +11,11 @@ origin:
   grok_bot: https://x.ai/bot/0POhIGmUHjJm9gR30O3mZ
 source:
   ciks:
-  - 0001327068
+  - 0001065280
   forms:
   - 10-K
   - 10-Q
   - 8-K
   - '4'
-  symbol: USO
+  symbol: NFLX
 schedule: 0 21 * * 1-5

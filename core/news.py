@@ -40,8 +40,37 @@ def check():
     h = headlines("https://www.federalreserve.gov/feeds/press_all.xml", 3)
     return f" Fed RSS ok, {len(h)} items" if h else "Fed RSS empty"
 
+STOP = {"the", "a", "an", "and", "or", "for", "of", "to", "in", "on", "with", "bot",
+        "desk", "news", "daily", "your", "that", "this", "from", "into", "about",
+        "scanner", "monitor", "watch", "brief", "report", "market", "markets"}
+
+# Template filler that appears across most bots — measured, not guessed. These are
+# the words that made 60 bots keyword-collide onto the same six terms.
+COMMON = {"morning", "crypto", "you", "stocks", "stock", "tracks", "watchlist", "tech",
+          "one", "short", "alerts", "digest", "sources", "macro", "weekday", "new",
+          "sourced", "reddit", "roundup", "official", "blogs", "products", "energy",
+          "model", "models", "pulse", "wire", "bot", "automated", "ai", "real", "time"}
+
+
+def keywords(p, n=6):
+    """Terms this bot cares about, taken from its TITLE first (titles are specific)
+    then its description. Words common to most bots are dropped via COMMON, which
+    is what stops "roundup"/"morning" from making every bot identical."""
+    out, seen = [], set()
+    for part in (p.get("title", ""), p.get("description", "")):
+        for w in re.findall(r"[a-z][a-z0-9\-]{2,}", part.lower()):
+            if w in STOP or w in COMMON or w in seen:
+                continue
+            seen.add(w)
+            out.append(w)
+            if len(out) >= n:
+                return out
+    return out
+
+
 def run(p):
     out = []
+    kws = keywords(p)
     for url in p.get("source", {}).get("feeds", []):
         try:
             for h in headlines(url, p.get("source", {}).get("per_feed", 8)):
@@ -51,4 +80,15 @@ def run(p):
         except Exception as e:
             out.append({"feed": url, "error": str(e)[:120]})
         time.sleep(1.0)
-    return {"bot": p.get("name"), "headlines": out[:p.get("limit", 20)]}
+    hits = [h for h in out if h.get("title") and
+            any(k in h["title"].lower() for k in kws)]
+    # rank by how many of the bot's terms a headline actually carries, so even a
+    # thin day returns the most on-topic items instead of raw feed order
+    def score(h):
+        t = (h.get("title") or "").lower()
+        return sum(1 for k in kws if k in t)
+    body = sorted(hits, key=score, reverse=True) if len(hits) >= 3 else \
+        sorted([h for h in out if h.get("title")], key=score, reverse=True)
+    return {"bot": p.get("name"), "keywords": kws,
+            "relevant": len(hits), "total": len(out),
+            "headlines": body[:p.get("limit", 20)]}

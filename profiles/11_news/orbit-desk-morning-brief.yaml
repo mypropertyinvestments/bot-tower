@@ -9,6 +9,8 @@ origin:
   author: ''
   grok_bot: https://x.ai/bot/ORX03ycBpaLmnO_5L7Z1i
 source:
-  feeds: https://www.federalreserve.gov/feeds/press_monetary.xml
+  feeds:
+  - https://feeds.marketwatch.com/marketwatch/topstories/
+  - https://www.federalreserve.gov/feeds/press_monetary.xml
   per_feed: 8
 schedule: '*/45 * * * *'

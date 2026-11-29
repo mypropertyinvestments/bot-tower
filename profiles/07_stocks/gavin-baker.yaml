@@ -11,11 +11,11 @@ origin:
   grok_bot: https://x.ai/bot/0n7vJX64LKO1g8ZFKbUmQ
 source:
   ciks:
-  - '0002115436'
+  - 0001341439
   forms:
   - 10-K
   - 10-Q
   - 8-K
   - '4'
-  symbol: XOM
+  symbol: ORCL
 schedule: 0 21 * * 1-5

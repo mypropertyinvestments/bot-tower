@@ -10,9 +10,9 @@ origin:
   author: JulioVeliz
   grok_bot: https://x.ai/bot/HEFeb0h1J42v1cIl0BXue
 source:
-  kind: yahoo
+  kind: options
+  symbol: UNH
   symbols:
-  - DIA
-  range: 3mo
-  option_intent: directional
+  - UNH
+  structure: atm
 schedule: 45 14 * * 1-5

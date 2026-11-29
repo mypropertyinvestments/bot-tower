@@ -1,6 +1,6 @@
 """desk.py — multi-seat analyst debate. Optional LLM (any OpenAI-compatible endpoint);
 degrades to deterministic templated verdicts when no LLM configured."""
-import json, os, urllib.request
+import json, os, re, urllib.request
 
 def _llm(messages, timeout=60):
     base = os.environ.get("TOWER_LLM_BASE")      # e.g. http://localhost:3001/v1
@@ -31,10 +31,11 @@ def debate(topic, facts):
             if any(w in json.dumps(facts).lower() for w in ("crash","plunge","fraud")): bias="BEAR"
             out = f"[template] {seat} sees no decisive edge; bias {bias}; risk = regime change."
         verdicts[seat] = out
-    bulls = sum(1 for v in verdicts.values() if "BULL" in v.upper() and "BEAR" not in v.upper())
-    bears = sum(1 for v in verdicts.values() if "BEAR" in v.upper())
+    # per-seat bias is decided by the bias token, not by any mention of the other word
+    bulls = sum(1 for v in verdicts.values() if re.search(r"bias\s+BULL", v, re.I))
+    bears = sum(1 for v in verdicts.values() if re.search(r"bias\s+BEAR", v, re.I))
     tally = "BULL" if bulls > bears else ("BEAR" if bears > bulls else "SPLIT")
-    return {"topic": topic, "seats": verdicts, "tally": tally, "llm": used_llm}
+    return {"topic": topic, "seats": verdicts, "tally": tally, "bulls": bulls, "bears": bears, "llm": used_llm}
 
 def check():
     return "LLM configured" if os.environ.get("TOWER_LLM_BASE") else "no LLM (template mode)"

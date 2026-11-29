@@ -10,11 +10,11 @@ origin:
   grok_bot: https://x.ai/bot/yaix3I-36pEloG1XpLVOb
 source:
   ciks:
-  - '0001222333'
+  - '0001652044'
   forms:
   - 10-K
   - 10-Q
   - 8-K
   - '4'
-  symbol: GLD
+  symbol: GOOGL
 schedule: 0 21 * * 1-5

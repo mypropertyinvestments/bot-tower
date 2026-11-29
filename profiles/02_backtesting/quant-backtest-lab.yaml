@@ -10,7 +10,7 @@ origin:
   author: jackhu_bangzhu
   grok_bot: https://x.ai/bot/TolT21zChD6bYj0ZEA7pE
 source:
-  symbol: SHOP
+  symbol: SNOW
   range: 1y
 schedule: 0 22 * * 0
 strategy:

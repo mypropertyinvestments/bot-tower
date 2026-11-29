@@ -9,9 +9,9 @@ origin:
   author: LeeMatt17631
   grok_bot: https://x.ai/bot/g5J-pr8mBUjLbY2LktOl1
 source:
-  kind: yahoo
+  kind: options
+  symbol: TSLA
   symbols:
   - TSLA
-  range: 3mo
-  option_intent: directional
+  structure: atm
 schedule: 45 14 * * 1-5

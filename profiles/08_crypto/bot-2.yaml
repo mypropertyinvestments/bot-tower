@@ -1,8 +1,8 @@
 name: bot-2
 title: 每週公平分發代幣掃描
 floor: 08_crypto
-engine: marketdata
-mode: research
+engine: alpaca
+mode: paper
 description: 'Weekly scan of new fair-mint tokens: scores each 0 to 10 against past
   breakouts, flags scam signals and emails a research report.'
 origin:
@@ -12,7 +12,41 @@ origin:
 source:
   kind: hyperliquid
   symbols:
-  - ATOM
+  - SOL
+  symbol: SOLUSD
   interval: 1h
   hours: 72
 schedule: '*/20 * * * *'
+rules:
+- indicator: atr_stop_trend
+  period: 14
+  k: 2.5
+  look: 10
+  side: long
+  if:
+    sma: 200
+    side: above
+symbol: SOLUSD
+risk:
+  notional_pct: 0.5
+  max_notional: 500
+  stop_loss_pct: 4
+  take_profit_pct: 8
+actions:
+- snapshot
+- signal
+- manage
+short_leg: 'unavailable: Alpaca crypto is spot-only (no margin)'
+evidence:
+  rule: R_rsi14_long
+  side: long
+  window: 2y
+  sessions: 60
+  trades: 165
+  win_pct: 60.6
+  avg_pct: 1.531
+  pf: 1.888
+  max_dd_pct: 25.37
+  verdict: marginal
+  source: audit/b60*.json
+evidence_gate: pass

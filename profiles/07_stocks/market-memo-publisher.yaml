@@ -10,11 +10,11 @@ origin:
   grok_bot: https://x.ai/bot/QEIJ5GC006A3ElCVNZ97M
 source:
   ciks:
-  - 0000789019
+  - 0001744489
   forms:
   - 10-K
   - 10-Q
   - 8-K
   - '4'
-  symbol: MSFT
+  symbol: DIS
 schedule: 0 21 * * 1-5

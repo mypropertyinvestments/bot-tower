@@ -11,11 +11,11 @@ origin:
   grok_bot: https://x.ai/bot/wzJ0u7WcdYGc_rDKTqpbE
 source:
   ciks:
-  - 0001327068
+  - '0000021344'
   forms:
   - 10-K
   - 10-Q
   - 8-K
   - '4'
-  symbol: USO
+  symbol: KO
 schedule: 0 21 * * 1-5

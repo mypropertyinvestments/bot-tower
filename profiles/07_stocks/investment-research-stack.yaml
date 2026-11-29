@@ -10,11 +10,11 @@ origin:
   grok_bot: https://x.ai/bot/kGLNBCMEYM6mbejtFfRV9
 source:
   ciks:
-  - '0002115436'
+  - 0000050863
   forms:
   - 10-K
   - 10-Q
   - 8-K
   - '4'
-  symbol: XOM
+  symbol: INTC
 schedule: 0 21 * * 1-5

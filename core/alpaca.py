@@ -1,46 +1,95 @@
 """alpaca.py — Paper-only execution engine.
-SAFETY: contains ONLY the paper endpoint. Live endpoint deliberately absent.
-mode=research -> order calls raise SafetyError. mode=you-approve -> drafts only.
+
+SAFETY
+  * contains ONLY the paper endpoint; LIVE is deliberately absent
+  * mode normalised (case/space insensitive) before any gate decision
+  * mode=research  -> every order call raises SafetyError (incl. flatten/manage)
+  * mode=you-approve -> writes a draft to outbox/, touches nothing
+  * mode=paper     -> places the order
+
+Position protection: orders carry bracket legs (stop_loss + take_profit) so a fill
+is never left unmanaged. `manage` closes positions thatbreached their stop.
+
+Profile shape (engine: alpaca):
+  symbol: NVDA
+  rules:  [{indicator: rsi, period: 14, op: "<", value: 30, side: long}]
+  risk:   {notional_pct: 2, max_notional: 2000, stop_loss_pct: 3, take_profit_pct: 6}
+  actions: [snapshot, signal, manage]   # optional, defaults below
 """
-import json, os, time, urllib.request, urllib.error
+import json, os, time
 
 PAPER = "https://paper-api.alpaca.markets/v2"
-DATA  = "https://data.alpaca.markets/v2"
-ENV_CANDIDATES = [os.path.expanduser(p) for p in
-                  ("./.env", "~/.env", "~/.hermes/.env")]
+DATA = "https://data.alpaca.markets/v2"
+ENV_CANDIDATES = [os.path.expanduser(p) for p in ("./.env", "~/.env", "~/.hermes/.env")]
 
-class SafetyError(Exception): pass
+VALID_MODES = ("research", "you-approve", "paper")
+
+
+class SafetyError(Exception):
+    pass
+
+
+def _parse_env(path):
+    k = {}
+    for line in open(path):
+        line = line.strip()
+        if not line or line.startswith("#") or "=" not in line:
+            continue
+        a, b = line.split("=", 1)
+        b = b.strip()
+        if " #" in b:                      # strip an inline comment before unwrapping quotes
+            b = b.split(" #")[0].strip()
+        b = b.strip().strip('"').strip("'")
+        k[a.strip()] = b
+    return k
+
 
 def _keys():
+    """First env file that supplies a NON-EMPTY key id wins.
+
+    Taking the first file that merely *mentions* ALPACA_KEY_ID let a template .env
+    copied from .env.example (empty values) shadow a working one and 401 every call.
+    """
+    seen_empty = []
     for path in ENV_CANDIDATES:
-        if os.path.exists(path):
-            k = {}
-            for line in open(path):
-                line = line.strip()
-                if line and not line.startswith("#") and "=" in line:
-                    a, b = line.split("=", 1); k[a.strip()] = b.strip()
-            if "ALPACA_KEY_ID" in k:
-                return k["ALPACA_KEY_ID"], k["ALPACA_SECRET"]
-    raise RuntimeError("ALPACA_KEY_ID not found in env files")
+        if not os.path.exists(path):
+            continue
+        k = _parse_env(path)
+        if k.get("ALPACA_KEY_ID") and k.get("ALPACA_SECRET"):
+            return k["ALPACA_KEY_ID"], k["ALPACA_SECRET"]
+        if "ALPACA_KEY_ID" in k:
+            seen_empty.append(path)
+    raise RuntimeError(
+        "ALPACA_KEY_ID/ALPACA_SECRET not set" +
+        (f" (found but empty in: {', '.join(seen_empty)})" if seen_empty else
+         f" in any of {', '.join(ENV_CANDIDATES)}"))
+
 
 def _req(url, method="GET", body=None):
+    import urllib.request, urllib.error
     kid, sec = _keys()
     req = urllib.request.Request(url, method=method)
     req.add_header("APCA-API-KEY-ID", kid)
     req.add_header("APCA-API-SECRET-KEY", sec)
     data = json.dumps(body).encode() if body is not None else None
-    if data: req.add_header("Content-Type", "application/json")
+    if data:
+        req.add_header("Content-Type", "application/json")
     try:
         with urllib.request.urlopen(req, data=data, timeout=30) as r:
             raw = r.read().decode()
             return json.loads(raw) if raw else {}
     except urllib.error.HTTPError as e:
         return {"_error": e.code, "_body": e.read().decode()[:300]}
+    except urllib.error.URLError as e:
+        return {"_error": "network", "_body": str(e)[:200]}
+
 
 def check():
     a = _req(f"{PAPER}/account")
-    if "_error" in a: return f"account error {a['_error']}"
-    return f"paper account {a.get('account_number')} equity ${float(a.get('equity',0)):,.2f}"
+    if "_error" in a:
+        return f"account error {a['_error']}"
+    return f"paper account {a.get('account_number')} equity ${float(a.get('equity', 0)):,.2f}"
+
 
 # --- reads ---
 def account(): return _req(f"{PAPER}/account")
@@ -49,53 +98,309 @@ def orders(status="open"): return _req(f"{PAPER}/orders?status={status}&limit=10
 def quote(sym): return _req(f"{DATA}/stocks/{sym}/quotes/latest")
 def bars(sym, tf="1Day", n=5): return _req(f"{DATA}/stocks/{sym}/bars?timeframe={tf}&limit={n}")
 
-# --- order fan-out with mode gate ---
-def _gate(mode, action):
-    if mode == "research":
-        raise SafetyError(f"mode=research forbids {action}")
-    if mode == "you-approve":
-        os.makedirs("outbox", exist_ok=True)
-        return False  # caller writes a draft instead
-    return True  # paper
 
-def market_order_notional(sym, side, notional_usd, mode="paper"):
-    if not _gate(mode, f"{side} {sym} ${notional_usd}"):
-        draft = {"draft": True, "symbol": sym, "side": side, "notional": notional_usd}
-        json.dump(draft, open(f"outbox/{int(time.time())}_{sym}_{side}.json", "w"), indent=1)
-        return draft
-    return _req(f"{PAPER}/orders", "POST", {
-        "symbol": sym, "notional": str(notional_usd), "side": side,
-        "type": "market", "time_in_force": "day"})
+# --- mode gate ---
+def normalize_mode(mode):
+    m = str(mode or "").strip().lower().replace("_", "-")
+    if m in ("research", "read-only", "readonly", "ro"):
+        return "research"
+    if m in ("you-approve", "approve", "draft", "manual"):
+        return "you-approve"
+    if m in ("paper", "live", "auto", ""):
+        return "paper"
+    raise SafetyError(f"unknown mode {mode!r} (expected one of {VALID_MODES})")
+
+
+def _may_trade(mode, action):
+    """Return True if the order should hit the broker; False if drafted; raise if forbidden."""
+    m = normalize_mode(mode)
+    if m == "research":
+        raise SafetyError(f"mode=research forbids {action}")
+    return m == "paper"
+
+
+_DRAFT_SEQ = {"n": 0}
+
+
+def _draft(sym, side, payload):
+    os.makedirs("outbox", exist_ok=True)
+    while True:                       # monotonic suffix: same-tick drafts never collide
+        _DRAFT_SEQ["n"] += 1
+        path = f"outbox/{time.time_ns()}_{_DRAFT_SEQ['n']}_{sym}_{side}.json"
+        if not os.path.exists(path):
+            break
+    d = dict(payload, draft=True, symbol=sym, side=side, ts=int(time.time()))
+    json.dump(d, open(path, "w"), indent=1)
+    return d
+
+
+def _is_crypto(sym):
+    """Crypto pairs are the ones Alpaca serves as USD-quoted coins (BTC/USD)."""
+    s = str(sym).upper()
+    return s.endswith("USD") and any(
+        s.startswith(c) for c in ("BTC", "ETH", "SOL", "XRP", "ADA", "DOGE", "AVAX", "LINK"))
+
+
+def _bracket(sl_pct, tp_pct, entry, side):
+    """Bracket legs, priced off the reference entry. Buys: stop below, take above."""
+    s = 1 if side == "buy" else -1
+    return {
+        "stop_loss": {"stop_price": round(entry * (1 - s * sl_pct / 100), 2)},
+        "take_profit": {"limit_price": round(entry * (1 + s * tp_pct / 100), 2)},
+    }
+
+
+def market_order_notional(sym, side, notional_usd, mode="paper", sl_pct=None, tp_pct=None):
+    """Notional order. Two Alpaca constraints force whole shares here:
+
+    * order_class=bracket is rejected on fractional size (HTTP 422);
+    * a fractional order cannot be sold short (HTTP 422 "fractional orders
+      cannot be sold short"), which would silently kill every short leg.
+
+    So the size is converted to whole shares and rounded UP, so a small size still
+    gets one share. Only when notional < one share and the order is a BUY do we
+    fall back to a fractional simple order."""
+    notional = round(float(notional_usd), 2)
+    # crypto only accepts gtc; equities only accept day. Sending day for BTC is
+    # HTTP 422 "invalid crypto time_in_force".
+    tif = "gtc" if _is_crypto(sym) else "day"
+    px = _last(sym) if (sl_pct and tp_pct) or side == "sell" else None
+    qty = int(notional // px) if px else 0
+    if px and qty < 1:
+        qty = 1                      # one whole share, never a fractional short
+    if px and qty >= 1:
+        body = {"symbol": sym, "qty": str(qty), "side": side,
+                "type": "market", "time_in_force": tif, "order_class": "bracket"}
+        if sl_pct and tp_pct:
+            body.update(_bracket(sl_pct, tp_pct, px, side))
+    else:
+        body = {"symbol": sym, "notional": str(notional), "side": side,
+                "type": "market", "time_in_force": tif}
+    if not _may_trade(mode, f"{side} {sym} ${notional_usd}"):
+        return _draft(sym, side, body)
+    return _req(f"{PAPER}/orders", "POST", body)
+
 
 def limit_order(sym, side, qty, limit_price, tif="day", mode="paper"):
-    if not _gate(mode, f"limit {side} {sym} {qty}@{limit_price}"):
-        return {"draft": True, "symbol": sym, "side": side, "qty": qty, "limit_price": limit_price}
-    return _req(f"{PAPER}/orders", "POST", {
-        "symbol": sym, "qty": str(qty), "side": side, "type": "limit",
-        "limit_price": str(limit_price), "time_in_force": tif})
+    body = {"symbol": sym, "qty": str(qty), "side": side, "type": "limit",
+            "limit_price": str(limit_price), "time_in_force": tif}
+    if not _may_trade(mode, f"limit {side} {sym} {qty}@{limit_price}"):
+        return _draft(sym, side, body)
+    return _req(f"{PAPER}/orders", "POST", body)
+
 
 def cancel_order(oid): return _req(f"{PAPER}/orders/{oid}", "DELETE")
 def cancel_all(): return _req(f"{PAPER}/orders", "DELETE")
 def close_all(): return _req(f"{PAPER}/positions", "DELETE")
+def close(sym): return _req(f"{PAPER}/positions/{sym}", "DELETE")
 
-def run(p):
-    """Profile actions: snapshot | quote:SYM | buy:SYM:NOTIONAL | sell:SYM:NOTIONAL | flatten"""
-    mode = p.get("mode", "research")
-    acts = p.get("actions", ["snapshot"])
+
+def _last(sym):
+    try:
+        import marketdata
+    except ImportError:
+        from core import marketdata as _md
+        marketdata = _md
+    try:
+        return marketdata.yahoo_close(sym, "5d", "1d")[-1]
+    except Exception:
+        return None
+
+
+# --- sizing ---
+def size_notional(risk, equity):
+    """notional = equity * notional_pct%, capped by max_notional. Never 0 for a valid spec."""
+    try:
+        pct = float(risk.get("notional_pct", 2))
+    except (TypeError, ValueError):
+        pct = 2.0
+    cap = risk.get("max_notional")
+    n = equity * pct / 100
+    if cap:
+        try:
+            n = min(n, float(cap))
+        except (TypeError, ValueError):
+            pass
+    return round(max(0.0, n), 2)
+
+
+def manage(mode, risk):
+    """Close any open position that breached its stop or broke its thesis."""
+    if not _may_trade(mode, "manage positions"):
+        return {"skipped": f"mode={normalize_mode(mode)}"}
+    pos = positions()
+    if isinstance(pos, dict):
+        return {"error": pos.get("_error"), "body": pos.get("_body")}
+    sl = float(risk.get("stop_loss_pct") or 0)
     out = []
+    for p in pos or []:
+        sym = p.get("symbol")
+        try:
+            plpc = float(p.get("unrealized_plpc", 0)) * 100
+        except (TypeError, ValueError):
+            continue
+        if sl and plpc <= -sl:
+            out.append({"closed": sym, "plpc": round(plpc, 2), "why": f"stop {sl}% hit",
+                        "resp": str(close(sym))[:80]})
+    return {"checked": len(pos or []), "closed": out}
+
+
+# --- engine entry ---
+def run(p):
+    mode = p.get("mode", "research")
+    normalize_mode(mode)  # fail fast on a typo'd mode
+    acts = p.get("actions") or ["snapshot", "signal", "manage"]
+    # mode=research forbids orders (and _may_trade raises rather than drafting), so
+    # a research bot that lists `manage` would error on every pass. Research means
+    # observe: strip the ordering action instead.
+    if normalize_mode(mode) == "research":
+        acts = [a for a in acts if a != "manage"]
+    risk = p.get("risk") or {}
+    out = []
+    sym = str(p.get("symbol") or p.get("source", {}).get("symbol") or "").upper()
+
     for a in acts:
+        try:
+            out.append(_do(a, p, sym, risk, mode))
+        except SafetyError as ex:
+            out.append({"blocked": str(ex)})
+        except Exception as ex:
+            out.append({"error": f"{type(ex).__name__}: {ex}"})
+    return {"bot": p.get("name"), "mode": normalize_mode(mode), "symbol": sym or None, "results": out}
+
+
+def _do(a, p, sym, risk, mode):
+    """Run a single profile action. Raises SafetyError if the mode forbids it."""
+    if True:
         if a == "snapshot":
             acc = account()
-            out.append({"equity": acc.get("equity"), "cash": acc.get("cash"),
-                        "positions": len(positions() or [])})
+            pos = positions()
+            return {"equity": acc.get("equity"), "cash": acc.get("cash"),
+                    "positions": len(pos) if isinstance(pos, list) else "?",
+                    "error": acc.get("_error")}
         elif a.startswith("quote:"):
-            out.append(quote(a.split(":")[1].upper()))
+            return quote(a.split(":")[1].upper())
         elif a.startswith("buy:"):
-            _, sym, amt = a.split(":")
-            out.append(market_order_notional(sym.upper(), "buy", amt, mode))
+            _, s, amt = a.split(":")
+            return market_order_notional(s.upper(), "buy", amt, mode,
+                                         risk.get("stop_loss_pct"), risk.get("take_profit_pct"))
         elif a.startswith("sell:"):
-            _, sym, amt = a.split(":")
-            out.append(market_order_notional(sym.upper(), "sell", amt, mode))
+            _, s, amt = a.split(":")
+            return market_order_notional(s.upper(), "sell", amt, mode)
         elif a == "flatten":
-            out.append({"canceled": str(cancel_all())[:80], "closed": str(close_all())[:80]})
-    return {"bot": p.get("name"), "mode": mode, "results": out}
+            if normalize_mode(mode) == "research":
+                raise SafetyError("mode=research forbids flatten")
+            return {"canceled": str(cancel_all())[:80], "closed": str(close_all())[:80]}
+        elif a == "manage":
+            return manage(mode, risk)
+        elif a == "signal":
+            return _signal(p, sym, risk, mode)
+        return {"unknown_action": a}
+
+
+def _closes(p, sym):
+    """Close series from whichever source the profile declares, not always Yahoo.
+
+    Crypto profiles carry kind=hyperliquid and a BTCUSD-style symbol, which Yahoo
+    does not serve; FX pairs carry kind=fx and need the FX feed. Falling back to
+    Yahoo for either yields an empty series and a permanent "no signal".
+
+    Every series is also forced long enough to satisfy a regime gate: a 200-SMA
+    needs 200 bars, and the defaults (72 crypto hours, 3 Yahoo months) were short,
+    so gated bots could never fire at all — measured 0 of 19 crypto fires reaching
+    the order path before this guard.
+    """
+    src = p.get("source", {}) or {}
+    kind = src.get("kind")
+    need = 0
+    for r in (p.get("rules") or []):
+        gate = r.get("if")
+        if isinstance(gate, dict):
+            need = max(need, int(gate.get("sma", 200)) + 40)
+    if kind == "hyperliquid":
+        import marketdata
+        coin = src.get("coin") or sym.replace("USD", "")
+        bars = marketdata.hl_candles(coin, src.get("interval", "1h"),
+                                     max(int(src.get("hours", 72)), need or 0))
+        return [float(b["c"]) for b in bars if b.get("c")]
+    if kind == "fx":
+        import fx
+        rows = fx.ohlc(src.get("pair") or sym, src.get("range", "1y"),
+                       src.get("interval", "1d"))
+        return [float(r[4]) for r in rows if r and r[4] is not None]
+    import marketdata
+    # "3mo" is ~63 trading days and "1y" ~252, but a 200-SMA needs 200 clean bars
+    # with warm-up, and 17 equity bots pinned a short range so their gate never
+    # resolved. The declared range is only honoured when it is long enough.
+    rng = src.get("range") or "3mo"
+    if need and rng in ("1d", "5d", "1mo", "3mo"):
+        rng = "2y"
+    return marketdata.yahoo_close(sym, rng)
+
+
+def _signal(p, sym, risk, mode):
+    """Evaluate the profile's rules and place a SIZED bracket order on a fresh fire."""
+    try:
+        try:
+            from core import detector, marketdata
+        except ImportError:
+            import detector, marketdata
+        rules = p.get("rules") or p.get("source", {}).get("rules") or []
+        if not sym or not rules:
+            return {"skipped": "no symbol or rules"}
+        closes = _closes(p, sym)
+        for r in rules:
+            hit, detail = detector._eval(r, closes)
+            if not hit:
+                continue
+            tag = f"{p.get('name')}.{sym}.{r.get('indicator') or r.get('type')}"
+            if not detector.claim(tag):
+                continue
+            side = "sell" if "short" in str(r.get("side", "long")) else "buy"
+            # FX has no Alpaca asset class: trade the listed proxy instead, and
+            # flip the side when the proxy moves opposite the pair (e.g. USDJPY).
+            src = p.get("source") or {}
+            orderable = src.get("proxy") or sym
+            if src.get("inverse"):
+                side = "buy" if side == "sell" else "sell"
+            acc = account()
+            if "_error" in acc:
+                return {"error": acc["_error"], "body": acc.get("_body")}
+            notional = size_notional(risk, float(acc.get("equity", 0)))
+            if notional <= 0:
+                return {"skipped": "sized to zero"}
+            # hard portfolio cap: 90 bots must not deploy 90x their size at one tick
+            cap = int(os.environ.get("TOWER_MAX_POSITIONS", "20"))
+            held = positions()
+            if isinstance(held, list) and len(held) >= cap and not any(
+                    h.get("symbol") == orderable for h in held):
+                return {"skipped": f"position cap {cap} reached"}
+            # Alpaca rejects a market order when an opposite-side order is already
+            # open on the symbol (403 wash-trade guard). A fresh signal is a
+            # reversal, so cancel the stale opposite order first.
+            open_orders = orders()
+            for o in (open_orders if isinstance(open_orders, list) else []):
+                if o.get("symbol") == orderable and o.get("side") != side \
+                        and o.get("status") in ("accepted", "new", "held",
+                                                "pending_new", "partially_filled"):
+                    try:
+                        cancel_order(o["id"])
+                    except Exception:
+                        pass
+            try:
+                resp = market_order_notional(orderable, side, notional, mode,
+                                             risk.get("stop_loss_pct"),
+                                             risk.get("take_profit_pct"))
+            except SafetyError as ex:
+                # blocked, not fired: release the tag so the next run can still draft it
+                try:
+                    os.remove(detector._tag_path(tag))
+                except OSError:
+                    pass
+                return {"blocked": str(ex), "would_fire": detail, "side": side,
+                        "notional": notional}
+            return {"fired": detail, "side": side, "notional": notional,
+                    "stop_pct": risk.get("stop_loss_pct"), "order": resp}
+        return {"note": "no rule fired"}
+    except Exception as ex:
+        return {"error": f"{type(ex).__name__}: {ex}"}

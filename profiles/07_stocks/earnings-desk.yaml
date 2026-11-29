@@ -11,9 +11,9 @@ origin:
   grok_bot: https://x.ai/bot/vEyqj8oJwHAb0NjdhWJSz
 source:
   ciks:
-  - 0001018724
+  - 0000059478
   forms:
   - 8-K
   - 10-Q
-  symbol: AMZN
+  symbol: LLY
 schedule: 0 21 * * 1-5

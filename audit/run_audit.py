@@ -99,10 +99,10 @@ def l2_run_all():
 def l3_safety():
     sys.path.insert(0, ROOT)
     from tests import test_safety as T
+    # run every test_* the suite exposes, not a hand-picked subset
+    names = sorted(n for n in dir(T) if n.startswith("test_"))
     out = []
-    for fn in ["test_no_live_alpaca_endpoint_anywhere", "test_alpaca_engine_has_paper_only",
-               "test_research_mode_blocks_orders", "test_trades_on_its_own_maps_to_you_approve",
-               "test_riskgate_vetoes_leverage", "test_detector_fire_once_state"]:
+    for fn in names:
         try:
             getattr(T, fn)()
             out.append({"check": fn, "ok": True})

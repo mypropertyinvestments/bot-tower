@@ -10,7 +10,7 @@ origin:
   author: 51bodila
   grok_bot: https://x.ai/bot/1b7YcKo0fT9hnNaKYgH5L
 source:
-  symbol: AAPL
+  symbol: HD
   range: 1y
 schedule: 0 22 * * 0
 strategy:

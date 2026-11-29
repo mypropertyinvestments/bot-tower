@@ -11,11 +11,11 @@ origin:
   grok_bot: https://x.ai/bot/UWNGpcghM9H79JCb4of5Q
 source:
   ciks:
-  - 0000320193
+  - '0001321655'
   forms:
   - 10-K
   - 10-Q
   - 8-K
   - '4'
-  symbol: AAPL
+  symbol: PLTR
 schedule: 0 21 * * 1-5

@@ -11,6 +11,7 @@ origin:
   grok_bot: https://x.ai/bot/nV4l4un3MRm7MmHdbbAVg
 source:
   feeds:
+  - https://www.investing.com/rss/news.rss
   - https://www.federalreserve.gov/feeds/press_monetary.xml
   per_feed: 8
 schedule: '*/45 * * * *'

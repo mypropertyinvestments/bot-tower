@@ -10,9 +10,9 @@ origin:
   author: ThetaVantage
   grok_bot: https://x.ai/bot/YbX8HTAePBjwpwP05CVJS
 source:
-  kind: yahoo
+  kind: options
+  symbol: SHOP
   symbols:
-  - GLD
-  range: 3mo
-  option_intent: directional
+  - SHOP
+  structure: atm
 schedule: 45 14 * * 1-5

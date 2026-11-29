@@ -11,7 +11,7 @@ origin:
   grok_bot: https://x.ai/bot/232LlkmcsiCpE4rakVz5n
 source:
   feeds:
-  - https://cointelegraph.com/rss
   - https://www.coindesk.com/arc/outboundfeeds/rss/
+  - https://cointelegraph.com/rss
   per_feed: 8
 schedule: '*/45 * * * *'

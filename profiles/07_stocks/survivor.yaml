@@ -11,9 +11,9 @@ origin:
   grok_bot: https://x.ai/bot/hSRFXCKSpKGcBA9q8BOw8
 source:
   ciks:
-  - 0001065280
+  - '0001321655'
   forms:
   - 8-K
   - 10-Q
-  symbol: NFLX
+  symbol: PLTR
 schedule: 0 21 * * 1-5

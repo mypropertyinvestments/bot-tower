@@ -5,7 +5,7 @@
   run PROFILE.yaml  execute one bot profile now
   cron-gen          emit crontab block from profiles with schedule:
 """
-import os, sys, json, glob, yaml, importlib
+import os, sys, json, glob, yaml, importlib, time
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, ROOT)
@@ -35,7 +35,11 @@ def cmd_doctor():
         try:
             m = importlib.import_module(name)
             status = m.check() if hasattr(m, "check") else "ok (no check)"
-            print(f"  {name:12} ✅ {status}")
+            bad = any(w in str(status).lower() for w in
+                      ("error", "fail", "401", "403", "429", "refused", "timeout", "degraded"))
+            if bad:
+                ok = False
+            print(f"  {name:12} {'❌' if bad else '✅'} {status}")
         except Exception as ex:
             ok = False
             print(f"  {name:12} ❌ {ex}")
@@ -52,23 +56,143 @@ def cmd_list(floor=None):
             print(f"{p.get('floor','?'):20} {os.path.basename(path)[:-5]:34} "
                   f"[{p.get('mode','research')}] {p.get('engine','?'):10} {p.get('schedule','')}")
 
+def cmd_trade(floors=None, dry=False):
+    """One paced pass over every broker bot. Fires are cheap; orders are capped.
+
+    A cron line per bot would put 73 crypto bots on the same */20 tick and race them
+    into Alpaca's rate limit, so the scheduler calls this once instead.
+    """
+    from collections import defaultdict
+    import fcntl
+    from detector import STATE
+    os.makedirs(STATE, exist_ok=True)
+    lock_f = open(os.path.join(STATE, ".trade.lock"), "w")
+    try:
+        fcntl.flock(lock_f, fcntl.LOCK_EX | fcntl.LOCK_NB)
+    except OSError:
+        print(json.dumps({"skipped": "another trade pass holds the lock"}))
+        return {}
+    by_sched = defaultdict(list)
+    for path in sorted(glob.glob(os.path.join(ROOT, "profiles", "*", "*.yaml"))):
+        p = load_profile(path)
+        if p.get("engine") != "alpaca":
+            continue
+        if floors and p.get("floor") not in floors:
+            continue
+        # An unproven rule may still observe, but must not place orders. This is the
+        # 60-session gate enforced where it actually costs money.
+        if p.get("evidence_gate") == "hold" and not os.environ.get("TOWER_IGNORE_GATE"):
+            p = dict(p, actions=[a for a in (p.get("actions") or []) if a != "manage"])
+            p["gated"] = True
+        by_sched[p.get("schedule") or "unscheduled"].append((path, p))
+    out = {}
+    fired = 0
+    for sched, items in sorted(by_sched.items()):
+        res = []
+        for path, p in items:
+            try:
+                r = run_profile(p)
+            except Exception as ex:
+                r = {"error": f"{type(ex).__name__}: {ex}"}
+            if isinstance(r, dict):
+                for x in (r.get("results") or []):
+                    if isinstance(x, dict) and x.get("fired"):
+                        fired += 1
+            res.append({"bot": p.get("name"), "out": r})
+            time.sleep(0.4)          # paced: 73 bots would otherwise burst the API
+        out[sched] = res
+    print(json.dumps({"floors": floors, "fired": fired,
+                      "schedules": {k: len(v) for k, v in out.items()},
+                      "dry": dry}, indent=1))
+    return out
+
+
 def cmd_run(paths):
     if not paths:
         print("usage: tower.py run PROFILE.yaml [MORE.yaml]"); return
     for path in paths:
-        p = load_profile(path)
-        print(f"▶ running {os.path.basename(path)} ({p.get('engine')})")
-        out = run_profile(p)
-        print(out if isinstance(out,str) else json.dumps(out, indent=1, default=str)[:2000])
+        try:
+            p = load_profile(path)
+        except Exception as ex:
+            print(json.dumps({"profile": path, "error": f"{type(ex).__name__}: {ex}"}))
+            continue
+        print(f"▶ running {os.path.basename(path)} ({p.get('engine')})", file=sys.stderr)
+        try:
+            out = run_profile(p)
+        except Exception as ex:
+            out = {"profile": os.path.basename(path), "error": f"{type(ex).__name__}: {ex}"}
+        print(out if isinstance(out, str) else json.dumps(out, indent=1, default=str)[:2000])
 
 def cmd_cron_gen():
-    lines = ["# bot-tower generated crontab — paste into crontab -e"]
-    for path in sorted(glob.glob(os.path.join(ROOT,"profiles","*","*.yaml"))):
+    """One line per schedule group, not one per bot.
+
+    315 individual lines all fire at once; the 73 bots sharing */20 would race into
+    the Alpaca rate limit. Grouping means trade() runs them paced, in order.
+    """
+    from collections import defaultdict
+    groups = defaultdict(list)
+    for path in sorted(glob.glob(os.path.join(ROOT, "profiles", "*", "*.yaml"))):
         p = load_profile(path)
         sched = p.get("schedule")
-        if not sched: continue
-        lines.append(f"{sched} cd {ROOT} && /usr/bin/python3 tower.py run {path} >> logs/{os.path.basename(path)[:-5]}.log 2>&1")
+        if not sched:
+            continue
+        groups[sched].append(p)
+    lines = ["# bot-tower generated crontab — paste into crontab -e",
+             "# trade (paper) runs first so orders are already placed when analysis runs"]
+    for sched, bots in sorted(groups.items()):
+        floors = sorted({b.get("floor") for b in bots if b.get("floor")})
+        broker = [b for b in bots if b.get("engine") == "alpaca"]
+        if broker:
+            bfloors = sorted({b.get("floor") for b in broker})
+            lines.append(f"{sched} cd {ROOT} && /usr/bin/python3 tower.py trade "
+                         f"{' '.join(bfloors)} >> logs/trade.log 2>&1")
+        rest = [b for b in bots if b.get("engine") != "alpaca"]
+        if rest:
+            paths = " ".join(os.path.join(ROOT, "profiles", b["floor"], b["name"] + ".yaml")
+                             for b in rest)
+            lines.append(f"{sched} cd {ROOT} && /usr/bin/python3 tower.py run {paths} "
+                         f">> logs/{'-'.join(f.replace('_', '') for f in floors)}.log 2>&1")
     print("\n".join(lines))
+
+PROMOTE_MIN_SESSIONS = 60      # a rule cannot leave research below this sample
+PROMOTE_MIN_PF = 1.20          # nor below this profit factor
+
+
+def cmd_promote(floor=None, apply=False):
+    """Move rule-bearing bots from `research` to `paper` ONLY when their own
+    evidence block clears the gate. The evidence is measured (audit/b60*.json),
+    not asserted, which is the whole point: no rule ships on folklore."""
+    from collections import defaultdict
+    ok, blocked = [], []
+    for path in sorted(glob.glob(os.path.join(ROOT, "profiles", "*", "*.yaml"))):
+        p = load_profile(path)
+        if not p.get("rules") or p.get("mode") == "paper":
+            continue
+        if floor and p.get("floor") != floor:
+            continue
+        ev = p.get("evidence") or {}
+        s, pf = int(ev.get("sessions") or 0), float(ev.get("pf") or 0)
+        why = []
+        if s < PROMOTE_MIN_SESSIONS:
+            why.append(f"only {s} sessions (< {PROMOTE_MIN_SESSIONS})")
+        if pf < PROMOTE_MIN_PF:
+            why.append(f"PF {pf:.2f} (< {PROMOTE_MIN_PF})")
+        if ev.get("verdict") == "LOSES TO COSTS":
+            why.append("verdict LOSES TO COSTS")
+        (blocked if why else ok).append((path, p, ev, why))
+
+    for path, p, ev, why in ok:
+        print(f"PASS  {p.get('floor'):16} {p.get('name'):34} {ev.get('rule'):14} "
+              f"PF {ev.get('pf'):.2f} {ev.get('sessions')}s {ev.get('window')}")
+        if apply:
+            body = open(path).read().replace("mode: research", "mode: paper", 1)
+            open(path, "w").write(body)
+    for path, p, ev, why in blocked:
+        print(f"HOLD  {p.get('floor'):16} {p.get('name'):34} {ev.get('rule') or '-':14} "
+              f"PF {float(ev.get('pf') or 0):.2f} — {'; '.join(why)}")
+    print(f"\n{len(ok)} pass, {len(blocked)} held" + (" (applied)" if apply else " (dry, use --apply)"))
+    return ok, blocked
+
 
 def main():
     cmd = sys.argv[1] if len(sys.argv)>1 else "doctor"
@@ -76,7 +200,18 @@ def main():
     elif cmd=="list": cmd_list(sys.argv[2] if len(sys.argv)>2 else None)
     elif cmd=="run": cmd_run(sys.argv[2:])
     elif cmd=="cron-gen": cmd_cron_gen()
+    elif cmd=="trade": cmd_trade(sys.argv[2:] or None)
+    elif cmd=="promote":
+        rest = [a for a in sys.argv[2:] if not a.startswith("--")]
+        cmd_promote(rest[0] if rest else None, apply="--apply" in sys.argv)
     else: print(__doc__)
 
 if __name__=="__main__":
-    main()
+    try:
+        main()
+    except BrokenPipeError:      # `tower.py list | head` must not traceback
+        try:
+            sys.stdout.close()
+        except Exception:
+            pass
+        os._exit(0)

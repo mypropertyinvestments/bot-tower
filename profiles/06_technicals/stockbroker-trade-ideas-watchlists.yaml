@@ -1,8 +1,8 @@
 name: stockbroker-trade-ideas-watchlists
 title: Stockbroker · Trade ideas & watchlists
 floor: 06_technicals
-engine: detector
-mode: research
+engine: alpaca
+mode: paper
 description: Reviews your watchlist and drafts trade setups with a thesis, the risks,
   an invalidation point and a next step. Research only.
 origin:
@@ -11,11 +11,43 @@ origin:
   grok_bot: https://x.ai/bot/IeJQOfdKhFvaiGy1-sLaF
 source:
   kind: yahoo
-  symbol: COST
+  symbol: INTC
   range: 3mo
 schedule: '*/30 14-20 * * 1-5'
 rules:
-- indicator: ema_cross
-  fast: 20
-  slow: 50
+- indicator: gap_fade
+  k: 1.0
   side: long
+  if:
+    sma: 200
+    side: above
+- indicator: bb_break
+  period: 20
+  sd: 2
+  side: short
+  if:
+    sma: 200
+    side: below
+symbol: INTC
+risk:
+  notional_pct: 0.5
+  max_notional: 500
+  stop_loss_pct: 3
+  take_profit_pct: 6
+actions:
+- snapshot
+- signal
+- manage
+evidence:
+  rule: R_gap_long
+  side: long
+  window: 2y
+  sessions: 60
+  trades: 756
+  win_pct: 52.6
+  avg_pct: 0.353
+  pf: 1.406
+  max_dd_pct: 29.9
+  verdict: marginal
+  source: audit/b60*.json
+evidence_gate: pass

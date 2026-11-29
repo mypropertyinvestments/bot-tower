@@ -11,11 +11,11 @@ origin:
   grok_bot: https://x.ai/bot/d8O5qFdVTuffqePhAVd1J
 source:
   ciks:
-  - 0000354950
+  - '0001041130'
   forms:
   - 10-K
   - 10-Q
   - 8-K
   - '4'
-  symbol: HD
+  symbol: DIA
 schedule: 0 21 * * 1-5
