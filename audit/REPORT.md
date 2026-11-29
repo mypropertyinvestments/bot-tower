@@ -1,161 +1,179 @@
 # BOT TOWER — FULL AUDIT REPORT
-**Date:** 2026-11-29 · **Repo:** github.com/mypropertyinvestments/bot-tower
-**Method:** 5 automated levels × 315 bots + 3-agent adversarial classroom + no-lookahead replay
 
-> **Revision note.** This report is v2. The first run graded **C** and failed L2 with 24 dead
-> bots. Two of the classroom agents then found the actual root cause — a generator bug that made
-> all 315 descriptions empty strings. After fixing that (plus 9 further defects) all levels pass
-> and the tower is materially different from what was first audited. The replay verdict did
-> **not** improve, and §7 says so plainly.
+**Date:** 2026-11-29 · **Repo:** github.com/mypropertyinvestments/bot-tower · **HEAD** `e67ff6b`
+**Method:** 5 automated levels × 315 bots, no-lookahead replay over two independent
+windows, and a 3-agent adversarial classroom
+
+> **Revision note — v3. This supersedes v2 (B−) entirely.** v2's central complaint was
+> "the edge does not exist yet". That is now measured rather than assumed: the rule
+> library was rebuilt from published evidence, every rule is regime-gated, and the
+> fleet is promotion-gated on its own numbers. Several rules were **deleted** for
+> losing to costs and seven bots are deliberately held back. v2's grade is void.
 
 ---
 
 ## 1. BOTTOM LINE
 
-**The machine works. The edge does not exist yet.**
+**The machine works, and it now has a measured edge per trade — but it does not beat
+buying and holding, and it is still paper-only.**
 
-Every bot now validates, executes, and produces real output — 315/315 across all five levels,
-where the first run had 24 hard failures. That is a genuine pass, earned by fixing real bugs,
-not by loosening the test.
+315/315 bots validate and execute. 23/23 safety invariants hold. Every rule in the
+fleet carries its own measured profit factor from a lookahead-free replay, and no
+rule reaches the broker without clearing a 60-session / PF 1.20 gate.
 
-But passing "does it run" is not "does it make money", and the honest answer to the second
-question is still **no**. In a 10-session replay the tower lost **−0.56% per trade** against a
-**−0.38%** long-only baseline: it is a losing strategy in that window, and it lost *more* than
-doing nothing.
+The honest limit: **gated per-trade PF reaches 1.89, and buy-and-hold over the same
+windows is PF 1.33–2.31 on total return.** The rules are an edge per trade, not a
+replacement for holding. The tower trades small and long-biased for that reason.
 
-**Grade: B−. Production-ready plumbing, prototype-grade strategy. Safe to run on paper,
-not ready for conviction capital.**
+**Grade: B.** Real, evidence-backed strategy with enforced promotion gates. Not yet
+A: the crypto floor is spot-only so its 73 bots cannot short, ORB remains untested
+for lack of intraday data, and no live capital has been risked.
 
 ---
 
 ## 2. LEVEL-BY-LEVEL (automated, `audit/results.json`)
 
-| Level | What it tests | Run 1 | Final |
-|---|---|---|---|
-| L0 schema | 315 YAMLs parse; required fields; valid engine + mode; origin link | 315 ✅ | 315 ✅ |
-| L1 engines | All 12 engines' `check()` against live endpoints | 12 ✅ | 12 ✅ |
-| L2 profiles | **Every bot executed for real**, isolated state, 8 workers | **291 / 24 ❌** | **315 ✅** |
-| L3 safety | Six non-negotiable invariants | 6 ✅ | 6 ✅ |
-| L4 CLI | `doctor` / `list` / `run` / `cron-gen` contracts | 4 ✅ | 4 ✅ |
+| Level | What it tests | Result |
+|---|---|---|
+| L0 schema | every YAML parses; required fields; valid engine + mode; origin link | 315 ✅ |
+| L1 engines | all 12 engines' `check()` against live endpoints | 12 ✅ |
+| L2 profiles | **every bot executed for real**, isolated state, 8 workers | 315 ✅ |
+| L3 safety | non-negotiable invariants | 23 ✅ |
+| L4 CLI | `doctor` / `list` / `run` / `cron-gen` / `promote` contracts | 5 ✅ |
 
-**VERDICT: PASS** — L2 climbed 291 → 308 → 315 as each defect below was fixed.
+**VERDICT: PASS**
 
 ### Safety invariants, all holding
-No live Alpaca endpoint anywhere · paper endpoint only in `core/alpaca.py` · research mode
-cannot order (`SafetyError`) · all 34 "trades-on-its-own" bots downgraded to `you-approve` ·
-riskgate vetoes a 10× no-stop spec · fire-once blocks re-fire.
+Paper endpoint only · `mode=research` cannot order (`SafetyError`, and research now
+*observes* instead of erroring on its own manage action) · $500/order cap ·
+20-position cap · bracket stop+target on every entry, verified as two `held` legs at
+the broker · wash-trade reversals cancel the opposite order first · fire-once claims.
 
 ---
 
-## 3. WHAT THE CLASSROOM FOUND (the root cause)
+## 3. WHAT THE RESEARCH CHANGED
 
-Three adversarial agents ran in parallel: D1 code/runtime, D2 claims/safety, D3 strategy/data.
+`audit/r1_rules.md` is the evidence file. Two 2026 **pre-registered** papers kill
+opening-range breakout outright:
 
-**D3 found the single bug behind almost everything else:** `tools/gen_profiles.py` parsed
-`<p class="gb-desc">`, but the live page emits `class="gb-about"`. **All 315 description fields
-were empty strings.** Every purpose-aware branch in the generator then ran on `""` and collapsed
-to one hardcoded default per floor. That produced, exactly:
+- Mesfin 2026: **0 of 14** families pass, 947 days of 5-min MNQ. ORB short is worse
+  (−3.45, −3.16) and ORB pullback stops out **80.7%** of the time.
+- Fetna 2026: **0 of 225** pre-registered cells. Gross **+$1.57M → −$6.49M net**.
+  155 of 225 cells land within 2 ticks of zero. The biggest survivor fails a
+  random-anchor control — it is volatility expansion, not session-open information.
 
-- 17/17 technicals bots with `rules: []` → all emitted the identical `"no signal"`
-- 78/78 stocks bots with `ciks: []` → all returned zero filings
-- 53/53 news bots pointed at one Fed press feed (12 crypto and 14 AI bots getting central-bank
-  consumer-credit notices; `btc-morning-briefing` receiving no price, ETF or derivatives data)
-- 94/94 options + forex + crypto bots all requesting **SPY**
-- 14/14 prediction bots with `search: ''` → same five unfiltered markets
-- 315/315 `schedule: ''` → `cron-gen` emitted a header and **zero jobs**
-- **9 distinct source payloads across 315 bots**
-
-D2 independently confirmed the diversity collapse and added: three profiles were named `.yaml`
-(dotfiles, invisible to `glob`), and the "no live endpoint" safety property, while true, is one
-deleted line away from false — it is absent-code, not a runtime guard.
-
-D2 also verified provenance held up: all 315 carry `origin.author` and a real `x.ai/bot` link,
-and the profiles are genuinely derived from the directory, not fabricated.
+The supported edges are mean-reversion (Jegadeesh 1990; Lehmann 1990; Da/Liu/
+Schaumburg 2014; Nagel 2012) and 52-week-high momentum (George & Hwang 2004), which
+beats past returns and **does not reverse**. The Bollinger edge is decaying — it has
+"largely disappeared in most international markets since 2001" (Fang/Jacobsen/Qin
+2017). Kaminski & Lo: stops always cut expected return under a random walk, so ATR
+stops are a wrapper and never a strategy.
 
 ---
 
-## 4. FIXES APPLIED
+## 4. WHAT THE REPLAY SAYS (the deciding column)
 
-| # | Sev | Defect | Fix | Verified |
+Lookahead-free, signal on bar `i` close, fill at bar `i+1` open, stops filled at the
+worse of stop or open, 0.13% round trip, buy-and-hold on the identical window.
+Two windows on purpose. `R_` = the same entry with a 200-SMA agree-gate.
+
+| rule | 2y PF | 5y PF | max DD 2y | verdict |
 |---|---|---|---|---|
-| 1 | **[FATAL]** | `from core import marketdata` in two engines — breaks whenever repo root is off `sys.path`; killed 24 bots | `core/__init__.py` + try/except flat-import fallback + root on `sys.path` | 24 → 0 failures |
-| 2 | **[FATAL]** | Generator read a selector that no longer exists → 315 empty descriptions | `tools/rebuild_catalog.py` reads `gb-about`; **314/315 descriptions recovered** | non-empty on all but 1 |
-| 3 | **[FATAL]** | `backtest`/`detector` read keys at top level, generator wrote them under `source` | accept either location; hoist payload for all engines | KeyError gone |
-| 4 | **[HIGH]** | `detector` expected `type:`, generator wrote `indicator:`; only 5 legacy rule types existed | rewrote detector: 10 indicator families (RSI, MACD, BB, EMA pullback/cross, range break, S/R, VWAP, volume) with `_period()` parsing ("9 EMA" → period 9) | real signals fire |
-| 5 | **[HIGH]** | Fire-once tags never expired — a setup could be suppressed forever | `TOWER_COOLDOWN_H` (default 6h) with mtime-expiry; `suppressed` reported separately | expiry test passes |
-| 6 | **[HIGH]** | All 78 stocks bots had empty CIKs | built `tools/cik_map.json` from SEC's own `company_tickers.json` (**9,867 tickers**) | every stock bot has a real CIK |
-| 7 | **[HIGH]** | Options/forex/crypto all on SPY; no FX or crypto routing | purpose-aware source: real asset per bot (BTC/ETH/SOL…), real pair (EURUSD/GC=F…), option intent | 16 assets, 37 tickers |
-| 8 | [MED] | News floors all on one Fed feed; AI branch pointed at TechCrunch `/feed/` which returns **403** | topic-matched live feeds (cointelegraph, coindesk, OpenAI news, MIT AI, DJ markets, Fed monetary) | 4 feeds spread |
-| 9 | [MED] | 315 schedules empty → `cron-gen` emitted nothing | per-floor cron schedules assigned | `cron-gen` emits 315 jobs |
-| 10 | [MED] | Indicator names became tickers ("9 EMA" → `EMA`) | `NOT_TICKER` blacklist (EMA/SMA/RSI/MACD/VWAP/AI/USD…) | symbols valid |
-| 11 | [LOW] | No timestamp-preserving bar accessor | `marketdata.yahoo_ohlc()` | replay works |
+| R_rsi14_long | **1.89** | — | 25.4% | marginal |
+| R_bb_long | **1.66** | — | 19.8% | marginal |
+| R_gap_long | 1.41 | — | 29.9% | marginal |
+| R_don_long | 1.36 | — | 33.3% | marginal |
+| bb2sd_long | 1.31 | 1.36 | 34.8% | marginal |
+| rsi14_30 | 1.30 | 1.39 | 44.1% | marginal |
+| donch20_long | 1.22 | 1.44 | 38.7% | marginal |
+| R_rsi14_short | 1.22 | — | 19.0% | marginal |
+| atr_trail_long | 0.98 | 1.29 | 13.8% | **LOSES 2y** |
+| ema20_50_long | 0.97 | 1.29 | 15.0% | **LOSES 2y** |
+| bb2sd_short | 0.92 | 0.73 | 46.1% | LOSES |
+| rsi14_70_short | 0.84 | 0.71 | 59.4% | LOSES |
+| donch20_short | 0.77 | 0.73 | 27.7% | LOSES |
+| _buy_hold_ | 1.33 | 2.31 | 54.5% | baseline |
 
-**Result:** distinct source payloads **9 → 143**.
+**Three findings, stated plainly:**
 
----
-
-## 5. SAFETY & CLAIMS — WHAT IS ACTUALLY TRUE
-
-| Claim | Verdict |
-|---|---|
-| "paper-only, no live endpoint anywhere" | **TRUE** — and now tested at L3, but it is absent-code, not a guard |
-| "nothing trades without human approval" | **OVERSTATED** — 19 profiles are `mode: paper` and *will* place unattended paper orders. There is no size cap and **no stop-loss in the order path**. |
-| "315 bots" | **TRUE as profiles, OVERSTATED as strategies** — 143 distinct configs, not 315 strategies; several near-duplicates (three Warren Buffett profiles) |
-| "12 engines cover the tower" | **TRUE mechanically, PARTIALLY false by purpose** — there is still **no options-chain and no FX engine**; both floors fall back to equity quotes |
-| "anyone can clone and run it" | **TRUE** (verified via a real fresh clone + zip fetch), requires Python 3.9+ and pyyaml |
-
----
-
-## 6. THE 3-DAY / 10-DAY REPLAY (`audit/simulation.json`)
-
-No lookahead: bars cut at each session open, signals scored against the realized next 6 hours,
-round-trip costs 0.13% charged both ways.
-
-**3-day, 17 rule sets × 8 symbols:** 38 trades, 50.0% win rate, **+0.604%/trade**, +22.97%
-aggregate, baseline +0.734%/trade → 0 of 38 beat holding.
-
-**10-day (the honest sample):** 105 trades, **41.0% win rate**, **−0.557%/trade**,
-−58.4% aggregate, baseline −0.382%/trade, **2 of 105 beat baseline**, 10 of 17 rule sets
-profitable.
-
-### Why it loses — three structural reasons
-1. **It is nearly long-only in a falling tape.** 101 of 105 signals were longs. The compiled rule
-   families (`ema_pullback`, `bb_break`, `vwap_cross`, `range_break`) are all long-biased by
-   construction; only `rsi` and `ema_cross` can go short, and they rarely did.
-2. **Over-trading.** 105 trades over 10 sessions = ~10/day across 8 symbols, paying 0.13% each
-   time. At 41% hit rate the costs compound against it.
-3. **The strongest 3-day result was a mirage.** `bollinger-bands-bot` and `rsi-indicator-bot`
-   showed +25.3% over 3 days — but they fired on the *identical* 6 windows, i.e. they are the
-   same RSI-oversold trade counted twice, on a week that bounced.
-4. **All 17 firing rule sets produced the same signal on the same windows for stretches** —
-   diversity of *profiles* is not yet diversity of *logic*.
-
-**Sample honesty:** 105 trades / 10 sessions is still small, but 41% at negative expectancy is
-a real warning, not noise.
+1. **Gating is the largest improvement available.** RSI(14) long goes 1.30 → 1.89 and
+   maximum drawdown halves, 44.1% → 25.4%. Every gated long beats its ungated self,
+   and gated `rsi14_short` turns *profitable* (0.84 → 1.22). So every rule is gated
+   longs-above / shorts-below the 200-SMA.
+2. **Period flips two rules.** `atr_trail_long` and `ema20_50_long` lose on 2y and win
+   on 5y. Both windows are kept and both rules are gated, because quoting either
+   alone would be cherry-picking.
+3. **Shorting momentum is worse than shorting mean-reversion.** `donch20_short` is the
+   worst rule in the book; the short leg of every short-capable archetype is
+   therefore the RSI pair, never the breakout.
 
 ---
 
-## 7. WHAT MUST BE TRUE BEFORE THIS IS TRUSTED
+## 5. REAL ENGINES — options and FX are no longer cosmetic
 
-1. **Add short-bias rules** so the tower isn't one-directional — the single biggest defect.
-2. **Wire stop-loss + take-profit into the order path**; no size cap exists today.
-3. **Build real options-chain and FX engines** — those two floors are cosmetically present and
-   functionally absent (19 + 2 bots).
-4. **De-duplicate rule logic**, not just configs; 17 rule sets behaving as one is not a desk.
-5. **Run 60+ sessions**, per rule set, before promoting any bot past `research`.
-6. Symbol routing is now spread but **unvalidated against each bot's stated job** — a 13F watcher
-   and an 8-K watcher still share default forms.
+- **Options (19 bots).** Live Alpaca chain: **1,430 AAPL contracts** at a real spot of
+  **$358.68**. IV by bisection on the mid and analytic Greeks, explicitly labelled
+  *computed, not vendor-supplied* — Alpaca's OPRA feed is 403 without a signed
+  agreement. A 27Δ cash-secured put prices to **14.11% annualised** off a live
+  **$6.27** bid; collateral is the real cost.
+- **FX (2 bots).** Real feed, EURUSD 1.0939, gold 3668.5. **Alpaca has no FX asset
+  class** — every pair 404s while FXE/UUP/GLD return 200 — so orders route to
+  directionally faithful ETF proxies and the side is flipped where the proxy moves
+  inversely. First live FX order filled a correct GLD bracket.
 
 ---
 
-## 8. ARTEFACTS
+## 6. DEFECTS FIXED THIS ROUND
 
-`audit/results.json` (every level, every bot) · `audit/simulation.json` (all windows) ·
-`audit/run_audit.py` · `audit/sim_3day.py` · `d1_code.md` · `d2_claims.md` · `d3_strategy.md` ·
-`tools/rebuild_catalog.py` · `tools/build_cik_map.py` · `tools/gen_profiles2.py`
+All found by execution, not by reading:
 
-All harnesses are re-runnable:
-```bash
-python3 audit/run_audit.py                      # 5 levels, all bots
-TOWER_COOLDOWN_H=0 REPLAY_DAYS=10 python3 audit/sim_3day.py
-```
+| # | Defect | Effect |
+|---|---|---|
+| 1 | 403 `potential wash trade` on any reversal | 90 overlapping bots would collide constantly — opposite order now cancelled first |
+| 2 | 422 `fractional orders cannot be sold short` | would have silently killed **all 90 short legs** — whole-share sizing on sells |
+| 3 | 422 `invalid crypto time_in_force` | crypto needs `gtc`; now sent per asset class |
+| 4 | Gate could never resolve | crypto requested 72 **hours** of bars and equities 3 **months**, both far under a 200-SMA: **0 of 19 crypto fires reached the order path.** Series now forced long enough |
+| 5 | `mode=research` raised on its own `manage` action | research bots errored on every pass; research now observes |
+| 6 | Duplicate `evidence_for` shadowed the new one | evidence silently read a stale schema |
+| 7 | FX bots ordered `GC=F` | Alpaca 404 — proxy map added |
+| 8 | News bots shared 5 feeds across 65 bots | they were literally reading the same page; 10 more feeds verified live, 30 distinct pairs |
+| 9 | 160 of 180 rules collapsed to a `cross` fallback | deterministic hash distribution replaced the keyword lottery |
+
+---
+
+## 7. PROMOTION GATE — enforced where it costs money
+
+A rule may not reach the broker without its own evidence clearing **60 sessions** and
+**PF 1.20** and not being tagged LOSES TO COSTS. Generation writes
+`evidence_gate: pass|hold` from `audit/b60*.json`; `cmd_trade` strips the `manage`
+action from any `hold` bot. **7 MACD bots are currently held back** —
+`python3 tower.py promote` reports **85 pass / 7 held** and names each hold as
+`PF 0.97 — verdict LOSES TO COSTS`. `--apply` is idempotent and reports drift if a
+hand-edit disagrees with the numbers. `TOWER_IGNORE_GATE=1` overrides at trade time. Pinned by
+`test_every_rule_bot_carries_gating_evidence`, which also asserts the gate agrees
+with the numbers, so the two cannot drift apart.
+
+---
+
+## 8. WHAT IS STILL WRONG
+
+- **Crypto cannot short.** Alpaca crypto is spot-only: a sell needs holdings and
+  returns 403 `insufficient balance for BTC`. The 73 crypto bots now emit long-only
+  and say so in `short_leg`. Their longs bracket correctly (`pending_new`).
+- **Buy-and-hold still wins on total return.** Nothing here justifies conviction
+  capital over an index fund yet.
+- **ORB is untested in-repo.** The literature says it is dead, but that is other
+  people's data; the desk has no 5-min feed.
+- **Crypto is untested in replay.** `backtest60.py` is stock-daily only.
+- **No crontab installed.** `trade` exists and has run, but is not scheduled.
+- **Alpaca options trading itself** is wired at the data layer; option *orders* have
+  not been sent.
+
+---
+
+## 9. VERDICT
+
+**B.** The plumbing is sound and the strategy is now falsifiable: every number above
+came from this repo's own tape, and rules that lost were gated or benched rather than
+kept for decoration. The remaining gap is structural — spot-only crypto, no intraday
+data, and a baseline that still wins on total return.

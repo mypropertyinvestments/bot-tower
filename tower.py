@@ -159,14 +159,18 @@ PROMOTE_MIN_PF = 1.20          # nor below this profit factor
 
 
 def cmd_promote(floor=None, apply=False):
-    """Move rule-bearing bots from `research` to `paper` ONLY when their own
-    evidence block clears the gate. The evidence is measured (audit/b60*.json),
-    not asserted, which is the whole point: no rule ships on folklore."""
+    """Audit every rule bot against its own evidence block and hold the ones that
+    cannot justify a broker order. The evidence is measured (audit/b60*.json), not
+    asserted, which is the whole point: no rule ships on folklore.
+
+    Without --apply this is read-only and reports the fleet's gate state. With
+    --apply it rewrites `evidence_gate` and reports any drift from the numbers,
+    which is the check that would catch a hand-edit."""
     from collections import defaultdict
     ok, blocked = [], []
     for path in sorted(glob.glob(os.path.join(ROOT, "profiles", "*", "*.yaml"))):
         p = load_profile(path)
-        if not p.get("rules") or p.get("mode") == "paper":
+        if not p.get("rules"):
             continue
         if floor and p.get("floor") != floor:
             continue
@@ -179,12 +183,20 @@ def cmd_promote(floor=None, apply=False):
             why.append(f"PF {pf:.2f} (< {PROMOTE_MIN_PF})")
         if ev.get("verdict") == "LOSES TO COSTS":
             why.append("verdict LOSES TO COSTS")
-        (blocked if why else ok).append((path, p, ev, why))
+        want = "hold" if why else "pass"
+        if p.get("evidence_gate") != want:
+            why.append(f"gate says {p.get('evidence_gate')} but numbers say {want}")
+        (blocked if want == "hold" else ok).append((path, p, ev, why))
 
     for path, p, ev, why in ok:
         print(f"PASS  {p.get('floor'):16} {p.get('name'):34} {ev.get('rule'):14} "
               f"PF {ev.get('pf'):.2f} {ev.get('sessions')}s {ev.get('window')}")
         if apply:
+            q = {k: v for k, v in p.items() if k != "_path"}
+            q["evidence_gate"] = "pass"
+            q.pop("blocked_by", None)
+            with open(path, "w") as f:
+                yaml.safe_dump(q, f, sort_keys=False, allow_unicode=True)
             body = open(path).read().replace("mode: research", "mode: paper", 1)
             open(path, "w").write(body)
     for path, p, ev, why in blocked:
