@@ -147,6 +147,9 @@ All found by execution, not by reading:
 | 12 | Empty price data raised `IndexError` from a "never raises" function | one silent feed killed the bot mid-loop |
 | 13 | The evidence gate stripped only `manage` | a held bot carrying `buy:`/`option:*` still traded gated-off |
 | 14 | L3 "ran" the safety suite by calling functions directly | every fixture-taking test was silently skipped; now runs real pytest |
+| 15 | Coverage was measured by **quantity only** | one full-size take passed as "protected" with **no stop at all** — ADA sat naked to the downside |
+| 16 | Protection rebuild used the full position size | each leg re-reserved the whole position, so the second 403'd on `insufficient balance` |
+| 17 | Same-side entries **stacked** while cash markets were shut | every pass re-placed the identical order; HD reached **10**, so one fill would have opened 10x the intended size |
 
 ---
 
