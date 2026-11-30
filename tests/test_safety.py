@@ -398,3 +398,83 @@ def test_evidence_gate_blocks_every_order_action():
         assert tower._is_order_action(a), a
     for a in ("snapshot", "signal", "quote:SPY"):
         assert not tower._is_order_action(a), a
+
+
+def test_sync_protection_requires_both_leg_types(monkeypatch):
+    """A full-size take with no stop used to pass the coverage test, leaving the
+    position naked to the downside (ADA did exactly this)."""
+    import alpaca
+
+    placed = []
+    monkeypatch.setattr(alpaca, "positions", lambda: [
+        {"symbol": "ADAUSD", "qty": "100", "qty_available": "0.0",
+         "avg_entry_price": "1.0"}])
+    # only a take rests -> must rebuild, not skip
+    monkeypatch.setattr(alpaca, "orders", lambda: [
+        {"id": "t1", "symbol": "ADA/USD", "side": "sell", "type": "limit",
+         "status": "new", "qty": "100", "limit_price": "1.06"}])
+    monkeypatch.setattr(alpaca, "cancel_order", lambda oid: placed.append(("cancel", oid)))
+    monkeypatch.setattr(alpaca, "_protect_crypto",
+                        lambda sym, side, qty, px, sl, tp: placed.append(("pair", qty))
+                        or {"stop": "s", "take": "t"})
+    out = alpaca.sync_protection()
+    assert [p[0] for p in placed] == ["cancel", "pair"], placed
+    assert placed[1][1] == 100.0, "pair must cover the full position"
+    assert out and out[0]["symbol"] == "ADAUSD"
+
+
+def test_sync_protection_is_a_noop_when_converged(monkeypatch):
+    """Both legs present and nothing free means done — repeated passes must not
+    churn the book (every call costs two cancels and two places)."""
+    import alpaca
+    monkeypatch.setattr(alpaca, "positions", lambda: [
+        {"symbol": "BTCUSD", "qty": "1", "qty_available": "0.0",
+         "avg_entry_price": "100"}])
+    monkeypatch.setattr(alpaca, "orders", lambda: [
+        {"id": "s", "symbol": "BTC/USD", "side": "sell", "type": "stop_limit",
+         "status": "new", "qty": "0.5", "stop_price": "97"},
+        {"id": "t", "symbol": "BTC/USD", "side": "sell", "type": "limit",
+         "status": "new", "qty": "0.5", "limit_price": "106"}])
+    monkeypatch.setattr(alpaca, "cancel_order",
+                        lambda oid: pytest.fail(f"unexpected cancel {oid}"))
+    assert alpaca.sync_protection() == []
+
+
+def test_duplicate_same_size_entry_is_not_stacked(monkeypatch, tmp_path):
+    """The market being shut let one rule re-place the same order every pass and
+    HD reached TEN identical buys. Same side AND same size must be skipped."""
+    import alpaca
+
+    class P:
+        def __init__(self, d): self._d = d
+        def read(self): return json.dumps(self._d).encode()
+        def __enter__(self): return self
+        def __exit__(self, *a): return False
+
+    monkeypatch.setattr(alpaca, "_closes", lambda *a, **k: [100.0 + (i % 5)
+                                                           for i in range(260)])
+    monkeypatch.setattr(alpaca, "_last", lambda s: 100.0)
+    # own tag state, else a previous real run's cooldown claim swallows the fire.
+    # NB: `_signal` does `from core import detector`, so patch THAT module object.
+    import core.detector as _det
+    monkeypatch.setattr(_det, "STATE", str(tmp_path))
+    monkeypatch.setattr(alpaca, "account",
+                        lambda: {"equity": "100000", "cash": "100000"})
+    monkeypatch.setattr(alpaca, "positions", lambda: [])
+    monkeypatch.setattr(alpaca, "orders", lambda: [
+        {"id": "z", "symbol": "HD", "side": "buy", "type": "market",
+         "status": "accepted", "qty": "3"}])
+
+    fired = []
+    monkeypatch.setattr(alpaca, "market_order_notional",
+                        lambda s, side, n, m, *a: fired.append(n) or {"id": "new"})
+
+    # price ~100-104 and a $300 cap size this to ~3 shares, matching the resting
+    # order below — so this tests the SIZE comparison, not just the side
+    p = {"name": "dup-probe", "symbol": "HD", "mode": "paper",
+         "rules": [{"type": "rsi", "indicator": "rsi", "period": 14,
+                    "op": "lt", "value": 101, "side": "long"}],
+         "risk": {"notional_pct": 1, "max_notional": 303}}
+    r = alpaca._signal(p, "HD", p["risk"], "paper")
+    assert "already resting" in str(r.get("skipped")), r
+    assert not fired

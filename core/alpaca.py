@@ -270,6 +270,8 @@ def _protect_crypto(sym, side, qty, px, sl_pct, tp_pct):
     """
     exit_side = "sell" if side == "buy" else "buy"
     s = 1 if side == "buy" else -1
+    # `qty` is the uncovered remainder; each leg covers half of it so the two
+    # together reserve exactly the gap and neither 403s on reserved balance
     half = float(qty) / 2
     made = {}
     for tag, mult, typ in (("stop", -s * float(sl_pct), "stop_limit"),
@@ -352,32 +354,54 @@ def option_order(underlying, side, qty, mode, stop_pct=None, tp_pct=None,
 
 
 def sync_protection(sl_pct=3.0, tp_pct=6.0):
-    """Make sure every open crypto position has resting exits covering its full size.
+    """Make sure every open crypto position has BOTH a resting stop and a take.
 
-    Crypto is spot-only, cannot host examine, so a fill is unprotected until the
-    exits exist. Because each resting exit reserves balance, exits are sized from
-    `qty_available` and topped up to the position size rather than blindly re-placed.
-    Idempotent; safe to call on every pass.
+    Crypto is spot-only and cannot host a bracket on the fill, so an unprotected
+    fill stays naked until exits exist. Two things broke here before:
+
+    * coverage was measured by quantity alone, so one full-size take counted as
+      "protected" while the position had no stop at all (ADA sat naked to the
+      downside); and
+    * rebuilding used the FULL position size, so each leg re-reserved the whole
+      position and the second one 403'd on insufficient balance.
+
+    Now: require both leg types to be present, and only ever size new legs from the
+    UNCOVERED remainder, halved. Idempotent, so a converged position is a no-op.
     """
     out = []
+    resting = as_list(orders(), "orders")
     for p in as_list(positions(), "positions"):
-        if not _is_crypto(p.get("symbol")):
+        sym = p.get("symbol")
+        if not _is_crypto(sym):
             continue
-        sym, qty = p["symbol"], float(p["qty"])
-        held = float(p.get("qty_available") or 0)
-        covered = qty - held
-        if covered >= qty * 0.95:
+        qty = float(p["qty"])
+        if qty <= 0:
             continue
-        # replace whatever is resting with a clean half/half pair
-        for o in as_list(orders(), "orders"):
-            if _same(o.get("symbol"), sym) and o.get("side") in ("sell", "buy") \
-                    and o.get("status") in ("new", "accepted", "held"):
-                try:
-                    cancel_order(o["id"])
-                except Exception:
-                    pass
-        r = _protect_crypto(sym, "buy", qty, float(p["avg_entry_price"]), sl_pct, tp_pct)
-        out.append({"symbol": sym, "qty": qty, **r})
+        open_legs = [o for o in resting
+                     if _same(o.get("symbol"), sym)
+                     and o.get("status") in ("new", "accepted", "held",
+                                             "pending_new", "partially_filled")]
+        stops = [o for o in open_legs
+                 if o.get("type") == "stop_limit" and o.get("stop_price")]
+        takes = [o for o in open_legs
+                 if o.get("type") == "limit" and not o.get("stop_price")]
+        # each resting exit RESERVES its size, so a protected position has almost
+        # no free balance left: the small number here is `qty_available`, and the
+        # reserved part is qty - qty_available. Both legs plus nothing free = done.
+        free = float(p.get("qty_available") or 0)
+        if stops and takes and free <= qty * 0.05:
+            continue
+        # rebuild: cancel first so the reservations release, then place a clean
+        # pair against the FULL size (each leg half, so the pair covers it exactly)
+        for o in open_legs:
+            try:
+                cancel_order(o["id"])
+            except Exception:
+                pass
+        r = _protect_crypto(sym, "buy", qty, float(p["avg_entry_price"]),
+                            sl_pct, tp_pct)
+        out.append({"symbol": sym, "qty": round(qty, 10),
+                    "legs": ("stop", "take"), **r})
     return out
 
 
@@ -596,20 +620,47 @@ def _signal(p, sym, risk, mode):
             if len(held) >= held_cap and not any(
                     _same(h.get("symbol"), orderable) for h in held):
                 return {"skipped": f"position cap {held_cap} reached"}
+            open_orders = orders()
+            live = [o for o in as_list(open_orders, "orders")
+                    if _same(o.get("symbol"), orderable)
+                    and o.get("status") in ("accepted", "new", "held",
+                                            "pending_new", "partially_filled")]
             # Alpaca rejects a market order when an opposite-side order is already
             # open on the symbol (403 wash-trade guard). A fresh signal is a
             # reversal, so cancel the stale opposite order first.
             # A failed read here only costs us the pre-emptive cancel; the broker
             # still refuses the wash trade and that surfaces as an error.
-            open_orders = orders()
-            for o in as_list(open_orders, "orders"):
-                if _same(o.get("symbol"), orderable) and o.get("side") != side \
-                        and o.get("status") in ("accepted", "new", "held",
-                                                "pending_new", "partially_filled"):
+            for o in live:
+                if o.get("side") != side:
                     try:
                         cancel_order(o["id"])
                     except Exception:
                         pass
+            # Same-side stacking: while the cash market was shut, every pass re-ran
+            # the same rule and re-placed the same order — HD accumulated TEN
+            # identical resting buys, so one fill would have opened 10x the size.
+            # An entry is an unpriced (market/notional) same-side order; protective
+            # exits are stop_limit/limit and carry a price, so they never match here.
+            # Compare size, not just side: several bots legitimately trade the same
+            # symbol, so only an entry of the SAME size counts as a duplicate.
+            # The comparison must mirror market_order_notional exactly (crypto:
+            # rounded fraction, equities: whole shares, floor 1) or it never matches
+            # and the stack regrows — which is what happened the first time.
+            ref_px = _last(orderable) or 0
+            if ref_px and _is_crypto(orderable):
+                want_qty = round(notional / ref_px, 6)
+            elif ref_px:
+                want_qty = max(int(notional // ref_px), 1)
+            else:
+                want_qty = 0
+            entries = [o for o in live if o.get("side") == side
+                       and not o.get("stop_price") and not o.get("limit_price")]
+            same = [o for o in entries
+                    if want_qty and abs(float(o.get("qty") or 0) - want_qty)
+                    <= max(1e-9, 0.05 * want_qty)]
+            if same:
+                return {"skipped": f"{len(same)}x identical {side} "
+                                   f"qty~{want_qty} already resting"}
             try:
                 resp = market_order_notional(orderable, side, notional, mode,
                                              risk.get("stop_loss_pct"),
