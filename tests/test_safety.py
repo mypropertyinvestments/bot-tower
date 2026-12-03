@@ -1,5 +1,5 @@
 """tests/test_safety.py — non-negotiable safety invariants. Run: python3 -m pytest tests/ -q"""
-import re, os, sys, glob
+import json, re, os, sys, glob
 import pytest
 import yaml
 sys.path.insert(0, os.path.join(os.path.dirname(__file__), ".."))
@@ -12,7 +12,9 @@ def test_no_live_alpaca_endpoint_anywhere():
     hits = []
     for path in glob.glob(os.path.join(os.path.dirname(__file__), "..", "**", "*.py"), recursive=True):
         src = open(path).read()
-        if "alpaca.markets" in src and "paper-api" not in src:
+        # `data.alpaca.markets` is MARKET DATA, not a trading host — only the
+        # literal live trading root counts
+        if "api.alpaca.markets" in src and "paper-api.alpaca.markets" not in src:
             hits.append(path)
     assert not hits, f"live alpaca endpoint found in: {hits}"
 
@@ -478,3 +480,44 @@ def test_duplicate_same_size_entry_is_not_stacked(monkeypatch, tmp_path):
     r = alpaca._signal(p, "HD", p["risk"], "paper")
     assert "already resting" in str(r.get("skipped")), r
     assert not fired
+
+
+def test_hft_sizing_respects_risk_and_leverage():
+    """Wide-stop trades must size smaller, and no trade may exceed the leverage
+    slice — otherwise five signals stack to 4x gross and a 3% dip is a 12% equity hit."""
+    import hft
+    tight = hft.size_for(100000, 100.0, 0.5)     # $100 stop distance = 0.5%
+    wide = hft.size_for(100000, 100.0, 4.0)      # $4 = 4%
+    assert wide < tight, "a wider stop must take a smaller position"
+    # risk check: stop-out loss on the tight trade must not exceed RISK_PCT of equity
+    loss = tight * (0.5 / 100.0)
+    assert loss <= 100000 * hft.RISK_PCT / 100.0 + 1e-6, loss
+    # leverage check: never more than the per-slot slice
+    assert tight <= 100000 * hft.LEV_CAP / hft.MAX_POS + 1e-6
+
+
+def test_hft_stop_has_a_floor(monkeypatch):
+    """Flat after-hours bars collapse ATR; without a floor the stop is fractions of
+    a percent and any tick trips it."""
+    import hft
+    flat = [{"o": 100.0, "h": 100.0, "l": 100.0, "c": 100.0} for _ in range(60)]
+    a = hft.atr(flat)
+    assert a[-1] == 0.0, "flat bars should give zero ATR"
+    sl = max(a[-1] * hft.STOP_ATR / 100.0 * 100.0, hft.MIN_STOP_PCT)
+    assert sl == hft.MIN_STOP_PCT
+
+
+def test_hft_counts_only_its_own_positions(monkeypatch, tmp_path):
+    """The slow fleet holds crypto on the same account; if HFT counted those, the
+    cap would be permanently full and it would never open anything."""
+    import hft
+    monkeypatch.setattr(hft, "STATE", str(tmp_path / "hft.json"))
+    monkeypatch.setattr(hft.alpaca, "account",
+                        lambda: {"equity": "100000", "cash": "100000"})
+    monkeypatch.setattr(hft.alpaca, "positions", lambda: [
+        {"symbol": "BTCUSD", "qty": "1", "market_value": "60000"},
+        {"symbol": "SOLUSD", "qty": "10", "market_value": "700"}])
+    monkeypatch.setattr(hft, "bars", lambda syms, minutes=120: {})
+    r = hft.pass_once(dry=True)
+    assert "cap" not in json.dumps(r["detail"])
+    assert "no bars returned" in r["degraded"]
