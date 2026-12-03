@@ -521,3 +521,27 @@ def test_hft_counts_only_its_own_positions(monkeypatch, tmp_path):
     r = hft.pass_once(dry=True)
     assert "cap" not in json.dumps(r["detail"])
     assert "no bars returned" in r["degraded"]
+
+
+def test_hft_does_not_stack_a_queued_entry(monkeypatch, tmp_path):
+    """Outside the session a market order stays unfilled, so keying the watch list
+    off positions alone made every 2-minute pass place another copy (TSLA got two in
+    ten minutes). A working entry must suppress the symbol."""
+    import hft
+    monkeypatch.setattr(hft, "STATE", str(tmp_path / "hft.json"))
+    monkeypatch.setattr(hft.alpaca, "account",
+                        lambda: {"equity": "100000", "cash": "100000"})
+    monkeypatch.setattr(hft.alpaca, "positions", lambda: [])
+    monkeypatch.setattr(hft.alpaca, "orders", lambda: [
+        {"id": "q1", "symbol": "TSLA", "side": "buy", "type": "market",
+         "status": "accepted", "qty": "10"}])
+    # TSLA is oversold and would otherwise fire
+    rows = [{"o": 100.0, "h": 100.5, "l": 99.5, "c": 99.6 - (i % 3) * 0.1}
+            for i in range(80)]
+    monkeypatch.setattr(hft, "bars", lambda syms, minutes=120: {"TSLA": rows})
+    monkeypatch.setattr(hft, "WATCH", ["TSLA"])
+    placed = []
+    monkeypatch.setattr(hft.alpaca, "market_order_notional",
+                        lambda *a, **k: placed.append(a) or {"id": "x"})
+    r = hft.pass_once(dry=False)
+    assert not placed, f"should not re-place while an entry is working: {r}"

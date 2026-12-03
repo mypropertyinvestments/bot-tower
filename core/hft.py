@@ -198,7 +198,13 @@ def pass_once(dry=False):
         save_state(state)
         return out
 
-    held = {p.get("symbol") for p in open_pos}
+    # A queued order is not a position yet: outside the session a market order sits
+    # unfilled, so keying only off held positions made every 2-minute pass place
+    # ANOTHER copy of the same entry (TSLA got two in ten minutes). Skip any symbol
+    # that already has a working entry or a recorded one.
+    live_syms = {o.get("symbol") for o in alpaca.as_list(alpaca.orders(), "orders")
+                 if o.get("status") in ("accepted", "new", "held", "pending_new")}
+    held = {p.get("symbol") for p in open_pos} | live_syms
     watch = [s for s in WATCH if s and s not in held]
     if not watch:
         save_state(state)

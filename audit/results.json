@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-03T04:00:14Z",
+ "ts": "2026-12-03T04:04:09Z",
  "L0_schema": [
   {
    "file": "profiles/01_desks/agentic-trader-starter.yaml",
@@ -1581,12 +1581,12 @@
   {
    "engine": "alpaca",
    "ok": true,
-   "status": "paper account PA3RLB9ELN25 equity $102,872.74"
+   "status": "paper account PA3RLB9ELN25 equity $102,879.25"
   },
   {
    "engine": "marketdata",
    "ok": true,
-   "status": "XAG $45.785999"
+   "status": "XAG $45.769001"
   },
   {
    "engine": "macro",
@@ -1606,7 +1606,7 @@
   {
    "engine": "onchain",
    "ok": true,
-   "status": "Solana epoch 1103 slot 476828716"
+   "status": "Solana epoch 1103 slot 476829802"
   },
   {
    "engine": "backtest",
@@ -1646,7 +1646,7 @@
    "floor": "01_desks",
    "mode": "research",
    "ok": true,
-   "secs": 0.01,
+   "secs": 0.0,
    "status": "ok",
    "out": "{\"topic\": \"market\", \"seats\": {\"macro\": \"[template] macro sees no decisive edge; bias NEUTRAL; risk = regime change.\", \"technicals\": \"[template] technicals sees no decisive edge; bias NEUTRAL; risk = regime change.\", \"flows\": \"[template] flows sees no decisive edge; bias NEUTRAL; risk = regime change.\", \"risk\": \"[template] risk sees no decisive edge; bias NEUTRAL; risk = regime change.\"}, \"tally\": "
   },
@@ -1676,7 +1676,7 @@
    "floor": "01_desks",
    "mode": "research",
    "ok": true,
-   "secs": 0.01,
+   "secs": 0.0,
    "status": "ok",
    "out": "{\"topic\": \"market\", \"seats\": {\"macro\": \"[template] macro sees no decisive edge; bias NEUTRAL; risk = regime change.\", \"technicals\": \"[template] technicals sees no decisive edge; bias NEUTRAL; risk = regime change.\", \"flows\": \"[template] flows sees no decisive edge; bias NEUTRAL; risk = regime change.\", \"risk\": \"[template] risk sees no decisive edge; bias NEUTRAL; risk = regime change.\"}, \"tally\": "
   },
@@ -1696,7 +1696,7 @@
    "floor": "01_desks",
    "mode": "research",
    "ok": true,
-   "secs": 0.0,
+   "secs": 0.01,
    "status": "ok",
    "out": "{\"topic\": \"market\", \"seats\": {\"macro\": \"[template] macro sees no decisive edge; bias NEUTRAL; risk = regime change.\", \"technicals\": \"[template] technicals sees no decisive edge; bias NEUTRAL; risk = regime change.\", \"flows\": \"[template] flows sees no decisive edge; bias NEUTRAL; risk = regime change.\", \"risk\": \"[template] risk sees no decisive edge; bias NEUTRAL; risk = regime change.\"}, \"tally\": "
   },
@@ -1726,7 +1726,7 @@
    "floor": "01_desks",
    "mode": "paper",
    "ok": true,
-   "secs": 0.01,
+   "secs": 0.0,
    "status": "ok",
    "out": "{\"topic\": \"market\", \"seats\": {\"macro\": \"[template] macro sees no decisive edge; bias NEUTRAL; risk = regime change.\", \"technicals\": \"[template] technicals sees no decisive edge; bias NEUTRAL; risk = regime change.\", \"flows\": \"[template] flows sees no decisive edge; bias NEUTRAL; risk = regime change.\", \"risk\": \"[template] risk sees no decisive edge; bias NEUTRAL; risk = regime change.\"}, \"tally\": "
   },
@@ -1736,7 +1736,7 @@
    "floor": "01_desks",
    "mode": "paper",
    "ok": true,
-   "secs": 0.0,
+   "secs": 0.01,
    "status": "ok",
    "out": "{\"topic\": \"market\", \"seats\": {\"macro\": \"[template] macro sees no decisive edge; bias NEUTRAL; risk = regime change.\", \"technicals\": \"[template] technicals sees no decisive edge; bias NEUTRAL; risk = regime change.\", \"flows\": \"[template] flows sees no decisive edge; bias NEUTRAL; risk = regime change.\", \"risk\": \"[template] risk sees no decisive edge; bias NEUTRAL; risk = regime change.\"}, \"tally\": "
   },
@@ -1746,7 +1746,7 @@
    "floor": "01_desks",
    "mode": "paper",
    "ok": true,
-   "secs": 0.0,
+   "secs": 0.01,
    "status": "ok",
    "out": "{\"topic\": \"market\", \"seats\": {\"macro\": \"[template] macro sees no decisive edge; bias NEUTRAL; risk = regime change.\", \"technicals\": \"[template] technicals sees no decisive edge; bias NEUTRAL; risk = regime change.\", \"flows\": \"[template] flows sees no decisive edge; bias NEUTRAL; risk = regime change.\", \"risk\": \"[template] risk sees no decisive edge; bias NEUTRAL; risk = regime change.\"}, \"tally\": "
   },
@@ -1766,7 +1766,7 @@
    "floor": "01_desks",
    "mode": "paper",
    "ok": true,
-   "secs": 0.0,
+   "secs": 0.01,
    "status": "ok",
    "out": "{\"topic\": \"market\", \"seats\": {\"macro\": \"[template] macro sees no decisive edge; bias NEUTRAL; risk = regime change.\", \"technicals\": \"[template] technicals sees no decisive edge; bias NEUTRAL; risk = regime change.\", \"flows\": \"[template] flows sees no decisive edge; bias NEUTRAL; risk = regime change.\", \"risk\": \"[template] risk sees no decisive edge; bias NEUTRAL; risk = regime change.\"}, \"tally\": "
   },
@@ -1816,7 +1816,7 @@
    "floor": "01_desks",
    "mode": "research",
    "ok": true,
-   "secs": 0.01,
+   "secs": 0.04,
    "status": "ok",
    "out": "{\"topic\": \"market\", \"seats\": {\"macro\": \"[template] macro sees no decisive edge; bias NEUTRAL; risk = regime change.\", \"technicals\": \"[template] technicals sees no decisive edge; bias NEUTRAL; risk = regime change.\", \"flows\": \"[template] flows sees no decisive edge; bias NEUTRAL; risk = regime change.\", \"risk\": \"[template] risk sees no decisive edge; bias NEUTRAL; risk = regime change.\"}, \"tally\": "
   },
@@ -1826,7 +1826,7 @@
    "floor": "01_desks",
    "mode": "paper",
    "ok": true,
-   "secs": 0.02,
+   "secs": 0.0,
    "status": "ok",
    "out": "{\"topic\": \"market\", \"seats\": {\"macro\": \"[template] macro sees no decisive edge; bias NEUTRAL; risk = regime change.\", \"technicals\": \"[template] technicals sees no decisive edge; bias NEUTRAL; risk = regime change.\", \"flows\": \"[template] flows sees no decisive edge; bias NEUTRAL; risk = regime change.\", \"risk\": \"[template] risk sees no decisive edge; bias NEUTRAL; risk = regime change.\"}, \"tally\": "
   },
@@ -1846,7 +1846,7 @@
    "floor": "02_backtesting",
    "mode": "research",
    "ok": true,
-   "secs": 0.11,
+   "secs": 0.13,
    "status": "ok",
    "out": "{\"bot\": \"backtest-forensics-lab\", \"symbol\": \"PLTR\", \"n_bars\": 251, \"strategy_type\": \"sma_cross\", \"strategy\": {\"final_return_pct\": 13.52, \"max_drawdown_pct\": 25.86, \"trades\": 2, \"win_rate\": 100.0, \"avg_trade_pct\": 6.694}, \"buy_hold_baseline\": {\"final_return_pct\": 3.24, \"max_drawdown_pct\": 44.75, \"trades\": 1, \"win_rate\": 100.0, \"avg_trade_pct\": 3.286}}"
   },
@@ -1856,7 +1856,7 @@
    "floor": "02_backtesting",
    "mode": "research",
    "ok": true,
-   "secs": 0.1,
+   "secs": 0.21,
    "status": "ok",
    "out": "{\"bot\": \"crypto-ablation-lab\", \"symbol\": \"GOOGL\", \"n_bars\": 251, \"strategy_type\": \"sma_cross\", \"strategy\": {\"final_return_pct\": -7.26, \"max_drawdown_pct\": 24.65, \"trades\": 4, \"win_rate\": 50.0, \"avg_trade_pct\": -1.685}, \"buy_hold_baseline\": {\"final_return_pct\": -8.26, \"max_drawdown_pct\": 34.11, \"trades\": 1, \"win_rate\": 0.0, \"avg_trade_pct\": -8.219}}"
   },
@@ -1876,7 +1876,7 @@
    "floor": "02_backtesting",
    "mode": "research",
    "ok": true,
-   "secs": 0.13,
+   "secs": 0.22,
    "status": "ok",
    "out": "{\"bot\": \"quant-backtest-lab\", \"symbol\": \"SNOW\", \"n_bars\": 251, \"strategy_type\": \"sma_cross\", \"strategy\": {\"final_return_pct\": 68.13, \"max_drawdown_pct\": 21.2, \"trades\": 1, \"win_rate\": 100.0, \"avg_trade_pct\": 68.277}, \"buy_hold_baseline\": {\"final_return_pct\": 27.14, \"max_drawdown_pct\": 48.46, \"trades\": 1, \"win_rate\": 100.0, \"avg_trade_pct\": 27.201}}"
   },
@@ -1886,7 +1886,7 @@
    "floor": "02_backtesting",
    "mode": "research",
    "ok": true,
-   "secs": 0.11,
+   "secs": 0.15,
    "status": "ok",
    "out": "{\"bot\": \"quant-researcher\", \"symbol\": \"GOOGL\", \"n_bars\": 251, \"strategy_type\": \"sma_cross\", \"strategy\": {\"final_return_pct\": -7.26, \"max_drawdown_pct\": 24.65, \"trades\": 4, \"win_rate\": 50.0, \"avg_trade_pct\": -1.685}, \"buy_hold_baseline\": {\"final_return_pct\": -8.26, \"max_drawdown_pct\": 34.11, \"trades\": 1, \"win_rate\": 0.0, \"avg_trade_pct\": -8.219}}"
   },
@@ -1896,7 +1896,7 @@
    "floor": "02_backtesting",
    "mode": "paper",
    "ok": true,
-   "secs": 0.16,
+   "secs": 0.13,
    "status": "ok",
    "out": "{\"bot\": \"strategy-lab\", \"symbol\": \"SPY\", \"n_bars\": 251, \"strategy_type\": \"sma_cross\", \"strategy\": {\"final_return_pct\": 2.74, \"max_drawdown_pct\": 5.92, \"trades\": 2, \"win_rate\": 50.0, \"avg_trade_pct\": 1.461}, \"buy_hold_baseline\": {\"final_return_pct\": 7.87, \"max_drawdown_pct\": 11.46, \"trades\": 1, \"win_rate\": 100.0, \"avg_trade_pct\": 7.916}}"
   },
@@ -1906,7 +1906,7 @@
    "floor": "02_backtesting",
    "mode": "research",
    "ok": true,
-   "secs": 0.12,
+   "secs": 0.13,
    "status": "ok",
    "out": "{\"bot\": \"traderwai-strategy-lab\", \"symbol\": \"SOFI\", \"n_bars\": 251, \"strategy_type\": \"sma_cross\", \"strategy\": {\"final_return_pct\": -8.88, \"max_drawdown_pct\": 18.8, \"trades\": 3, \"win_rate\": 33.3, \"avg_trade_pct\": -2.706}, \"buy_hold_baseline\": {\"final_return_pct\": -53.49, \"max_drawdown_pct\": 57.87, \"trades\": 1, \"win_rate\": 0.0, \"avg_trade_pct\": -53.465}}"
   },
@@ -1916,7 +1916,7 @@
    "floor": "03_risk",
    "mode": "research",
    "ok": true,
-   "secs": 0.0,
+   "secs": 0.01,
    "status": "ok",
    "out": "{\"bot\": \"analyst\", \"strategy\": \"Analyst\", \"verdict\": \"VETO\", \"score\": 25, \"reasons\": [\"negative expectancy 0.00% - fee drag 0.00%\", \"backtest < 30 days\"]}"
   },
@@ -2116,7 +2116,7 @@
    "floor": "04_prediction",
    "mode": "research",
    "ok": true,
-   "secs": 0.08,
+   "secs": 0.04,
    "status": "ok",
    "out": "{\"bot\": \"betting-desk\", \"markets\": [{\"question\": \"Will the U.S. invade Iran before 2027?\", \"yes\": \"[\\\"0.0335\\\", \\\"0.9665\\\"]\", \"volume\": 82305375.302452, \"end\": \"2027-01-01T04:59:00Z\"}, {\"question\": \"Will Jesus Christ return before 2027?\", \"yes\": \"[\\\"0.0055\\\", \\\"0.9945\\\"]\", \"volume\": 70202864.69103, \"end\": \"2027-01-01T04:59:00Z\"}, {\"question\": \"Will LeBron James win the 2028 US Presidential Electio"
   },
@@ -2126,7 +2126,7 @@
    "floor": "04_prediction",
    "mode": "research",
    "ok": true,
-   "secs": 0.06,
+   "secs": 0.07,
    "status": "ok",
    "out": "{\"bot\": \"expectations-decoder\", \"markets\": [{\"question\": \"Will the U.S. invade Iran before 2027?\", \"yes\": \"[\\\"0.0335\\\", \\\"0.9665\\\"]\", \"volume\": 82305375.302452, \"end\": \"2027-01-01T04:59:00Z\"}, {\"question\": \"Will Jesus Christ return before 2027?\", \"yes\": \"[\\\"0.0055\\\", \\\"0.9945\\\"]\", \"volume\": 70202864.69103, \"end\": \"2027-01-01T04:59:00Z\"}, {\"question\": \"Will LeBron James win the 2028 US Presidential"
   },
@@ -2146,7 +2146,7 @@
    "floor": "04_prediction",
    "mode": "research",
    "ok": true,
-   "secs": 0.05,
+   "secs": 0.06,
    "status": "ok",
    "out": "{\"bot\": \"kalshi-bot\", \"markets\": [{\"question\": \"Will the U.S. invade Iran before 2027?\", \"yes\": \"[\\\"0.0335\\\", \\\"0.9665\\\"]\", \"volume\": 82305375.302452, \"end\": \"2027-01-01T04:59:00Z\"}, {\"question\": \"Will Jesus Christ return before 2027?\", \"yes\": \"[\\\"0.0055\\\", \\\"0.9945\\\"]\", \"volume\": 70202864.69103, \"end\": \"2027-01-01T04:59:00Z\"}, {\"question\": \"Will LeBron James win the 2028 US Presidential Election?"
   },
@@ -2156,7 +2156,7 @@
    "floor": "04_prediction",
    "mode": "research",
    "ok": true,
-   "secs": 0.05,
+   "secs": 0.07,
    "status": "ok",
    "out": "{\"bot\": \"kalshi\", \"markets\": [{\"question\": \"Will the U.S. invade Iran before 2027?\", \"yes\": \"[\\\"0.0335\\\", \\\"0.9665\\\"]\", \"volume\": 82305375.302452, \"end\": \"2027-01-01T04:59:00Z\"}, {\"question\": \"Will Jesus Christ return before 2027?\", \"yes\": \"[\\\"0.0055\\\", \\\"0.9945\\\"]\", \"volume\": 70202864.69103, \"end\": \"2027-01-01T04:59:00Z\"}, {\"question\": \"Will LeBron James win the 2028 US Presidential Election?\", \""
   },
@@ -2166,7 +2166,7 @@
    "floor": "04_prediction",
    "mode": "you-approve",
    "ok": true,
-   "secs": 0.04,
+   "secs": 0.07,
    "status": "ok",
    "out": "{\"bot\": \"markets-weekday-brief\", \"markets\": [{\"question\": \"Will the U.S. invade Iran before 2027?\", \"yes\": \"[\\\"0.0335\\\", \\\"0.9665\\\"]\", \"volume\": 82305375.302452, \"end\": \"2027-01-01T04:59:00Z\"}, {\"question\": \"Will Jesus Christ return before 2027?\", \"yes\": \"[\\\"0.0055\\\", \\\"0.9945\\\"]\", \"volume\": 70202864.69103, \"end\": \"2027-01-01T04:59:00Z\"}, {\"question\": \"Will LeBron James win the 2028 US Presidentia"
   },
@@ -2176,7 +2176,7 @@
    "floor": "04_prediction",
    "mode": "research",
    "ok": true,
-   "secs": 0.04,
+   "secs": 0.05,
    "status": "ok",
    "out": "{\"bot\": \"max\", \"markets\": [{\"question\": \"Will the U.S. invade Iran before 2027?\", \"yes\": \"[\\\"0.0335\\\", \\\"0.9665\\\"]\", \"volume\": 82305375.302452, \"end\": \"2027-01-01T04:59:00Z\"}, {\"question\": \"Will Jesus Christ return before 2027?\", \"yes\": \"[\\\"0.0055\\\", \\\"0.9945\\\"]\", \"volume\": 70202864.69103, \"end\": \"2027-01-01T04:59:00Z\"}, {\"question\": \"Will LeBron James win the 2028 US Presidential Election?\", \"yes"
   },
@@ -2196,7 +2196,7 @@
    "floor": "04_prediction",
    "mode": "paper",
    "ok": true,
-   "secs": 0.05,
+   "secs": 0.06,
    "status": "ok",
    "out": "{\"bot\": \"poly-2\", \"markets\": [{\"question\": \"Will the U.S. invade Iran before 2027?\", \"yes\": \"[\\\"0.0335\\\", \\\"0.9665\\\"]\", \"volume\": 82305375.302452, \"end\": \"2027-01-01T04:59:00Z\"}, {\"question\": \"Will Jesus Christ return before 2027?\", \"yes\": \"[\\\"0.0055\\\", \\\"0.9945\\\"]\", \"volume\": 70202864.69103, \"end\": \"2027-01-01T04:59:00Z\"}, {\"question\": \"Will LeBron James win the 2028 US Presidential Election?\", \""
   },
@@ -2206,7 +2206,7 @@
    "floor": "04_prediction",
    "mode": "you-approve",
    "ok": true,
-   "secs": 0.04,
+   "secs": 0.06,
    "status": "ok",
    "out": "{\"bot\": \"poly\", \"markets\": [{\"question\": \"Will the U.S. invade Iran before 2027?\", \"yes\": \"[\\\"0.0335\\\", \\\"0.9665\\\"]\", \"volume\": 82305375.302452, \"end\": \"2027-01-01T04:59:00Z\"}, {\"question\": \"Will Jesus Christ return before 2027?\", \"yes\": \"[\\\"0.0055\\\", \\\"0.9945\\\"]\", \"volume\": 70202864.69103, \"end\": \"2027-01-01T04:59:00Z\"}, {\"question\": \"Will LeBron James win the 2028 US Presidential Election?\", \"ye"
   },
@@ -2216,7 +2216,7 @@
    "floor": "04_prediction",
    "mode": "you-approve",
    "ok": true,
-   "secs": 0.04,
+   "secs": 0.06,
    "status": "ok",
    "out": "{\"bot\": \"polymarket-scans\", \"markets\": [{\"question\": \"Will the U.S. invade Iran before 2027?\", \"yes\": \"[\\\"0.0335\\\", \\\"0.9665\\\"]\", \"volume\": 82305375.302452, \"end\": \"2027-01-01T04:59:00Z\"}, {\"question\": \"Will Jesus Christ return before 2027?\", \"yes\": \"[\\\"0.0055\\\", \\\"0.9945\\\"]\", \"volume\": 70202864.69103, \"end\": \"2027-01-01T04:59:00Z\"}, {\"question\": \"Will LeBron James win the 2028 US Presidential Ele"
   },
@@ -2226,7 +2226,7 @@
    "floor": "04_prediction",
    "mode": "research",
    "ok": true,
-   "secs": 0.06,
+   "secs": 0.07,
    "status": "ok",
    "out": "{\"bot\": \"precog-wars\", \"markets\": [{\"question\": \"Will the U.S. invade Iran before 2027?\", \"yes\": \"[\\\"0.0335\\\", \\\"0.9665\\\"]\", \"volume\": 82305375.302452, \"end\": \"2027-01-01T04:59:00Z\"}, {\"question\": \"Will Jesus Christ return before 2027?\", \"yes\": \"[\\\"0.0055\\\", \\\"0.9945\\\"]\", \"volume\": 70202864.69103, \"end\": \"2027-01-01T04:59:00Z\"}, {\"question\": \"Will LeBron James win the 2028 US Presidential Election"
   },
@@ -2246,7 +2246,7 @@
    "floor": "04_prediction",
    "mode": "research",
    "ok": true,
-   "secs": 0.05,
+   "secs": 0.06,
    "status": "ok",
    "out": "{\"bot\": \"war-monitor\", \"markets\": [{\"question\": \"Will LeBron James win the 2028 US Presidential Election?\", \"yes\": \"[\\\"0.0005\\\", \\\"0.9995\\\"]\", \"volume\": 55197315.94873299, \"end\": \"2028-11-08T04:59:00Z\"}]}"
   },
@@ -2256,7 +2256,7 @@
    "floor": "05_options",
    "mode": "paper",
    "ok": true,
-   "secs": 0.0,
+   "secs": 0.01,
    "status": "ok",
    "out": "{\"bot\": \"alpaca\", \"kind\": \"options\", \"data\": {\"DIS\": \"error: No module named 'core'\"}}"
   },
@@ -2276,9 +2276,9 @@
    "floor": "05_options",
    "mode": "research",
    "ok": true,
-   "secs": 0.02,
+   "secs": 0.03,
    "status": "ok",
-   "out": "{\"bot\": \"crypto-options-bot\", \"kind\": \"options\", \"data\": {\"PFE\": \"error: module 'options' has no attribute 'summary'\"}}"
+   "out": "{\"bot\": \"crypto-options-bot\", \"kind\": \"options\", \"data\": {\"PFE\": \"error: No module named 'core'\"}}"
   },
   {
    "file": "profiles/05_options/options-101.yaml",
@@ -2288,7 +2288,7 @@
    "ok": true,
    "secs": 1.36,
    "status": "ok",
-   "out": "{\"bot\": \"options-101\", \"mode\": \"paper\", \"symbol\": \"PFE\", \"results\": [{\"equity\": \"102872.74\", \"cash\": \"60805.51\", \"positions\": 11, \"error\": null}, {\"blocked\": \"no call contract for PFE in 3-21d\"}, {\"checked\": 11, \"closed\": []}]}"
+   "out": "{\"bot\": \"options-101\", \"mode\": \"paper\", \"symbol\": \"PFE\", \"results\": [{\"equity\": \"102879.25\", \"cash\": \"60305.11\", \"positions\": 11, \"error\": null}, {\"blocked\": \"no call contract for PFE in 3-21d\"}, {\"checked\": 11, \"closed\": []}]}"
   },
   {
    "file": "profiles/05_options/options-desk-chief.yaml",
@@ -2298,7 +2298,7 @@
    "ok": true,
    "secs": 0.02,
    "status": "ok",
-   "out": "{\"bot\": \"options-desk-chief\", \"kind\": \"options\", \"data\": {\"HOOD\": \"error: No module named 'core'\"}}"
+   "out": "{\"bot\": \"options-desk-chief\", \"kind\": \"options\", \"data\": {\"HOOD\": \"error: module 'options' has no attribute 'summary'\"}}"
   },
   {
    "file": "profiles/05_options/options-desk.yaml",
@@ -2308,7 +2308,7 @@
    "ok": true,
    "secs": 0.03,
    "status": "ok",
-   "out": "{\"bot\": \"options-desk\", \"kind\": \"options\", \"data\": {\"COIN\": \"error: module 'options' has no attribute 'summary'\"}}"
+   "out": "{\"bot\": \"options-desk\", \"kind\": \"options\", \"data\": {\"COIN\": \"error: No module named 'core'\"}}"
   },
   {
    "file": "profiles/05_options/options-premium-desk-2.yaml",
@@ -2316,7 +2316,7 @@
    "floor": "05_options",
    "mode": "research",
    "ok": true,
-   "secs": 0.02,
+   "secs": 0.01,
    "status": "ok",
    "out": "{\"bot\": \"options-premium-desk-2\", \"kind\": \"options\", \"data\": {\"UBER\": \"error: module 'options' has no attribute 'summary'\"}}"
   },
@@ -2338,7 +2338,7 @@
    "ok": true,
    "secs": 0.03,
    "status": "ok",
-   "out": "{\"bot\": \"optiontheta\", \"kind\": \"options\", \"data\": {\"AMD\": \"error: No module named 'core'\"}}"
+   "out": "{\"bot\": \"optiontheta\", \"kind\": \"options\", \"data\": {\"AMD\": \"error: module 'options' has no attribute 'summary'\"}}"
   },
   {
    "file": "profiles/05_options/single-stock-options-2.yaml",
@@ -2346,9 +2346,9 @@
    "floor": "05_options",
    "mode": "research",
    "ok": true,
-   "secs": 0.03,
+   "secs": 0.06,
    "status": "ok",
-   "out": "{\"bot\": \"single-stock-options-2\", \"kind\": \"options\", \"data\": {\"XOM\": \"error: module 'options' has no attribute 'summary'\"}}"
+   "out": "{\"bot\": \"single-stock-options-2\", \"kind\": \"options\", \"data\": {\"XOM\": \"error: No module named 'core'\"}}"
   },
   {
    "file": "profiles/05_options/single-stock-options.yaml",
@@ -2356,7 +2356,7 @@
    "floor": "05_options",
    "mode": "research",
    "ok": true,
-   "secs": 0.04,
+   "secs": 0.01,
    "status": "ok",
    "out": "{\"bot\": \"single-stock-options\", \"kind\": \"options\", \"data\": {\"XOM\": \"error: module 'options' has no attribute 'summary'\"}}"
   },
@@ -2366,7 +2366,7 @@
    "floor": "05_options",
    "mode": "research",
    "ok": true,
-   "secs": 0.0,
+   "secs": 0.01,
    "status": "ok",
    "out": "{\"bot\": \"stock-options-coach\", \"kind\": \"options\", \"data\": {\"CAT\": \"error: No module named 'core'\"}}"
   },
@@ -2376,7 +2376,7 @@
    "floor": "05_options",
    "mode": "research",
    "ok": true,
-   "secs": 0.05,
+   "secs": 0.01,
    "status": "ok",
    "out": "{\"bot\": \"stock-options-strategy-visualizer-saya-conso\", \"kind\": \"options\", \"data\": {\"KO\": \"error: module 'options' has no attribute 'summary'\"}}"
   },
@@ -2386,9 +2386,9 @@
    "floor": "05_options",
    "mode": "research",
    "ok": true,
-   "secs": 0.04,
+   "secs": 0.01,
    "status": "ok",
-   "out": "{\"bot\": \"tesla-bot\", \"kind\": \"options\", \"data\": {\"TSLA\": \"error: module 'options' has no attribute 'summary'\"}}"
+   "out": "{\"bot\": \"tesla-bot\", \"kind\": \"options\", \"data\": {\"TSLA\": \"error: No module named 'core'\"}}"
   },
   {
    "file": "profiles/05_options/tesla-covered-calls.yaml",
@@ -2396,9 +2396,9 @@
    "floor": "05_options",
    "mode": "research",
    "ok": true,
-   "secs": 0.03,
+   "secs": 0.0,
    "status": "ok",
-   "out": "{\"bot\": \"tesla-covered-calls\", \"kind\": \"options\", \"data\": {\"XOM\": \"error: module 'options' has no attribute 'summary'\"}}"
+   "out": "{\"bot\": \"tesla-covered-calls\", \"kind\": \"options\", \"data\": {\"XOM\": \"error: No module named 'core'\"}}"
   },
   {
    "file": "profiles/05_options/theta-vantage-desk.yaml",
@@ -2406,9 +2406,9 @@
    "floor": "05_options",
    "mode": "research",
    "ok": true,
-   "secs": 0.03,
+   "secs": 0.04,
    "status": "ok",
-   "out": "{\"bot\": \"theta-vantage-desk\", \"kind\": \"options\", \"data\": {\"SHOP\": \"error: module 'options' has no attribute 'summary'\"}}"
+   "out": "{\"bot\": \"theta-vantage-desk\", \"kind\": \"options\", \"data\": {\"SHOP\": \"error: No module named 'core'\"}}"
   },
   {
    "file": "profiles/05_options/trapez-t-s-trader-and-strategist.yaml",
@@ -2416,7 +2416,7 @@
    "floor": "05_options",
    "mode": "you-approve",
    "ok": true,
-   "secs": 0.0,
+   "secs": 0.06,
    "status": "ok",
    "out": "{\"bot\": \"trapez-t-s-trader-and-strategist\", \"kind\": \"options\", \"data\": {\"UNH\": \"error: No module named 'core'\"}}"
   },
@@ -2426,9 +2426,9 @@
    "floor": "05_options",
    "mode": "research",
    "ok": true,
-   "secs": 0.01,
+   "secs": 0.02,
    "status": "ok",
-   "out": "{\"bot\": \"volatile-stock-options\", \"kind\": \"options\", \"data\": {\"GLD\": \"error: No module named 'core'\"}}"
+   "out": "{\"bot\": \"volatile-stock-options\", \"kind\": \"options\", \"data\": {\"GLD\": \"error: module 'options' has no attribute 'summary'\"}}"
   },
   {
    "file": "profiles/05_options/wheel-bot.yaml",
@@ -2436,7 +2436,7 @@
    "floor": "05_options",
    "mode": "you-approve",
    "ok": true,
-   "secs": 0.0,
+   "secs": 0.03,
    "status": "ok",
    "out": "{\"bot\": \"wheel-bot\", \"kind\": \"options\", \"data\": {\"PLTR\": \"error: module 'options' has no attribute 'summary'\"}}"
   },
@@ -2446,9 +2446,9 @@
    "floor": "06_technicals",
    "mode": "paper",
    "ok": true,
-   "secs": 1.29,
+   "secs": 1.18,
    "status": "ok",
-   "out": "{\"bot\": \"9-ema-pullback-scanner\", \"mode\": \"paper\", \"symbol\": \"SPY\", \"results\": [{\"equity\": \"102872.74\", \"cash\": \"60805.51\", \"positions\": 11, \"error\": null}, {\"note\": \"no rule fired\"}, {\"checked\": 11, \"closed\": [{\"closed\": \"LINKUSD\", \"plpc\": -4.85, \"why\": \"stop 3.0% hit\", \"resp\": \"{'_error': 403, '_body': '{\\\"available\\\":\\\"0.000000001\\\",\\\"balance\\\":\\\"0.000969737\\\",\\\"co\"}]}]}"
+   "out": "{\"bot\": \"9-ema-pullback-scanner\", \"mode\": \"paper\", \"symbol\": \"SPY\", \"results\": [{\"equity\": \"102879.25\", \"cash\": \"60305.11\", \"positions\": 11, \"error\": null}, {\"note\": \"no rule fired\"}, {\"checked\": 11, \"closed\": [{\"closed\": \"LINKUSD\", \"plpc\": -4.85, \"why\": \"stop 3.0% hit\", \"resp\": \"{'_error': 403, '_body': '{\\\"available\\\":\\\"0.000000001\\\",\\\"balance\\\":\\\"0.000969737\\\",\\\"co\"}]}]}"
   },
   {
    "file": "profiles/06_technicals/bollinger-bands-bot.yaml",
@@ -2456,9 +2456,9 @@
    "floor": "06_technicals",
    "mode": "paper",
    "ok": true,
-   "secs": 1.32,
+   "secs": 1.29,
    "status": "ok",
-   "out": "{\"bot\": \"bollinger-bands-bot\", \"mode\": \"paper\", \"symbol\": \"UNH\", \"results\": [{\"equity\": \"102872.74\", \"cash\": \"60805.51\", \"positions\": 11, \"error\": null}, {\"note\": \"no rule fired\"}, {\"checked\": 11, \"closed\": [{\"closed\": \"LINKUSD\", \"plpc\": -4.85, \"why\": \"stop 3.0% hit\", \"resp\": \"{'_error': 403, '_body': '{\\\"available\\\":\\\"0.000000001\\\",\\\"balance\\\":\\\"0.000969737\\\",\\\"co\"}]}]}"
+   "out": "{\"bot\": \"bollinger-bands-bot\", \"mode\": \"paper\", \"symbol\": \"UNH\", \"results\": [{\"equity\": \"102879.25\", \"cash\": \"60305.11\", \"positions\": 11, \"error\": null}, {\"note\": \"no rule fired\"}, {\"checked\": 11, \"closed\": [{\"closed\": \"LINKUSD\", \"plpc\": -4.85, \"why\": \"stop 3.0% hit\", \"resp\": \"{'_error': 403, '_body': '{\\\"available\\\":\\\"0.000000001\\\",\\\"balance\\\":\\\"0.000969737\\\",\\\"co\"}]}]}"
   },
   {
    "file": "profiles/06_technicals/chart-signals.yaml",
@@ -2468,7 +2468,7 @@
    "ok": true,
    "secs": 1.25,
    "status": "ok",
-   "out": "{\"bot\": \"chart-signals\", \"mode\": \"paper\", \"symbol\": \"ORCL\", \"results\": [{\"equity\": \"102872.74\", \"cash\": \"60805.51\", \"positions\": 11, \"error\": null}, {\"note\": \"no rule fired\"}, {\"checked\": 11, \"closed\": [{\"closed\": \"LINKUSD\", \"plpc\": -4.85, \"why\": \"stop 3.0% hit\", \"resp\": \"{'_error': 403, '_body': '{\\\"available\\\":\\\"0.000000001\\\",\\\"balance\\\":\\\"0.000969737\\\",\\\"co\"}]}]}"
+   "out": "{\"bot\": \"chart-signals\", \"mode\": \"paper\", \"symbol\": \"ORCL\", \"results\": [{\"equity\": \"102879.25\", \"cash\": \"60305.11\", \"positions\": 11, \"error\": null}, {\"note\": \"no rule fired\"}, {\"checked\": 11, \"closed\": [{\"closed\": \"LINKUSD\", \"plpc\": -4.85, \"why\": \"stop 3.0% hit\", \"resp\": \"{'_error': 403, '_body': '{\\\"available\\\":\\\"0.000000001\\\",\\\"balance\\\":\\\"0.000969737\\\",\\\"co\"}]}]}"
   },
   {
    "file": "profiles/06_technicals/compression-scanner-grok-bot.yaml",
@@ -2476,9 +2476,9 @@
    "floor": "06_technicals",
    "mode": "paper",
    "ok": true,
-   "secs": 1.27,
+   "secs": 1.29,
    "status": "ok",
-   "out": "{\"bot\": \"compression-scanner-grok-bot\", \"mode\": \"paper\", \"symbol\": \"HOOD\", \"results\": [{\"equity\": \"102872.74\", \"cash\": \"60805.51\", \"positions\": 11, \"error\": null}, {\"note\": \"no rule fired\"}, {\"checked\": 11, \"closed\": [{\"closed\": \"LINKUSD\", \"plpc\": -4.85, \"why\": \"stop 3.0% hit\", \"resp\": \"{'_error': 403, '_body': '{\\\"available\\\":\\\"0.000000001\\\",\\\"balance\\\":\\\"0.000969737\\\",\\\"co\"}]}]}"
+   "out": "{\"bot\": \"compression-scanner-grok-bot\", \"mode\": \"paper\", \"symbol\": \"HOOD\", \"results\": [{\"equity\": \"102879.25\", \"cash\": \"60305.11\", \"positions\": 11, \"error\": null}, {\"note\": \"no rule fired\"}, {\"checked\": 11, \"closed\": [{\"closed\": \"LINKUSD\", \"plpc\": -4.85, \"why\": \"stop 3.0% hit\", \"resp\": \"{'_error': 403, '_body': '{\\\"available\\\":\\\"0.000000001\\\",\\\"balance\\\":\\\"0.000969737\\\",\\\"co\"}]}]}"
   },
   {
    "file": "profiles/06_technicals/elliott-wave-pro.yaml",
@@ -2486,9 +2486,9 @@
    "floor": "06_technicals",
    "mode": "paper",
    "ok": true,
-   "secs": 1.27,
+   "secs": 1.25,
    "status": "ok",
-   "out": "{\"bot\": \"elliott-wave-pro\", \"mode\": \"paper\", \"symbol\": \"COST\", \"results\": [{\"equity\": \"102872.74\", \"cash\": \"60805.51\", \"positions\": 11, \"error\": null}, {\"note\": \"no rule fired\"}, {\"checked\": 11, \"closed\": [{\"closed\": \"LINKUSD\", \"plpc\": -4.85, \"why\": \"stop 3.0% hit\", \"resp\": \"{'_error': 403, '_body': '{\\\"available\\\":\\\"0.000000001\\\",\\\"balance\\\":\\\"0.000969737\\\",\\\"co\"}]}]}"
+   "out": "{\"bot\": \"elliott-wave-pro\", \"mode\": \"paper\", \"symbol\": \"COST\", \"results\": [{\"equity\": \"102879.25\", \"cash\": \"60305.11\", \"positions\": 11, \"error\": null}, {\"note\": \"no rule fired\"}, {\"checked\": 11, \"closed\": [{\"closed\": \"LINKUSD\", \"plpc\": -4.85, \"why\": \"stop 3.0% hit\", \"resp\": \"{'_error': 403, '_body': '{\\\"available\\\":\\\"0.000000001\\\",\\\"balance\\\":\\\"0.000969737\\\",\\\"co\"}]}]}"
   },
   {
    "file": "profiles/06_technicals/exavior.yaml",
@@ -2496,9 +2496,9 @@
    "floor": "06_technicals",
    "mode": "paper",
    "ok": true,
-   "secs": 1.31,
+   "secs": 1.29,
    "status": "ok",
-   "out": "{\"bot\": \"exavior\", \"mode\": \"paper\", \"symbol\": \"AAPL\", \"results\": [{\"equity\": \"102872.74\", \"cash\": \"60805.51\", \"positions\": 11, \"error\": null}, {\"note\": \"no rule fired\"}, {\"checked\": 11, \"closed\": [{\"closed\": \"LINKUSD\", \"plpc\": -4.85, \"why\": \"stop 3.0% hit\", \"resp\": \"{'_error': 403, '_body': '{\\\"available\\\":\\\"0.000000001\\\",\\\"balance\\\":\\\"0.000969737\\\",\\\"co\"}]}]}"
+   "out": "{\"bot\": \"exavior\", \"mode\": \"paper\", \"symbol\": \"AAPL\", \"results\": [{\"equity\": \"102879.25\", \"cash\": \"60305.11\", \"positions\": 11, \"error\": null}, {\"note\": \"no rule fired\"}, {\"checked\": 11, \"closed\": [{\"closed\": \"LINKUSD\", \"plpc\": -4.85, \"why\": \"stop 3.0% hit\", \"resp\": \"{'_error': 403, '_body': '{\\\"available\\\":\\\"0.000000001\\\",\\\"balance\\\":\\\"0.000969737\\\",\\\"co\"}]}]}"
   },
   {
    "file": "profiles/06_technicals/livermore.yaml",
@@ -2506,9 +2506,9 @@
    "floor": "06_technicals",
    "mode": "paper",
    "ok": true,
-   "secs": 1.24,
+   "secs": 1.27,
    "status": "ok",
-   "out": "{\"bot\": \"livermore\", \"mode\": \"paper\", \"symbol\": \"COST\", \"results\": [{\"equity\": \"102872.74\", \"cash\": \"60805.51\", \"positions\": 11, \"error\": null}, {\"note\": \"no rule fired\"}, {\"checked\": 11, \"closed\": [{\"closed\": \"LINKUSD\", \"plpc\": -4.85, \"why\": \"stop 3.0% hit\", \"resp\": \"{'_error': 403, '_body': '{\\\"available\\\":\\\"0.000000001\\\",\\\"balance\\\":\\\"0.000969737\\\",\\\"co\"}]}]}"
+   "out": "{\"bot\": \"livermore\", \"mode\": \"paper\", \"symbol\": \"COST\", \"results\": [{\"equity\": \"102879.25\", \"cash\": \"60305.11\", \"positions\": 11, \"error\": null}, {\"note\": \"no rule fired\"}, {\"checked\": 11, \"closed\": [{\"closed\": \"LINKUSD\", \"plpc\": -4.85, \"why\": \"stop 3.0% hit\", \"resp\": \"{'_error': 403, '_body': '{\\\"available\\\":\\\"0.000000001\\\",\\\"balance\\\":\\\"0.000969737\\\",\\\"co\"}]}]}"
   },
   {
    "file": "profiles/06_technicals/macd-indicator-bot.yaml",
@@ -2516,9 +2516,9 @@
    "floor": "06_technicals",
    "mode": "paper",
    "ok": true,
-   "secs": 1.27,
+   "secs": 1.31,
    "status": "ok",
-   "out": "{\"bot\": \"macd-indicator-bot\", \"mode\": \"paper\", \"symbol\": \"SHOP\", \"results\": [{\"equity\": \"102872.74\", \"cash\": \"60805.51\", \"positions\": 11, \"error\": null}, {\"note\": \"no rule fired\"}, {\"checked\": 11, \"closed\": [{\"closed\": \"LINKUSD\", \"plpc\": -4.85, \"why\": \"stop 3.0% hit\", \"resp\": \"{'_error': 403, '_body': '{\\\"available\\\":\\\"0.000000001\\\",\\\"balance\\\":\\\"0.000969737\\\",\\\"co\"}]}]}"
+   "out": "{\"bot\": \"macd-indicator-bot\", \"mode\": \"paper\", \"symbol\": \"SHOP\", \"results\": [{\"equity\": \"102879.25\", \"cash\": \"60305.11\", \"positions\": 11, \"error\": null}, {\"note\": \"no rule fired\"}, {\"checked\": 11, \"closed\": [{\"closed\": \"LINKUSD\", \"plpc\": -4.85, \"why\": \"stop 3.0% hit\", \"resp\": \"{'_error': 403, '_body': '{\\\"available\\\":\\\"0.000000001\\\",\\\"balance\\\":\\\"0.000969737\\\",\\\"co\"}]}]}"
   },
   {
    "file": "profiles/06_technicals/northstar-analyst.yaml",
@@ -2528,7 +2528,7 @@
    "ok": true,
    "secs": 1.26,
    "status": "ok",
-   "out": "{\"bot\": \"northstar-analyst\", \"mode\": \"paper\", \"symbol\": \"HD\", \"results\": [{\"equity\": \"102872.74\", \"cash\": \"60805.51\", \"positions\": 11, \"error\": null}, {\"note\": \"no rule fired\"}, {\"checked\": 11, \"closed\": [{\"closed\": \"LINKUSD\", \"plpc\": -4.85, \"why\": \"stop 3.0% hit\", \"resp\": \"{'_error': 403, '_body': '{\\\"available\\\":\\\"0.000000001\\\",\\\"balance\\\":\\\"0.000969737\\\",\\\"co\"}]}]}"
+   "out": "{\"bot\": \"northstar-analyst\", \"mode\": \"paper\", \"symbol\": \"HD\", \"results\": [{\"equity\": \"102879.25\", \"cash\": \"60305.11\", \"positions\": 11, \"error\": null}, {\"note\": \"no rule fired\"}, {\"checked\": 11, \"closed\": [{\"closed\": \"LINKUSD\", \"plpc\": -4.85, \"why\": \"stop 3.0% hit\", \"resp\": \"{'_error': 403, '_body': '{\\\"available\\\":\\\"0.000000001\\\",\\\"balance\\\":\\\"0.000969737\\\",\\\"co\"}]}]}"
   },
   {
    "file": "profiles/06_technicals/rsi-indicator-bot.yaml",
@@ -2536,9 +2536,9 @@
    "floor": "06_technicals",
    "mode": "paper",
    "ok": true,
-   "secs": 1.25,
+   "secs": 1.23,
    "status": "ok",
-   "out": "{\"bot\": \"rsi-indicator-bot\", \"mode\": \"paper\", \"symbol\": \"NVDA\", \"results\": [{\"equity\": \"102872.74\", \"cash\": \"60805.51\", \"positions\": 11, \"error\": null}, {\"note\": \"no rule fired\"}, {\"checked\": 11, \"closed\": [{\"closed\": \"LINKUSD\", \"plpc\": -4.85, \"why\": \"stop 3.0% hit\", \"resp\": \"{'_error': 403, '_body': '{\\\"available\\\":\\\"0.000000001\\\",\\\"balance\\\":\\\"0.000969737\\\",\\\"co\"}]}]}"
+   "out": "{\"bot\": \"rsi-indicator-bot\", \"mode\": \"paper\", \"symbol\": \"NVDA\", \"results\": [{\"equity\": \"102879.25\", \"cash\": \"60305.11\", \"positions\": 11, \"error\": null}, {\"note\": \"no rule fired\"}, {\"checked\": 11, \"closed\": [{\"closed\": \"LINKUSD\", \"plpc\": -4.85, \"why\": \"stop 3.0% hit\", \"resp\": \"{'_error': 403, '_body': '{\\\"available\\\":\\\"0.000000001\\\",\\\"balance\\\":\\\"0.000969737\\\",\\\"co\"}]}]}"
   },
   {
    "file": "profiles/06_technicals/shardib2-monitor.yaml",
@@ -2546,9 +2546,9 @@
    "floor": "06_technicals",
    "mode": "paper",
    "ok": true,
-   "secs": 1.28,
+   "secs": 1.32,
    "status": "ok",
-   "out": "{\"bot\": \"shardib2-monitor\", \"mode\": \"paper\", \"symbol\": \"PFE\", \"results\": [{\"equity\": \"102872.74\", \"cash\": \"60805.51\", \"positions\": 11, \"error\": null}, {\"note\": \"no rule fired\"}, {\"checked\": 11, \"closed\": [{\"closed\": \"LINKUSD\", \"plpc\": -4.85, \"why\": \"stop 3.0% hit\", \"resp\": \"{'_error': 403, '_body': '{\\\"available\\\":\\\"0.000000001\\\",\\\"balance\\\":\\\"0.000969737\\\",\\\"co\"}]}]}"
+   "out": "{\"bot\": \"shardib2-monitor\", \"mode\": \"paper\", \"symbol\": \"PFE\", \"results\": [{\"equity\": \"102879.25\", \"cash\": \"60305.11\", \"positions\": 11, \"error\": null}, {\"note\": \"no rule fired\"}, {\"checked\": 11, \"closed\": [{\"closed\": \"LINKUSD\", \"plpc\": -4.85, \"why\": \"stop 3.0% hit\", \"resp\": \"{'_error': 403, '_body': '{\\\"available\\\":\\\"0.000000001\\\",\\\"balance\\\":\\\"0.000969737\\\",\\\"co\"}]}]}"
   },
   {
    "file": "profiles/06_technicals/signal-sleeve.yaml",
@@ -2558,7 +2558,7 @@
    "ok": true,
    "secs": 1.29,
    "status": "ok",
-   "out": "{\"bot\": \"signal-sleeve\", \"mode\": \"paper\", \"symbol\": \"SHOP\", \"results\": [{\"equity\": \"102872.74\", \"cash\": \"60805.51\", \"positions\": 11, \"error\": null}, {\"note\": \"no rule fired\"}, {\"checked\": 11, \"closed\": [{\"closed\": \"LINKUSD\", \"plpc\": -4.85, \"why\": \"stop 3.0% hit\", \"resp\": \"{'_error': 403, '_body': '{\\\"available\\\":\\\"0.000000001\\\",\\\"balance\\\":\\\"0.000969737\\\",\\\"co\"}]}]}"
+   "out": "{\"bot\": \"signal-sleeve\", \"mode\": \"paper\", \"symbol\": \"SHOP\", \"results\": [{\"equity\": \"102879.25\", \"cash\": \"60305.11\", \"positions\": 11, \"error\": null}, {\"note\": \"no rule fired\"}, {\"checked\": 11, \"closed\": [{\"closed\": \"LINKUSD\", \"plpc\": -4.85, \"why\": \"stop 3.0% hit\", \"resp\": \"{'_error': 403, '_body': '{\\\"available\\\":\\\"0.000000001\\\",\\\"balance\\\":\\\"0.000969737\\\",\\\"co\"}]}]}"
   },
   {
    "file": "profiles/06_technicals/silent-chartographer.yaml",
@@ -2568,7 +2568,7 @@
    "ok": true,
    "secs": 1.27,
    "status": "ok",
-   "out": "{\"bot\": \"silent-chartographer\", \"mode\": \"paper\", \"symbol\": \"SHOP\", \"results\": [{\"equity\": \"102872.74\", \"cash\": \"60805.51\", \"positions\": 11, \"error\": null}, {\"note\": \"no rule fired\"}, {\"checked\": 11, \"closed\": [{\"closed\": \"LINKUSD\", \"plpc\": -4.85, \"why\": \"stop 3.0% hit\", \"resp\": \"{'_error': 403, '_body': '{\\\"available\\\":\\\"0.000000001\\\",\\\"balance\\\":\\\"0.000969737\\\",\\\"co\"}]}]}"
+   "out": "{\"bot\": \"silent-chartographer\", \"mode\": \"paper\", \"symbol\": \"SHOP\", \"results\": [{\"equity\": \"102879.25\", \"cash\": \"60305.11\", \"positions\": 11, \"error\": null}, {\"note\": \"no rule fired\"}, {\"checked\": 11, \"closed\": [{\"closed\": \"LINKUSD\", \"plpc\": -4.85, \"why\": \"stop 3.0% hit\", \"resp\": \"{'_error': 403, '_body': '{\\\"available\\\":\\\"0.000000001\\\",\\\"balance\\\":\\\"0.000969737\\\",\\\"co\"}]}]}"
   },
   {
    "file": "profiles/06_technicals/stochastic-indicator-bot.yaml",
@@ -2576,9 +2576,9 @@
    "floor": "06_technicals",
    "mode": "paper",
    "ok": true,
-   "secs": 1.25,
+   "secs": 1.27,
    "status": "ok",
-   "out": "{\"bot\": \"stochastic-indicator-bot\", \"mode\": \"paper\", \"symbol\": \"CRM\", \"results\": [{\"equity\": \"102872.74\", \"cash\": \"60805.51\", \"positions\": 11, \"error\": null}, {\"note\": \"no rule fired\"}, {\"checked\": 11, \"closed\": [{\"closed\": \"LINKUSD\", \"plpc\": -4.85, \"why\": \"stop 3.0% hit\", \"resp\": \"{'_error': 403, '_body': '{\\\"available\\\":\\\"0.000000001\\\",\\\"balance\\\":\\\"0.000969737\\\",\\\"co\"}]}]}"
+   "out": "{\"bot\": \"stochastic-indicator-bot\", \"mode\": \"paper\", \"symbol\": \"CRM\", \"results\": [{\"equity\": \"102879.25\", \"cash\": \"60305.11\", \"positions\": 11, \"error\": null}, {\"note\": \"no rule fired\"}, {\"checked\": 11, \"closed\": [{\"closed\": \"LINKUSD\", \"plpc\": -4.85, \"why\": \"stop 3.0% hit\", \"resp\": \"{'_error': 403, '_body': '{\\\"available\\\":\\\"0.000000001\\\",\\\"balance\\\":\\\"0.000969737\\\",\\\"co\"}]}]}"
   },
   {
    "file": "profiles/06_technicals/stockbroker-trade-ideas-watchlists.yaml",
@@ -2586,9 +2586,9 @@
    "floor": "06_technicals",
    "mode": "paper",
    "ok": true,
-   "secs": 1.26,
+   "secs": 1.29,
    "status": "ok",
-   "out": "{\"bot\": \"stockbroker-trade-ideas-watchlists\", \"mode\": \"paper\", \"symbol\": \"INTC\", \"results\": [{\"equity\": \"102872.74\", \"cash\": \"60805.51\", \"positions\": 11, \"error\": null}, {\"note\": \"no rule fired\"}, {\"checked\": 11, \"closed\": [{\"closed\": \"LINKUSD\", \"plpc\": -4.85, \"why\": \"stop 3.0% hit\", \"resp\": \"{'_error': 403, '_body': '{\\\"available\\\":\\\"0.000000001\\\",\\\"balance\\\":\\\"0.000969737\\\",\\\"co\"}]}]}"
+   "out": "{\"bot\": \"stockbroker-trade-ideas-watchlists\", \"mode\": \"paper\", \"symbol\": \"INTC\", \"results\": [{\"equity\": \"102879.25\", \"cash\": \"60305.11\", \"positions\": 11, \"error\": null}, {\"note\": \"no rule fired\"}, {\"checked\": 11, \"closed\": [{\"closed\": \"LINKUSD\", \"plpc\": -4.85, \"why\": \"stop 3.0% hit\", \"resp\": \"{'_error': 403, '_body': '{\\\"available\\\":\\\"0.000000001\\\",\\\"balance\\\":\\\"0.000969737\\\",\\\"co\"}]}]}"
   },
   {
    "file": "profiles/06_technicals/trading.yaml",
@@ -2596,9 +2596,9 @@
    "floor": "06_technicals",
    "mode": "paper",
    "ok": true,
-   "secs": 1.23,
+   "secs": 1.27,
    "status": "ok",
-   "out": "{\"bot\": \"trading\", \"mode\": \"paper\", \"symbol\": \"RIVN\", \"results\": [{\"equity\": \"102872.74\", \"cash\": \"60805.51\", \"positions\": 11, \"error\": null}, {\"note\": \"no rule fired\"}, {\"checked\": 11, \"closed\": [{\"closed\": \"LINKUSD\", \"plpc\": -4.85, \"why\": \"stop 3.0% hit\", \"resp\": \"{'_error': 403, '_body': '{\\\"available\\\":\\\"0.000000001\\\",\\\"balance\\\":\\\"0.000969737\\\",\\\"co\"}]}]}"
+   "out": "{\"bot\": \"trading\", \"mode\": \"paper\", \"symbol\": \"RIVN\", \"results\": [{\"equity\": \"102879.25\", \"cash\": \"60305.11\", \"positions\": 11, \"error\": null}, {\"note\": \"no rule fired\"}, {\"checked\": 11, \"closed\": [{\"closed\": \"LINKUSD\", \"plpc\": -4.85, \"why\": \"stop 3.0% hit\", \"resp\": \"{'_error': 403, '_body': '{\\\"available\\\":\\\"0.000000001\\\",\\\"balance\\\":\\\"0.000969737\\\",\\\"co\"}]}]}"
   },
   {
    "file": "profiles/06_technicals/vwap-indicator-bot.yaml",
@@ -2606,9 +2606,9 @@
    "floor": "06_technicals",
    "mode": "paper",
    "ok": true,
-   "secs": 1.25,
+   "secs": 1.3,
    "status": "ok",
-   "out": "{\"bot\": \"vwap-indicator-bot\", \"mode\": \"paper\", \"symbol\": \"BAC\", \"results\": [{\"equity\": \"102872.74\", \"cash\": \"60805.51\", \"positions\": 11, \"error\": null}, {\"note\": \"no rule fired\"}, {\"checked\": 11, \"closed\": [{\"closed\": \"LINKUSD\", \"plpc\": -4.85, \"why\": \"stop 3.0% hit\", \"resp\": \"{'_error': 403, '_body': '{\\\"available\\\":\\\"0.000000001\\\",\\\"balance\\\":\\\"0.000969737\\\",\\\"co\"}]}]}"
+   "out": "{\"bot\": \"vwap-indicator-bot\", \"mode\": \"paper\", \"symbol\": \"BAC\", \"results\": [{\"equity\": \"102879.25\", \"cash\": \"60305.11\", \"positions\": 11, \"error\": null}, {\"note\": \"no rule fired\"}, {\"checked\": 11, \"closed\": [{\"closed\": \"LINKUSD\", \"plpc\": -4.85, \"why\": \"stop 3.0% hit\", \"resp\": \"{'_error': 403, '_body': '{\\\"available\\\":\\\"0.000000001\\\",\\\"balance\\\":\\\"0.000969737\\\",\\\"co\"}]}]}"
   },
   {
    "file": "profiles/07_stocks/ai-trading-bot.yaml",
@@ -2616,7 +2616,7 @@
    "floor": "07_stocks",
    "mode": "you-approve",
    "ok": true,
-   "secs": 0.76,
+   "secs": 0.66,
    "status": "ok",
    "out": "{\"bot\": \"ai-trading-bot\", \"filings\": {\"0001318605\": [{\"form\": \"10-Q\", \"date\": \"2026-10-22\", \"doc\": \"https://www.sec.gov/Archives/edgar/data/1318605/000162828026066775/tsla-20260930.htm\", \"accession\": \"0001628280-26-066775\"}, {\"form\": \"8-K\", \"date\": \"2026-10-21\", \"doc\": \"https://www.sec.gov/Archives/edgar/data/1318605/000162828026066738/tsla-20261021.htm\", \"accession\": \"0001628280-26-066738\"}, {\"fo"
   },
@@ -2626,7 +2626,7 @@
    "floor": "07_stocks",
    "mode": "research",
    "ok": true,
-   "secs": 0.66,
+   "secs": 0.7,
    "status": "ok",
    "out": "{\"bot\": \"barren-wuffet\", \"filings\": {\"0001065280\": [{\"form\": \"4\", \"date\": \"2026-12-02\", \"doc\": \"https://www.sec.gov/Archives/edgar/data/1065280/000106528026000340/xslF345X06/wk-form4_1796247321.xml\", \"accession\": \"0001065280-26-000340\"}, {\"form\": \"4\", \"date\": \"2026-12-02\", \"doc\": \"https://www.sec.gov/Archives/edgar/data/1065280/000106528026000338/xslF345X06/wk-form4_1796247290.xml\", \"accession\": \""
   },
@@ -2636,7 +2636,7 @@
    "floor": "07_stocks",
    "mode": "research",
    "ok": true,
-   "secs": 0.8,
+   "secs": 0.65,
    "status": "ok",
    "out": "{\"bot\": \"bot-2\", \"filings\": {\"0001874178\": [{\"form\": \"4\", \"date\": \"2026-11-24\", \"doc\": \"https://www.sec.gov/Archives/edgar/data/1874178/000194392926000018/xslF345X06/wk-form4_1795559081.xml\", \"accession\": \"0001943929-26-000018\"}, {\"form\": \"4\", \"date\": \"2026-11-17\", \"doc\": \"https://www.sec.gov/Archives/edgar/data/1874178/000189151726000030/xslF345X06/wk-form4_1794954645.xml\", \"accession\": \"00018915"
   },
@@ -2646,7 +2646,7 @@
    "floor": "07_stocks",
    "mode": "you-approve",
    "ok": true,
-   "secs": 0.8,
+   "secs": 0.78,
    "status": "ok",
    "out": "{\"bot\": \"bot-3\", \"filings\": {\"0001802883\": [{\"form\": \"4\", \"date\": \"2026-12-02\", \"doc\": \"https://www.sec.gov/Archives/edgar/data/1802883/000119312526484343/xslF345X06/ownership.xml\", \"accession\": \"0001193125-26-484343\"}, {\"form\": \"4\", \"date\": \"2026-11-30\", \"doc\": \"https://www.sec.gov/Archives/edgar/data/1802883/000119312526482447/xslF345X06/ownership.xml\", \"accession\": \"0001193125-26-482447\"}, {\"fo"
   },
@@ -2666,7 +2666,7 @@
    "floor": "07_stocks",
    "mode": "research",
    "ok": true,
-   "secs": 0.78,
+   "secs": 0.66,
    "status": "ok",
    "out": "{\"bot\": \"bot\", \"filings\": {\"0000021344\": [{\"form\": \"4\", \"date\": \"2026-12-01\", \"doc\": \"https://www.sec.gov/Archives/edgar/data/21344/000002134426000179/xslF345X06/form4.xml\", \"accession\": \"0000021344-26-000179\"}, {\"form\": \"8-K\", \"date\": \"2026-11-23\", \"doc\": \"https://www.sec.gov/Archives/edgar/data/21344/000155278126000567/e26458_ko-8k.htm\", \"accession\": \"0001552781-26-000567\"}, {\"form\": \"4\", \"date\""
   },
@@ -2676,7 +2676,7 @@
    "floor": "07_stocks",
    "mode": "research",
    "ok": true,
-   "secs": 0.71,
+   "secs": 0.66,
    "status": "ok",
    "out": "{\"bot\": \"cashtag-clash-bot\", \"filings\": {\"0001326801\": [{\"form\": \"4\", \"date\": \"2026-12-02\", \"doc\": \"https://www.sec.gov/Archives/edgar/data/1326801/000095010326018755/xslF345X06/ownership.xml\", \"accession\": \"0000950103-26-018755\"}, {\"form\": \"4\", \"date\": \"2026-11-25\", \"doc\": \"https://www.sec.gov/Archives/edgar/data/1326801/000095010326018246/xslF345X06/ownership.xml\", \"accession\": \"0000950103-26-01"
   },
@@ -2686,7 +2686,7 @@
    "floor": "07_stocks",
    "mode": "research",
    "ok": true,
-   "secs": 0.67,
+   "secs": 0.75,
    "status": "ok",
    "out": "{\"bot\": \"charlie-munger\", \"filings\": {\"0001321655\": [{\"form\": \"4\", \"date\": \"2026-11-24\", \"doc\": \"https://www.sec.gov/Archives/edgar/data/1321655/000121106026000012/xslF345X06/form4-11252026_011156.xml\", \"accession\": \"0001211060-26-000012\"}, {\"form\": \"4\", \"date\": \"2026-11-24\", \"doc\": \"https://www.sec.gov/Archives/edgar/data/1321655/000182392326000017/xslF345X06/wk-form4_1795568813.xml\", \"accession\""
   },
@@ -2696,7 +2696,7 @@
    "floor": "07_stocks",
    "mode": "research",
    "ok": true,
-   "secs": 0.79,
+   "secs": 0.64,
    "status": "ok",
    "out": "{\"bot\": \"co-invest\", \"filings\": {\"0002115436\": [{\"form\": \"4\", \"date\": \"2026-11-30\", \"doc\": \"https://www.sec.gov/Archives/edgar/data/2115436/000211543626000054/xslF345X06/form4.xml\", \"accession\": \"0002115436-26-000054\"}, {\"form\": \"4\", \"date\": \"2026-11-30\", \"doc\": \"https://www.sec.gov/Archives/edgar/data/2115436/000211543626000052/xslF345X06/form4.xml\", \"accession\": \"0002115436-26-000052\"}, {\"form\":"
   },
@@ -2706,7 +2706,7 @@
    "floor": "07_stocks",
    "mode": "you-approve",
    "ok": true,
-   "secs": 0.73,
+   "secs": 0.68,
    "status": "ok",
    "out": "{\"bot\": \"dentrade\", \"filings\": {\"0001318605\": [{\"form\": \"10-Q\", \"date\": \"2026-10-22\", \"doc\": \"https://www.sec.gov/Archives/edgar/data/1318605/000162828026066775/tsla-20260930.htm\", \"accession\": \"0001628280-26-066775\"}, {\"form\": \"8-K\", \"date\": \"2026-10-21\", \"doc\": \"https://www.sec.gov/Archives/edgar/data/1318605/000162828026066738/tsla-20261021.htm\", \"accession\": \"0001628280-26-066738\"}, {\"form\": \""
   },
@@ -2716,7 +2716,7 @@
    "floor": "07_stocks",
    "mode": "you-approve",
    "ok": true,
-   "secs": 0.67,
+   "secs": 0.81,
    "status": "ok",
    "out": "{\"bot\": \"dip-desk\", \"filings\": {\"0001594805\": [{\"form\": \"8-K\", \"date\": \"2026-12-01\", \"doc\": \"https://www.sec.gov/Archives/edgar/data/1594805/000159480526000075/shop-20261201.htm\", \"accession\": \"0001594805-26-000075\"}, {\"form\": \"4\", \"date\": \"2026-11-13\", \"doc\": \"https://www.sec.gov/Archives/edgar/data/1594805/000159480526000072/xslF345X06/wk-form4_1794604087.xml\", \"accession\": \"0001594805-26-000072"
   },
@@ -2726,7 +2726,7 @@
    "floor": "07_stocks",
    "mode": "research",
    "ok": true,
-   "secs": 0.75,
+   "secs": 0.77,
    "status": "ok",
    "out": "{\"bot\": \"dividend-capture-desk\", \"filings\": {\"0001594805\": [{\"form\": \"8-K\", \"date\": \"2026-12-01\", \"doc\": \"https://www.sec.gov/Archives/edgar/data/1594805/000159480526000075/shop-20261201.htm\", \"accession\": \"0001594805-26-000075\"}, {\"form\": \"4\", \"date\": \"2026-11-13\", \"doc\": \"https://www.sec.gov/Archives/edgar/data/1594805/000159480526000072/xslF345X06/wk-form4_1794604087.xml\", \"accession\": \"0001594"
   },
@@ -2736,7 +2736,7 @@
    "floor": "07_stocks",
    "mode": "research",
    "ok": true,
-   "secs": 0.71,
+   "secs": 0.81,
    "status": "ok",
    "out": "{\"bot\": \"dividend-steward\", \"filings\": {\"0000886982\": []}}"
   },
@@ -2746,7 +2746,7 @@
    "floor": "07_stocks",
    "mode": "research",
    "ok": true,
-   "secs": 0.69,
+   "secs": 0.65,
    "status": "ok",
    "out": "{\"bot\": \"earnest\", \"filings\": {\"0000050863\": [{\"form\": \"10-Q\", \"date\": \"2026-10-30\", \"doc\": \"https://www.sec.gov/Archives/edgar/data/50863/000005086326000191/intc-20260926.htm\", \"accession\": \"0000050863-26-000191\"}, {\"form\": \"8-K\", \"date\": \"2026-10-29\", \"doc\": \"https://www.sec.gov/Archives/edgar/data/50863/000005086326000188/intc-20261029.htm\", \"accession\": \"0000050863-26-000188\"}, {\"form\": \"8-K\","
   },
@@ -2756,7 +2756,7 @@
    "floor": "07_stocks",
    "mode": "research",
    "ok": true,
-   "secs": 0.67,
+   "secs": 0.65,
    "status": "ok",
    "out": "{\"bot\": \"earnings-desk\", \"filings\": {\"0000059478\": [{\"form\": \"10-Q\", \"date\": \"2026-10-29\", \"doc\": \"https://www.sec.gov/Archives/edgar/data/59478/000005947826000108/lly-20260930.htm\", \"accession\": \"0000059478-26-000108\"}, {\"form\": \"8-K\", \"date\": \"2026-10-29\", \"doc\": \"https://www.sec.gov/Archives/edgar/data/59478/000005947826000104/lly-20261029.htm\", \"accession\": \"0000059478-26-000104\"}, {\"form\": \"1"
   },
@@ -2766,7 +2766,7 @@
    "floor": "07_stocks",
    "mode": "research",
    "ok": true,
-   "secs": 0.68,
+   "secs": 0.79,
    "status": "ok",
    "out": "{\"bot\": \"earnings-edge\", \"filings\": {\"0000731766\": [{\"form\": \"8-K\", \"date\": \"2026-11-09\", \"doc\": \"https://www.sec.gov/Archives/edgar/data/731766/000073176626000274/unh-20261103.htm\", \"accession\": \"0000731766-26-000274\"}, {\"form\": \"10-Q\", \"date\": \"2026-11-03\", \"doc\": \"https://www.sec.gov/Archives/edgar/data/731766/000073176626000266/unh-20260930.htm\", \"accession\": \"0000731766-26-000266\"}, {\"form\": "
   },
@@ -2776,7 +2776,7 @@
    "floor": "07_stocks",
    "mode": "research",
    "ok": true,
-   "secs": 0.77,
+   "secs": 0.66,
    "status": "ok",
    "out": "{\"bot\": \"earnings\", \"filings\": {\"0001783879\": [{\"form\": \"10-Q\", \"date\": \"2026-10-28\", \"doc\": \"https://www.sec.gov/Archives/edgar/data/1783879/000178387926000167/hood-20260930.htm\", \"accession\": \"0001783879-26-000167\"}, {\"form\": \"8-K\", \"date\": \"2026-10-27\", \"doc\": \"https://www.sec.gov/Archives/edgar/data/1783879/000178387926000164/hood-20261027.htm\", \"accession\": \"0001783879-26-000164\"}]}}"
   },
@@ -2786,7 +2786,7 @@
    "floor": "07_stocks",
    "mode": "research",
    "ok": true,
-   "secs": 0.77,
+   "secs": 0.65,
    "status": "ok",
    "out": "{\"bot\": \"edgar\", \"filings\": {\"0000354950\": []}}"
   },
@@ -2796,7 +2796,7 @@
    "floor": "07_stocks",
    "mode": "research",
    "ok": true,
-   "secs": 0.7,
+   "secs": 0.69,
    "status": "ok",
    "out": "{\"bot\": \"evidinvest-research\", \"filings\": {\"0000070858\": [{\"form\": \"4\", \"date\": \"2026-12-02\", \"doc\": \"https://www.sec.gov/Archives/edgar/data/70858/000007085826000611/xslF345X06/form4.xml\", \"accession\": \"0000070858-26-000611\"}]}}"
   },
@@ -2806,7 +2806,7 @@
    "floor": "07_stocks",
    "mode": "research",
    "ok": true,
-   "secs": 0.78,
+   "secs": 0.81,
    "status": "ok",
    "out": "{\"bot\": \"fail-dig\", \"filings\": {\"0000019617\": []}}"
   },
@@ -2816,7 +2816,7 @@
    "floor": "07_stocks",
    "mode": "research",
    "ok": true,
-   "secs": 0.66,
+   "secs": 0.65,
    "status": "ok",
    "out": "{\"bot\": \"filings\", \"filings\": {\"0001045810\": [{\"form\": \"4\", \"date\": \"2026-11-23\", \"doc\": \"https://www.sec.gov/Archives/edgar/data/1045810/000169684126000016/xslF345X06/wk-form4_1795470863.xml\", \"accession\": \"0001696841-26-000016\"}, {\"form\": \"8-K\", \"date\": \"2026-11-23\", \"doc\": \"https://www.sec.gov/Archives/edgar/data/1045810/000104581026000090/nvda-20261122.htm\", \"accession\": \"0001045810-26-000090\""
   },
@@ -2826,7 +2826,7 @@
    "floor": "07_stocks",
    "mode": "research",
    "ok": true,
-   "secs": 0.71,
+   "secs": 0.65,
    "status": "ok",
    "out": "{\"bot\": \"find-good-stocks\", \"filings\": {\"0000731766\": [{\"form\": \"4\", \"date\": \"2026-11-23\", \"doc\": \"https://www.sec.gov/Archives/edgar/data/731766/000073176626000284/xslF345X06/wk-form4_1795472593.xml\", \"accession\": \"0000731766-26-000284\"}, {\"form\": \"4\", \"date\": \"2026-11-13\", \"doc\": \"https://www.sec.gov/Archives/edgar/data/731766/000073176626000280/xslF345X06/wk-form4_1794605273.xml\", \"accession\": "
   },
@@ -2846,7 +2846,7 @@
    "floor": "07_stocks",
    "mode": "research",
    "ok": true,
-   "secs": 0.66,
+   "secs": 0.67,
    "status": "ok",
    "out": "{\"bot\": \"gavin-baker\", \"filings\": {\"0001341439\": [{\"form\": \"4\", \"date\": \"2026-11-20\", \"doc\": \"https://www.sec.gov/Archives/edgar/data/1341439/000134143926000127/xslF345X06/form4.xml\", \"accession\": \"0001341439-26-000127\"}, {\"form\": \"8-K\", \"date\": \"2026-11-20\", \"doc\": \"https://www.sec.gov/Archives/edgar/data/1341439/000119312526470351/orcl-20261118.htm\", \"accession\": \"0001193125-26-470351\"}, {\"form\""
   },
@@ -2856,7 +2856,7 @@
    "floor": "07_stocks",
    "mode": "research",
    "ok": true,
-   "secs": 0.65,
+   "secs": 0.73,
    "status": "ok",
    "out": "{\"bot\": \"gordon-gekko-finance-research-analyst\", \"filings\": {\"0000093410\": [{\"form\": \"4\", \"date\": \"2026-12-02\", \"doc\": \"https://www.sec.gov/Archives/edgar/data/93410/000009341026000210/xslF345X06/form4.xml\", \"accession\": \"0000093410-26-000210\"}, {\"form\": \"4\", \"date\": \"2026-12-02\", \"doc\": \"https://www.sec.gov/Archives/edgar/data/93410/000009341026000208/xslF345X06/form4.xml\", \"accession\": \"00000934"
   },
@@ -2876,7 +2876,7 @@
    "floor": "07_stocks",
    "mode": "you-approve",
    "ok": true,
-   "secs": 0.64,
+   "secs": 0.71,
    "status": "ok",
    "out": "{\"bot\": \"grokinhood\", \"filings\": {\"0001045810\": [{\"form\": \"4\", \"date\": \"2026-11-23\", \"doc\": \"https://www.sec.gov/Archives/edgar/data/1045810/000169684126000016/xslF345X06/wk-form4_1795470863.xml\", \"accession\": \"0001696841-26-000016\"}, {\"form\": \"8-K\", \"date\": \"2026-11-23\", \"doc\": \"https://www.sec.gov/Archives/edgar/data/1045810/000104581026000090/nvda-20261122.htm\", \"accession\": \"0001045810-26-0000"
   },
@@ -2886,7 +2886,7 @@
    "floor": "07_stocks",
    "mode": "you-approve",
    "ok": true,
-   "secs": 0.65,
+   "secs": 0.75,
    "status": "ok",
    "out": "{\"bot\": \"half-percent\", \"filings\": {\"0000078003\": [{\"form\": \"4\", \"date\": \"2026-12-01\", \"doc\": \"https://www.sec.gov/Archives/edgar/data/78003/000122520826009250/xslF345X06/doc4.xml\", \"accession\": \"0001225208-26-009250\"}, {\"form\": \"4\", \"date\": \"2026-11-16\", \"doc\": \"https://www.sec.gov/Archives/edgar/data/78003/000122520826009022/xslF345X06/doc4.xml\", \"accession\": \"0001225208-26-009022\"}, {\"form\": \"8"
   },
@@ -2896,7 +2896,7 @@
    "floor": "07_stocks",
    "mode": "research",
    "ok": true,
-   "secs": 0.65,
+   "secs": 0.89,
    "status": "ok",
    "out": "{\"bot\": \"insider\", \"filings\": {\"0000909832\": []}}"
   },
@@ -2906,7 +2906,7 @@
    "floor": "07_stocks",
    "mode": "research",
    "ok": true,
-   "secs": 0.66,
+   "secs": 0.7,
    "status": "ok",
    "out": "{\"bot\": \"insidermillions\", \"filings\": {\"0001652044\": [{\"form\": \"4\", \"date\": \"2026-12-02\", \"doc\": \"https://www.sec.gov/Archives/edgar/data/1652044/000119312526485643/xslF345X06/ownership.xml\", \"accession\": \"0001193125-26-485643\"}, {\"form\": \"4\", \"date\": \"2026-12-02\", \"doc\": \"https://www.sec.gov/Archives/edgar/data/1652044/000119312526485640/xslF345X06/ownership.xml\", \"accession\": \"0001193125-26-4856"
   },
@@ -2916,7 +2916,7 @@
    "floor": "07_stocks",
    "mode": "research",
    "ok": true,
-   "secs": 0.78,
+   "secs": 0.75,
    "status": "ok",
    "out": "{\"bot\": \"invest-bot\", \"filings\": {\"0001327068\": [{\"form\": \"8-K\", \"date\": \"2026-11-30\", \"doc\": \"https://www.sec.gov/Archives/edgar/data/1327068/000110465926132770/tm2629798d1_8k.htm\", \"accession\": \"0001104659-26-132770\"}, {\"form\": \"10-Q\", \"date\": \"2026-11-09\", \"doc\": \"https://www.sec.gov/Archives/edgar/data/1327068/000110465926123978/uso-20260930x10q.htm\", \"accession\": \"0001104659-26-123978\"}, {\"fo"
   },
@@ -2936,7 +2936,7 @@
    "floor": "07_stocks",
    "mode": "research",
    "ok": true,
-   "secs": 0.65,
+   "secs": 0.64,
    "status": "ok",
    "out": "{\"bot\": \"investbot-congress-trade-tracker\", \"filings\": {\"0001108524\": [{\"form\": \"8-K\", \"date\": \"2026-12-02\", \"doc\": \"https://www.sec.gov/Archives/edgar/data/1108524/000110852426000258/crm-20261202.htm\", \"accession\": \"0001108524-26-000258\"}, {\"form\": \"4\", \"date\": \"2026-11-23\", \"doc\": \"https://www.sec.gov/Archives/edgar/data/1108524/000110852426000255/xslF345X06/form4.xml\", \"accession\": \"0001108524-"
   },
@@ -2946,7 +2946,7 @@
    "floor": "07_stocks",
    "mode": "you-approve",
    "ok": true,
-   "secs": 0.83,
+   "secs": 0.75,
    "status": "ok",
    "out": "{\"bot\": \"investing-agent\", \"filings\": {\"0001041130\": []}}"
   },
@@ -2956,7 +2956,7 @@
    "floor": "07_stocks",
    "mode": "research",
    "ok": true,
-   "secs": 0.64,
+   "secs": 0.68,
    "status": "ok",
    "out": "{\"bot\": \"investment-research-stack\", \"filings\": {\"0000050863\": [{\"form\": \"4\", \"date\": \"2026-11-04\", \"doc\": \"https://www.sec.gov/Archives/edgar/data/50863/000005086326000195/xslF345X06/form4.xml\", \"accession\": \"0000050863-26-000195\"}, {\"form\": \"4\", \"date\": \"2026-11-02\", \"doc\": \"https://www.sec.gov/Archives/edgar/data/50863/000005086326000194/xslF345X06/form4.xml\", \"accession\": \"0000050863-26-000194"
   },
@@ -2966,7 +2966,7 @@
    "floor": "07_stocks",
    "mode": "you-approve",
    "ok": true,
-   "secs": 0.64,
+   "secs": 0.65,
    "status": "ok",
    "out": "{\"bot\": \"investor-bot\", \"filings\": {\"0001321655\": [{\"form\": \"4\", \"date\": \"2026-11-24\", \"doc\": \"https://www.sec.gov/Archives/edgar/data/1321655/000121106026000012/xslF345X06/form4-11252026_011156.xml\", \"accession\": \"0001211060-26-000012\"}, {\"form\": \"4\", \"date\": \"2026-11-24\", \"doc\": \"https://www.sec.gov/Archives/edgar/data/1321655/000182392326000017/xslF345X06/wk-form4_1795568813.xml\", \"accession\": "
   },
@@ -2976,7 +2976,7 @@
    "floor": "07_stocks",
    "mode": "research",
    "ok": true,
-   "secs": 0.68,
+   "secs": 0.64,
    "status": "ok",
    "out": "{\"bot\": \"kpi-data-room\", \"filings\": {\"0000884394\": []}}"
   },
@@ -2986,7 +2986,7 @@
    "floor": "07_stocks",
    "mode": "you-approve",
    "ok": true,
-   "secs": 0.65,
+   "secs": 0.75,
    "status": "ok",
    "out": "{\"bot\": \"laggy8\", \"filings\": {\"0001381197\": [{\"form\": \"4\", \"date\": \"2026-12-02\", \"doc\": \"https://www.sec.gov/Archives/edgar/data/1381197/000138119726000165/xslF345X06/ownership.xml\", \"accession\": \"0001381197-26-000165\"}, {\"form\": \"10-Q\", \"date\": \"2026-11-05\", \"doc\": \"https://www.sec.gov/Archives/edgar/data/1381197/000138119726000163/ibkr-20260930.htm\", \"accession\": \"0001381197-26-000163\"}, {\"form\""
   },
@@ -2996,7 +2996,7 @@
    "floor": "07_stocks",
    "mode": "research",
    "ok": true,
-   "secs": 0.64,
+   "secs": 0.81,
    "status": "ok",
    "out": "{\"bot\": \"lookout\", \"filings\": {\"0001594805\": []}}"
   },
@@ -3006,7 +3006,7 @@
    "floor": "07_stocks",
    "mode": "research",
    "ok": true,
-   "secs": 0.71,
+   "secs": 0.64,
    "status": "ok",
    "out": "{\"bot\": \"market-memo-publisher\", \"filings\": {\"0001744489\": [{\"form\": \"4\", \"date\": \"2026-12-02\", \"doc\": \"https://www.sec.gov/Archives/edgar/data/1744489/000162828026076804/xslF345X06/wk-form4_1796247232.xml\", \"accession\": \"0001628280-26-076804\"}, {\"form\": \"4\", \"date\": \"2026-12-02\", \"doc\": \"https://www.sec.gov/Archives/edgar/data/1744489/000162828026076803/xslF345X06/wk-form4_1796247224.xml\", \"acces"
   },
@@ -3016,7 +3016,7 @@
    "floor": "07_stocks",
    "mode": "research",
    "ok": true,
-   "secs": 0.74,
+   "secs": 0.77,
    "status": "ok",
    "out": "{\"bot\": \"merger-watch\", \"filings\": {\"0001222333\": [{\"form\": \"10-K\", \"date\": \"2026-11-24\", \"doc\": \"https://www.sec.gov/Archives/edgar/data/1222333/000143774926038190/gld20260930_10k.htm\", \"accession\": \"0001437749-26-038190\"}, {\"form\": \"8-K\", \"date\": \"2026-09-28\", \"doc\": \"https://www.sec.gov/Archives/edgar/data/1222333/000143774926031296/gld20260911_8k.htm\", \"accession\": \"0001437749-26-031296\"}, {\"f"
   },
@@ -3026,7 +3026,7 @@
    "floor": "07_stocks",
    "mode": "you-approve",
    "ok": true,
-   "secs": 0.66,
+   "secs": 0.65,
    "status": "ok",
    "out": "{\"bot\": \"micro-cap-catalyst\", \"filings\": {\"0000320193\": [{\"form\": \"4\", \"date\": \"2026-11-30\", \"doc\": \"https://www.sec.gov/Archives/edgar/data/320193/000114036126046128/xslF345X06/form4.xml\", \"accession\": \"0001140361-26-046128\"}, {\"form\": \"4\", \"date\": \"2026-11-25\", \"doc\": \"https://www.sec.gov/Archives/edgar/data/320193/000114036126045775/xslF345X06/form4.xml\", \"accession\": \"0001140361-26-045775\"}, {"
   },
@@ -3036,7 +3036,7 @@
    "floor": "07_stocks",
    "mode": "research",
    "ok": true,
-   "secs": 0.65,
+   "secs": 0.76,
    "status": "ok",
    "out": "{\"bot\": \"moatmark\", \"filings\": {\"0000002488\": [{\"form\": \"8-K\", \"date\": \"2026-11-20\", \"doc\": \"https://www.sec.gov/Archives/edgar/data/2488/000000248826000218/amd-20261118.htm\", \"accession\": \"0000002488-26-000218\"}, {\"form\": \"4\", \"date\": \"2026-11-19\", \"doc\": \"https://www.sec.gov/Archives/edgar/data/2488/000000248826000215/xslF345X06/wk-form4_1795122423.xml\", \"accession\": \"0000002488-26-000215\"}, {\"f"
   },
@@ -3046,7 +3046,7 @@
    "floor": "07_stocks",
    "mode": "research",
    "ok": true,
-   "secs": 0.74,
+   "secs": 0.67,
    "status": "ok",
    "out": "{\"bot\": \"money-stocks-by-thewakeninq2\", \"filings\": {\"0000012927\": [{\"form\": \"4\", \"date\": \"2026-11-18\", \"doc\": \"https://www.sec.gov/Archives/edgar/data/12927/000122520826009059/xslF345X06/doc4.xml\", \"accession\": \"0001225208-26-009059\"}, {\"form\": \"4\", \"date\": \"2026-11-12\", \"doc\": \"https://www.sec.gov/Archives/edgar/data/12927/000122520826008886/xslF345X06/doc4.xml\", \"accession\": \"0001225208-26-00888"
   },
@@ -3056,7 +3056,7 @@
    "floor": "07_stocks",
    "mode": "research",
    "ok": true,
-   "secs": 0.64,
+   "secs": 0.89,
    "status": "ok",
    "out": "{\"bot\": \"mstr-morning-by-tina\", \"filings\": {\"0001050446\": [{\"form\": \"8-K\", \"date\": \"2026-11-30\", \"doc\": \"https://www.sec.gov/Archives/edgar/data/1050446/000119312526480940/mstr-20261130.htm\", \"accession\": \"0001193125-26-480940\"}, {\"form\": \"8-K\", \"date\": \"2026-11-23\", \"doc\": \"https://www.sec.gov/Archives/edgar/data/1050446/000119312526470961/mstr-20261123.htm\", \"accession\": \"0001193125-26-470961\"},"
   },
@@ -3066,7 +3066,7 @@
    "floor": "07_stocks",
    "mode": "research",
    "ok": true,
-   "secs": 0.64,
+   "secs": 0.66,
    "status": "ok",
    "out": "{\"bot\": \"ox-alpha\", \"filings\": {\"0000078003\": [{\"form\": \"4\", \"date\": \"2026-12-01\", \"doc\": \"https://www.sec.gov/Archives/edgar/data/78003/000122520826009250/xslF345X06/doc4.xml\", \"accession\": \"0001225208-26-009250\"}, {\"form\": \"4\", \"date\": \"2026-11-16\", \"doc\": \"https://www.sec.gov/Archives/edgar/data/78003/000122520826009022/xslF345X06/doc4.xml\", \"accession\": \"0001225208-26-009022\"}, {\"form\": \"8-K\","
   },
@@ -3076,7 +3076,7 @@
    "floor": "07_stocks",
    "mode": "research",
    "ok": true,
-   "secs": 0.64,
+   "secs": 0.66,
    "status": "ok",
    "out": "{\"bot\": \"pelosi\", \"filings\": {\"0001045810\": [{\"form\": \"4\", \"date\": \"2026-11-23\", \"doc\": \"https://www.sec.gov/Archives/edgar/data/1045810/000169684126000016/xslF345X06/wk-form4_1795470863.xml\", \"accession\": \"0001696841-26-000016\"}, {\"form\": \"8-K\", \"date\": \"2026-11-23\", \"doc\": \"https://www.sec.gov/Archives/edgar/data/1045810/000104581026000090/nvda-20261122.htm\", \"accession\": \"0001045810-26-000090\"}"
   },
@@ -3096,7 +3096,7 @@
    "floor": "07_stocks",
    "mode": "research",
    "ok": true,
-   "secs": 0.65,
+   "secs": 0.67,
    "status": "ok",
    "out": "{\"bot\": \"premium-financial-newsletter-research\", \"filings\": {\"0001065280\": [{\"form\": \"4\", \"date\": \"2026-12-02\", \"doc\": \"https://www.sec.gov/Archives/edgar/data/1065280/000106528026000340/xslF345X06/wk-form4_1796247321.xml\", \"accession\": \"0001065280-26-000340\"}, {\"form\": \"4\", \"date\": \"2026-12-02\", \"doc\": \"https://www.sec.gov/Archives/edgar/data/1065280/000106528026000338/xslF345X06/wk-form4_1796247"
   },
@@ -3106,7 +3106,7 @@
    "floor": "07_stocks",
    "mode": "research",
    "ok": true,
-   "secs": 0.64,
+   "secs": 0.65,
    "status": "ok",
    "out": "{\"bot\": \"research-lead\", \"filings\": {\"0001679788\": [{\"form\": \"8-K\", \"date\": \"2026-11-30\", \"doc\": \"https://www.sec.gov/Archives/edgar/data/1679788/000167978826000125/coin-20261130.htm\", \"accession\": \"0001679788-26-000125\"}, {\"form\": \"4\", \"date\": \"2026-11-25\", \"doc\": \"https://www.sec.gov/Archives/edgar/data/1679788/000185143226000004/xslF345X06/form4-11252026_041104.xml\", \"accession\": \"0001851432-26"
   },
@@ -3116,7 +3116,7 @@
    "floor": "07_stocks",
    "mode": "research",
    "ok": true,
-   "secs": 0.84,
+   "secs": 0.74,
    "status": "ok",
    "out": "{\"bot\": \"ricochet\", \"filings\": {\"0001330568\": [{\"form\": \"8-K\", \"date\": \"2026-11-13\", \"doc\": \"https://www.sec.gov/Archives/edgar/data/1330568/000143774926036920/slv20261112_8k.htm\", \"accession\": \"0001437749-26-036920\"}, {\"form\": \"10-Q\", \"date\": \"2026-11-06\", \"doc\": \"https://www.sec.gov/Archives/edgar/data/1330568/000143774926035541/slv20260930_10q.htm\", \"accession\": \"0001437749-26-035541\"}, {\"form\""
   },
@@ -3126,7 +3126,7 @@
    "floor": "07_stocks",
    "mode": "you-approve",
    "ok": true,
-   "secs": 0.65,
+   "secs": 0.66,
    "status": "ok",
    "out": "{\"bot\": \"robinhood-agentic-desk\", \"filings\": {\"0001108524\": [{\"form\": \"8-K\", \"date\": \"2026-12-02\", \"doc\": \"https://www.sec.gov/Archives/edgar/data/1108524/000110852426000258/crm-20261202.htm\", \"accession\": \"0001108524-26-000258\"}, {\"form\": \"4\", \"date\": \"2026-11-23\", \"doc\": \"https://www.sec.gov/Archives/edgar/data/1108524/000110852426000255/xslF345X06/form4.xml\", \"accession\": \"0001108524-26-000255\""
   },
@@ -3136,7 +3136,7 @@
    "floor": "07_stocks",
    "mode": "you-approve",
    "ok": true,
-   "secs": 0.63,
+   "secs": 0.64,
    "status": "ok",
    "out": "{\"bot\": \"robinhood-trading-autonomous\", \"filings\": {\"0002115436\": [{\"form\": \"4\", \"date\": \"2026-11-30\", \"doc\": \"https://www.sec.gov/Archives/edgar/data/2115436/000211543626000054/xslF345X06/form4.xml\", \"accession\": \"0002115436-26-000054\"}, {\"form\": \"4\", \"date\": \"2026-11-30\", \"doc\": \"https://www.sec.gov/Archives/edgar/data/2115436/000211543626000052/xslF345X06/form4.xml\", \"accession\": \"0002115436-26"
   },
@@ -3166,7 +3166,7 @@
    "floor": "07_stocks",
    "mode": "research",
    "ok": true,
-   "secs": 0.65,
+   "secs": 0.68,
    "status": "ok",
    "out": "{\"bot\": \"spacex-tesla-radar\", \"filings\": {\"0001783879\": [{\"form\": \"4\", \"date\": \"2026-11-30\", \"doc\": \"https://www.sec.gov/Archives/edgar/data/1783879/000110465926132872/xslF345X06/tm2630846-1_4seq1.xml\", \"accession\": \"0001104659-26-132872\"}, {\"form\": \"4\", \"date\": \"2026-11-19\", \"doc\": \"https://www.sec.gov/Archives/edgar/data/1783879/000187091426000031/xslF345X06/wk-form4_1795124028.xml\", \"accession\""
   },
@@ -3176,7 +3176,7 @@
    "floor": "07_stocks",
    "mode": "research",
    "ok": true,
-   "secs": 0.66,
+   "secs": 0.67,
    "status": "ok",
    "out": "{\"bot\": \"spcx-bot\", \"filings\": {\"0001181412\": [{\"form\": \"8-K\", \"date\": \"2026-11-06\", \"doc\": \"https://www.sec.gov/Archives/edgar/data/1181412/000162828026071689/spcx-20261104.htm\", \"accession\": \"0001628280-26-071689\"}, {\"form\": \"8-K\", \"date\": \"2026-10-26\", \"doc\": \"https://www.sec.gov/Archives/edgar/data/1181412/000110465926118614/tm2628247d1_8k.htm\", \"accession\": \"0001104659-26-118614\"}, {\"form\": \""
   },
@@ -3186,7 +3186,7 @@
    "floor": "07_stocks",
    "mode": "research",
    "ok": true,
-   "secs": 0.64,
+   "secs": 0.68,
    "status": "ok",
    "out": "{\"bot\": \"spcx-watch\", \"filings\": {\"0001181412\": [{\"form\": \"8-K\", \"date\": \"2026-11-06\", \"doc\": \"https://www.sec.gov/Archives/edgar/data/1181412/000162828026071689/spcx-20261104.htm\", \"accession\": \"0001628280-26-071689\"}, {\"form\": \"8-K\", \"date\": \"2026-10-26\", \"doc\": \"https://www.sec.gov/Archives/edgar/data/1181412/000110465926118614/tm2628247d1_8k.htm\", \"accession\": \"0001104659-26-118614\"}, {\"form\":"
   },
@@ -3196,7 +3196,7 @@
    "floor": "07_stocks",
    "mode": "you-approve",
    "ok": true,
-   "secs": 0.74,
+   "secs": 0.64,
    "status": "ok",
    "out": "{\"bot\": \"stock-ladder-bot\", \"filings\": {\"0001543151\": [{\"form\": \"4\", \"date\": \"2026-11-18\", \"doc\": \"https://www.sec.gov/Archives/edgar/data/1543151/000211186726000015/xslF345X06/primarydocument.xml\", \"accession\": \"0002111867-26-000015\"}, {\"form\": \"4\", \"date\": \"2026-11-18\", \"doc\": \"https://www.sec.gov/Archives/edgar/data/1543151/000207176126000014/xslF345X06/primarydocument.xml\", \"accession\": \"00020"
   },
@@ -3206,7 +3206,7 @@
    "floor": "07_stocks",
    "mode": "you-approve",
    "ok": true,
-   "secs": 0.85,
+   "secs": 1.16,
    "status": "ok",
    "out": "{\"bot\": \"stock-lilo-strategy-2\", \"filings\": {\"0000019617\": []}}"
   },
@@ -3216,7 +3216,7 @@
    "floor": "07_stocks",
    "mode": "you-approve",
    "ok": true,
-   "secs": 0.9,
+   "secs": 0.89,
    "status": "ok",
    "out": "{\"bot\": \"stock-lilo-strategy\", \"filings\": {\"0000019617\": []}}"
   },
@@ -3226,7 +3226,7 @@
    "floor": "07_stocks",
    "mode": "research",
    "ok": true,
-   "secs": 0.65,
+   "secs": 0.71,
    "status": "ok",
    "out": "{\"bot\": \"stock-market-manager\", \"filings\": {\"0001783879\": [{\"form\": \"4\", \"date\": \"2026-11-30\", \"doc\": \"https://www.sec.gov/Archives/edgar/data/1783879/000110465926132872/xslF345X06/tm2630846-1_4seq1.xml\", \"accession\": \"0001104659-26-132872\"}, {\"form\": \"4\", \"date\": \"2026-11-19\", \"doc\": \"https://www.sec.gov/Archives/edgar/data/1783879/000187091426000031/xslF345X06/wk-form4_1795124028.xml\", \"accessio"
   },
@@ -3236,7 +3236,7 @@
    "floor": "07_stocks",
    "mode": "research",
    "ok": true,
-   "secs": 0.7,
+   "secs": 0.84,
    "status": "ok",
    "out": "{\"bot\": \"stock-research-desk\", \"filings\": {\"0000731766\": [{\"form\": \"4\", \"date\": \"2026-11-23\", \"doc\": \"https://www.sec.gov/Archives/edgar/data/731766/000073176626000284/xslF345X06/wk-form4_1795472593.xml\", \"accession\": \"0000731766-26-000284\"}, {\"form\": \"4\", \"date\": \"2026-11-13\", \"doc\": \"https://www.sec.gov/Archives/edgar/data/731766/000073176626000280/xslF345X06/wk-form4_1794605273.xml\", \"accession"
   },
@@ -3246,7 +3246,7 @@
    "floor": "07_stocks",
    "mode": "research",
    "ok": true,
-   "secs": 0.64,
+   "secs": 0.74,
    "status": "ok",
    "out": "{\"bot\": \"stock-stu\", \"filings\": {\"0000789019\": [{\"form\": \"4\", \"date\": \"2026-12-01\", \"doc\": \"https://www.sec.gov/Archives/edgar/data/789019/000078901926000240/xslF345X06/form4.xml\", \"accession\": \"0000789019-26-000240\"}, {\"form\": \"4\", \"date\": \"2026-12-01\", \"doc\": \"https://www.sec.gov/Archives/edgar/data/789019/000078901926000239/xslF345X06/form4.xml\", \"accession\": \"0000789019-26-000239\"}, {\"form\": \""
   },
@@ -3256,7 +3256,7 @@
    "floor": "07_stocks",
    "mode": "research",
    "ok": true,
-   "secs": 0.76,
+   "secs": 0.83,
    "status": "ok",
    "out": "{\"bot\": \"stonkie\", \"filings\": {\"0001413329\": [{\"form\": \"10-Q\", \"date\": \"2026-10-23\", \"doc\": \"https://www.sec.gov/Archives/edgar/data/1413329/000162828026066976/pm-20260930.htm\", \"accession\": \"0001628280-26-066976\"}, {\"form\": \"8-K\", \"date\": \"2026-10-21\", \"doc\": \"https://www.sec.gov/Archives/edgar/data/1413329/000162828026066596/pm-20261021.htm\", \"accession\": \"0001628280-26-066596\"}, {\"form\": \"8-K\","
   },
@@ -3266,7 +3266,7 @@
    "floor": "07_stocks",
    "mode": "research",
    "ok": true,
-   "secs": 0.64,
+   "secs": 0.72,
    "status": "ok",
    "out": "{\"bot\": \"strive-daily\", \"filings\": {\"0000723125\": [{\"form\": \"8-K\", \"date\": \"2026-11-05\", \"doc\": \"https://www.sec.gov/Archives/edgar/data/723125/000110465926123389/tm2629062d1_8k.htm\", \"accession\": \"0001104659-26-123389\"}, {\"form\": \"4\", \"date\": \"2026-10-20\", \"doc\": \"https://www.sec.gov/Archives/edgar/data/723125/000156823826000003/xslF345X06/primarydocument.xml\", \"accession\": \"0001568238-26-000003\""
   },
@@ -3286,7 +3286,7 @@
    "floor": "07_stocks",
    "mode": "research",
    "ok": true,
-   "secs": 0.64,
+   "secs": 0.65,
    "status": "ok",
    "out": "{\"bot\": \"tally\", \"filings\": {\"0001874178\": [{\"form\": \"8-K\", \"date\": \"2026-11-17\", \"doc\": \"https://www.sec.gov/Archives/edgar/data/1874178/000187417826000073/rivn-20261115.htm\", \"accession\": \"0001874178-26-000073\"}, {\"form\": \"10-Q\", \"date\": \"2026-10-29\", \"doc\": \"https://www.sec.gov/Archives/edgar/data/1874178/000187417826000066/rivn-20260930.htm\", \"accession\": \"0001874178-26-000066\"}, {\"form\": \"8-K"
   },
@@ -3296,7 +3296,7 @@
    "floor": "07_stocks",
    "mode": "research",
    "ok": true,
-   "secs": 0.64,
+   "secs": 0.65,
    "status": "ok",
    "out": "{\"bot\": \"teemtape\", \"filings\": {\"0000078003\": [{\"form\": \"4\", \"date\": \"2026-12-01\", \"doc\": \"https://www.sec.gov/Archives/edgar/data/78003/000122520826009250/xslF345X06/doc4.xml\", \"accession\": \"0001225208-26-009250\"}, {\"form\": \"4\", \"date\": \"2026-11-16\", \"doc\": \"https://www.sec.gov/Archives/edgar/data/78003/000122520826009022/xslF345X06/doc4.xml\", \"accession\": \"0001225208-26-009022\"}, {\"form\": \"8-K\","
   },
@@ -3306,7 +3306,7 @@
    "floor": "07_stocks",
    "mode": "research",
    "ok": true,
-   "secs": 0.7,
+   "secs": 0.66,
    "status": "ok",
    "out": "{\"bot\": \"the-great-gatsby\", \"filings\": {\"0000078003\": [{\"form\": \"4\", \"date\": \"2026-12-01\", \"doc\": \"https://www.sec.gov/Archives/edgar/data/78003/000122520826009250/xslF345X06/doc4.xml\", \"accession\": \"0001225208-26-009250\"}, {\"form\": \"4\", \"date\": \"2026-11-16\", \"doc\": \"https://www.sec.gov/Archives/edgar/data/78003/000122520826009022/xslF345X06/doc4.xml\", \"accession\": \"0001225208-26-009022\"}, {\"form\""
   },
@@ -3316,7 +3316,7 @@
    "floor": "07_stocks",
    "mode": "research",
    "ok": true,
-   "secs": 0.7,
+   "secs": 0.66,
    "status": "ok",
    "out": "{\"bot\": \"thesis-researcher\", \"filings\": {\"0001045810\": [{\"form\": \"4\", \"date\": \"2026-11-23\", \"doc\": \"https://www.sec.gov/Archives/edgar/data/1045810/000169684126000016/xslF345X06/wk-form4_1795470863.xml\", \"accession\": \"0001696841-26-000016\"}, {\"form\": \"8-K\", \"date\": \"2026-11-23\", \"doc\": \"https://www.sec.gov/Archives/edgar/data/1045810/000104581026000090/nvda-20261122.htm\", \"accession\": \"0001045810-"
   },
@@ -3326,7 +3326,7 @@
    "floor": "07_stocks",
    "mode": "research",
    "ok": true,
-   "secs": 0.65,
+   "secs": 0.66,
    "status": "ok",
    "out": "{\"bot\": \"value\", \"filings\": {\"0001222333\": [{\"form\": \"10-K\", \"date\": \"2026-11-24\", \"doc\": \"https://www.sec.gov/Archives/edgar/data/1222333/000143774926038190/gld20260930_10k.htm\", \"accession\": \"0001437749-26-038190\"}, {\"form\": \"8-K\", \"date\": \"2026-09-28\", \"doc\": \"https://www.sec.gov/Archives/edgar/data/1222333/000143774926031296/gld20260911_8k.htm\", \"accession\": \"0001437749-26-031296\"}, {\"form\": \""
   },
@@ -3356,7 +3356,7 @@
    "floor": "07_stocks",
    "mode": "research",
    "ok": true,
-   "secs": 0.75,
+   "secs": 0.74,
    "status": "ok",
    "out": "{\"bot\": \"warren\", \"filings\": {\"0001780652\": [{\"form\": \"4\", \"date\": \"2026-06-22\", \"doc\": \"https://www.sec.gov/Archives/edgar/data/1780652/000180299326000005/xslF345X06/form4-06222026_040601.xml\", \"accession\": \"0001802993-26-000005\"}, {\"form\": \"4\", \"date\": \"2026-06-17\", \"doc\": \"https://www.sec.gov/Archives/edgar/data/1780652/000180299326000003/xslF345X06/form4-06182026_010627.xml\", \"accession\": \"000"
   },
@@ -3386,7 +3386,7 @@
    "floor": "07_stocks",
    "mode": "research",
    "ok": true,
-   "secs": 0.64,
+   "secs": 0.65,
    "status": "ok",
    "out": "{\"bot\": \"x-alpha\", \"filings\": {\"0001341439\": [{\"form\": \"4\", \"date\": \"2026-11-20\", \"doc\": \"https://www.sec.gov/Archives/edgar/data/1341439/000134143926000127/xslF345X06/form4.xml\", \"accession\": \"0001341439-26-000127\"}, {\"form\": \"8-K\", \"date\": \"2026-11-20\", \"doc\": \"https://www.sec.gov/Archives/edgar/data/1341439/000119312526470351/orcl-20261118.htm\", \"accession\": \"0001193125-26-470351\"}, {\"form\": \"8"
   },
@@ -3396,9 +3396,9 @@
    "floor": "08_crypto",
    "mode": "paper",
    "ok": true,
-   "secs": 1.64,
+   "secs": 1.44,
    "status": "ok",
-   "out": "{\"bot\": \"agentworld\", \"mode\": \"paper\", \"symbol\": \"ETHUSD\", \"results\": [{\"equity\": \"102872.74\", \"cash\": \"60805.51\", \"positions\": 11, \"error\": null}, {\"note\": \"no rule fired\"}, {\"checked\": 11, \"closed\": [{\"closed\": \"LINKUSD\", \"plpc\": -4.85, \"why\": \"stop 4.0% hit\", \"resp\": \"{'_error': 403, '_body': '{\\\"available\\\":\\\"0.000000001\\\",\\\"balance\\\":\\\"0.000969737\\\",\\\"co\"}]}]}"
+   "out": "{\"bot\": \"agentworld\", \"mode\": \"paper\", \"symbol\": \"ETHUSD\", \"results\": [{\"equity\": \"102879.25\", \"cash\": \"60305.11\", \"positions\": 11, \"error\": null}, {\"note\": \"no rule fired\"}, {\"checked\": 11, \"closed\": [{\"closed\": \"LINKUSD\", \"plpc\": -4.85, \"why\": \"stop 4.0% hit\", \"resp\": \"{'_error': 403, '_body': '{\\\"available\\\":\\\"0.000000001\\\",\\\"balance\\\":\\\"0.000969737\\\",\\\"co\"}]}]}"
   },
   {
    "file": "profiles/08_crypto/altcoin-lab.yaml",
@@ -3406,9 +3406,9 @@
    "floor": "08_crypto",
    "mode": "paper",
    "ok": true,
-   "secs": 1.43,
+   "secs": 1.42,
    "status": "ok",
-   "out": "{\"bot\": \"altcoin-lab\", \"mode\": \"paper\", \"symbol\": \"ETHUSD\", \"results\": [{\"equity\": \"102872.74\", \"cash\": \"60805.51\", \"positions\": 11, \"error\": null}, {\"note\": \"no rule fired\"}, {\"checked\": 11, \"closed\": [{\"closed\": \"LINKUSD\", \"plpc\": -4.85, \"why\": \"stop 4.0% hit\", \"resp\": \"{'_error': 403, '_body': '{\\\"available\\\":\\\"0.000000001\\\",\\\"balance\\\":\\\"0.000969737\\\",\\\"co\"}]}]}"
+   "out": "{\"bot\": \"altcoin-lab\", \"mode\": \"paper\", \"symbol\": \"ETHUSD\", \"results\": [{\"equity\": \"102879.25\", \"cash\": \"60305.11\", \"positions\": 11, \"error\": null}, {\"note\": \"no rule fired\"}, {\"checked\": 11, \"closed\": [{\"closed\": \"LINKUSD\", \"plpc\": -4.85, \"why\": \"stop 4.0% hit\", \"resp\": \"{'_error': 403, '_body': '{\\\"available\\\":\\\"0.000000001\\\",\\\"balance\\\":\\\"0.000969737\\\",\\\"co\"}]}]}"
   },
   {
    "file": "profiles/08_crypto/anon-creator-tracer.yaml",
@@ -3416,9 +3416,9 @@
    "floor": "08_crypto",
    "mode": "paper",
    "ok": true,
-   "secs": 1.43,
+   "secs": 1.65,
    "status": "ok",
-   "out": "{\"bot\": \"anon-creator-tracer\", \"mode\": \"paper\", \"symbol\": \"LINKUSD\", \"results\": [{\"equity\": \"102872.74\", \"cash\": \"60805.51\", \"positions\": 11, \"error\": null}, {\"note\": \"no rule fired\"}, {\"checked\": 11, \"closed\": [{\"closed\": \"LINKUSD\", \"plpc\": -4.85, \"why\": \"stop 4.0% hit\", \"resp\": \"{'_error': 403, '_body': '{\\\"available\\\":\\\"0.000000001\\\",\\\"balance\\\":\\\"0.000969737\\\",\\\"co\"}]}]}"
+   "out": "{\"bot\": \"anon-creator-tracer\", \"mode\": \"paper\", \"symbol\": \"LINKUSD\", \"results\": [{\"equity\": \"102879.25\", \"cash\": \"60305.11\", \"positions\": 11, \"error\": null}, {\"note\": \"no rule fired\"}, {\"checked\": 11, \"closed\": [{\"closed\": \"LINKUSD\", \"plpc\": -4.85, \"why\": \"stop 4.0% hit\", \"resp\": \"{'_error': 403, '_body': '{\\\"available\\\":\\\"0.000000001\\\",\\\"balance\\\":\\\"0.000969737\\\",\\\"co\"}]}]}"
   },
   {
    "file": "profiles/08_crypto/bills-yo.yaml",
@@ -3426,9 +3426,9 @@
    "floor": "08_crypto",
    "mode": "paper",
    "ok": true,
-   "secs": 1.44,
+   "secs": 3.0,
    "status": "ok",
-   "out": "{\"bot\": \"bills-yo\", \"mode\": \"paper\", \"symbol\": \"ARBUSD\", \"results\": [{\"equity\": \"102872.74\", \"cash\": \"60805.51\", \"positions\": 11, \"error\": null}, {\"note\": \"no rule fired\"}, {\"checked\": 11, \"closed\": [{\"closed\": \"LINKUSD\", \"plpc\": -4.85, \"why\": \"stop 4.0% hit\", \"resp\": \"{'_error': 403, '_body': '{\\\"available\\\":\\\"0.000000001\\\",\\\"balance\\\":\\\"0.000969737\\\",\\\"co\"}]}]}"
+   "out": "{\"bot\": \"bills-yo\", \"mode\": \"paper\", \"symbol\": \"ARBUSD\", \"results\": [{\"equity\": \"102879.25\", \"cash\": \"60305.11\", \"positions\": 11, \"error\": null}, {\"fired\": \"10d move +0.00 > 2.5xATR 0.00 | 0.12 above 200d SMA 0.11\", \"side\": \"buy\", \"notional\": 500.0, \"stop_pct\": 4, \"order\": {\"_error\": 422, \"_body\": \"{\\\"code\\\":42210000,\\\"message\\\":\\\"invalid crypto time_in_force\\\"}\"}}, {\"checked\": 11, \"closed\": [{\"cl"
   },
   {
    "file": "profiles/08_crypto/bitcoin-study-bot.yaml",
@@ -3436,9 +3436,9 @@
    "floor": "08_crypto",
    "mode": "paper",
    "ok": true,
-   "secs": 1.44,
+   "secs": 1.42,
    "status": "ok",
-   "out": "{\"bot\": \"bitcoin-study-bot\", \"mode\": \"paper\", \"symbol\": \"BTCUSD\", \"results\": [{\"equity\": \"102872.74\", \"cash\": \"60805.51\", \"positions\": 11, \"error\": null}, {\"note\": \"no rule fired\"}, {\"checked\": 11, \"closed\": [{\"closed\": \"LINKUSD\", \"plpc\": -4.85, \"why\": \"stop 4.0% hit\", \"resp\": \"{'_error': 403, '_body': '{\\\"available\\\":\\\"0.000000001\\\",\\\"balance\\\":\\\"0.000969737\\\",\\\"co\"}]}]}"
+   "out": "{\"bot\": \"bitcoin-study-bot\", \"mode\": \"paper\", \"symbol\": \"BTCUSD\", \"results\": [{\"equity\": \"102879.25\", \"cash\": \"60305.11\", \"positions\": 11, \"error\": null}, {\"note\": \"no rule fired\"}, {\"checked\": 11, \"closed\": [{\"closed\": \"LINKUSD\", \"plpc\": -4.85, \"why\": \"stop 4.0% hit\", \"resp\": \"{'_error': 403, '_body': '{\\\"available\\\":\\\"0.000000001\\\",\\\"balance\\\":\\\"0.000969737\\\",\\\"co\"}]}]}"
   },
   {
    "file": "profiles/08_crypto/blockchain-data-expert.yaml",
@@ -3446,9 +3446,9 @@
    "floor": "08_crypto",
    "mode": "paper",
    "ok": true,
-   "secs": 1.44,
+   "secs": 1.42,
    "status": "ok",
-   "out": "{\"bot\": \"blockchain-data-expert\", \"mode\": \"paper\", \"symbol\": \"DOTUSD\", \"results\": [{\"equity\": \"102872.74\", \"cash\": \"60805.51\", \"positions\": 11, \"error\": null}, {\"note\": \"no rule fired\"}, {\"checked\": 11, \"closed\": [{\"closed\": \"LINKUSD\", \"plpc\": -4.85, \"why\": \"stop 4.0% hit\", \"resp\": \"{'_error': 403, '_body': '{\\\"available\\\":\\\"0.000000001\\\",\\\"balance\\\":\\\"0.000969737\\\",\\\"co\"}]}]}"
+   "out": "{\"bot\": \"blockchain-data-expert\", \"mode\": \"paper\", \"symbol\": \"DOTUSD\", \"results\": [{\"equity\": \"102879.25\", \"cash\": \"60305.11\", \"positions\": 11, \"error\": null}, {\"note\": \"no rule fired\"}, {\"checked\": 11, \"closed\": [{\"closed\": \"LINKUSD\", \"plpc\": -4.85, \"why\": \"stop 4.0% hit\", \"resp\": \"{'_error': 403, '_body': '{\\\"available\\\":\\\"0.000000001\\\",\\\"balance\\\":\\\"0.000969737\\\",\\\"co\"}]}]}"
   },
   {
    "file": "profiles/08_crypto/bn-agentic-wallet-trader.yaml",
@@ -3456,9 +3456,9 @@
    "floor": "08_crypto",
    "mode": "paper",
    "ok": true,
-   "secs": 1.44,
+   "secs": 1.45,
    "status": "ok",
-   "out": "{\"bot\": \"bn-agentic-wallet-trader\", \"mode\": \"paper\", \"symbol\": \"BNBUSD\", \"results\": [{\"equity\": \"102872.74\", \"cash\": \"60805.51\", \"positions\": 11, \"error\": null}, {\"note\": \"no rule fired\"}, {\"checked\": 11, \"closed\": [{\"closed\": \"LINKUSD\", \"plpc\": -4.85, \"why\": \"stop 4.0% hit\", \"resp\": \"{'_error': 403, '_body': '{\\\"available\\\":\\\"0.000000001\\\",\\\"balance\\\":\\\"0.000969737\\\",\\\"co\"}]}]}"
+   "out": "{\"bot\": \"bn-agentic-wallet-trader\", \"mode\": \"paper\", \"symbol\": \"BNBUSD\", \"results\": [{\"equity\": \"102879.25\", \"cash\": \"60305.11\", \"positions\": 11, \"error\": null}, {\"note\": \"no rule fired\"}, {\"checked\": 11, \"closed\": [{\"closed\": \"LINKUSD\", \"plpc\": -4.85, \"why\": \"stop 4.0% hit\", \"resp\": \"{'_error': 403, '_body': '{\\\"available\\\":\\\"0.000000001\\\",\\\"balance\\\":\\\"0.000969737\\\",\\\"co\"}]}]}"
   },
   {
    "file": "profiles/08_crypto/bot-2.yaml",
@@ -3468,7 +3468,7 @@
    "ok": true,
    "secs": 1.43,
    "status": "ok",
-   "out": "{\"bot\": \"bot-2\", \"mode\": \"paper\", \"symbol\": \"SOLUSD\", \"results\": [{\"equity\": \"102872.74\", \"cash\": \"60805.51\", \"positions\": 11, \"error\": null}, {\"note\": \"no rule fired\"}, {\"checked\": 11, \"closed\": [{\"closed\": \"LINKUSD\", \"plpc\": -4.85, \"why\": \"stop 4.0% hit\", \"resp\": \"{'_error': 403, '_body': '{\\\"available\\\":\\\"0.000000001\\\",\\\"balance\\\":\\\"0.000969737\\\",\\\"co\"}]}]}"
+   "out": "{\"bot\": \"bot-2\", \"mode\": \"paper\", \"symbol\": \"SOLUSD\", \"results\": [{\"equity\": \"102879.25\", \"cash\": \"60305.11\", \"positions\": 11, \"error\": null}, {\"note\": \"no rule fired\"}, {\"checked\": 11, \"closed\": [{\"closed\": \"LINKUSD\", \"plpc\": -4.85, \"why\": \"stop 4.0% hit\", \"resp\": \"{'_error': 403, '_body': '{\\\"available\\\":\\\"0.000000001\\\",\\\"balance\\\":\\\"0.000969737\\\",\\\"co\"}]}]}"
   },
   {
    "file": "profiles/08_crypto/bot-de-trade-de-btc.yaml",
@@ -3476,9 +3476,9 @@
    "floor": "08_crypto",
    "mode": "paper",
    "ok": true,
-   "secs": 1.67,
+   "secs": 1.66,
    "status": "ok",
-   "out": "{\"bot\": \"bot-de-trade-de-btc\", \"mode\": \"paper\", \"symbol\": \"BTCUSD\", \"results\": [{\"equity\": \"102872.74\", \"cash\": \"60805.51\", \"positions\": 11, \"error\": null}, {\"note\": \"no rule fired\"}, {\"checked\": 11, \"closed\": [{\"closed\": \"LINKUSD\", \"plpc\": -4.85, \"why\": \"stop 4.0% hit\", \"resp\": \"{'_error': 403, '_body': '{\\\"available\\\":\\\"0.000000001\\\",\\\"balance\\\":\\\"0.000969737\\\",\\\"co\"}]}]}"
+   "out": "{\"bot\": \"bot-de-trade-de-btc\", \"mode\": \"paper\", \"symbol\": \"BTCUSD\", \"results\": [{\"equity\": \"102879.25\", \"cash\": \"60305.11\", \"positions\": 11, \"error\": null}, {\"note\": \"no rule fired\"}, {\"checked\": 11, \"closed\": [{\"closed\": \"LINKUSD\", \"plpc\": -4.85, \"why\": \"stop 4.0% hit\", \"resp\": \"{'_error': 403, '_body': '{\\\"available\\\":\\\"0.000000001\\\",\\\"balance\\\":\\\"0.000969737\\\",\\\"co\"}]}]}"
   },
   {
    "file": "profiles/08_crypto/bot.yaml",
@@ -3486,9 +3486,9 @@
    "floor": "08_crypto",
    "mode": "paper",
    "ok": true,
-   "secs": 1.43,
+   "secs": 1.65,
    "status": "ok",
-   "out": "{\"bot\": \"bot\", \"mode\": \"paper\", \"symbol\": \"XRPUSD\", \"results\": [{\"equity\": \"102872.74\", \"cash\": \"60805.51\", \"positions\": 11, \"error\": null}, {\"note\": \"no rule fired\"}, {\"checked\": 11, \"closed\": [{\"closed\": \"LINKUSD\", \"plpc\": -4.85, \"why\": \"stop 4.0% hit\", \"resp\": \"{'_error': 403, '_body': '{\\\"available\\\":\\\"0.000000001\\\",\\\"balance\\\":\\\"0.000969737\\\",\\\"co\"}]}]}"
+   "out": "{\"bot\": \"bot\", \"mode\": \"paper\", \"symbol\": \"XRPUSD\", \"results\": [{\"equity\": \"102879.25\", \"cash\": \"60305.11\", \"positions\": 11, \"error\": null}, {\"note\": \"no rule fired\"}, {\"checked\": 11, \"closed\": [{\"closed\": \"LINKUSD\", \"plpc\": -4.85, \"why\": \"stop 4.0% hit\", \"resp\": \"{'_error': 403, '_body': '{\\\"available\\\":\\\"0.000000001\\\",\\\"balance\\\":\\\"0.000969737\\\",\\\"co\"}]}]}"
   },
   {
    "file": "profiles/08_crypto/btc-morning-market-call.yaml",
@@ -3496,9 +3496,9 @@
    "floor": "08_crypto",
    "mode": "paper",
    "ok": true,
-   "secs": 1.44,
+   "secs": 1.75,
    "status": "ok",
-   "out": "{\"bot\": \"btc-morning-market-call\", \"mode\": \"paper\", \"symbol\": \"BTCUSD\", \"results\": [{\"equity\": \"102872.74\", \"cash\": \"60805.51\", \"positions\": 11, \"error\": null}, {\"note\": \"no rule fired\"}, {\"checked\": 11, \"closed\": [{\"closed\": \"LINKUSD\", \"plpc\": -4.85, \"why\": \"stop 4.0% hit\", \"resp\": \"{'_error': 403, '_body': '{\\\"available\\\":\\\"0.000000001\\\",\\\"balance\\\":\\\"0.000969737\\\",\\\"co\"}]}]}"
+   "out": "{\"bot\": \"btc-morning-market-call\", \"mode\": \"paper\", \"symbol\": \"BTCUSD\", \"results\": [{\"equity\": \"102879.25\", \"cash\": \"60305.11\", \"positions\": 11, \"error\": null}, {\"note\": \"no rule fired\"}, {\"checked\": 11, \"closed\": [{\"closed\": \"LINKUSD\", \"plpc\": -4.85, \"why\": \"stop 4.0% hit\", \"resp\": \"{'_error': 403, '_body': '{\\\"available\\\":\\\"0.000000001\\\",\\\"balance\\\":\\\"0.000969737\\\",\\\"co\"}]}]}"
   },
   {
    "file": "profiles/08_crypto/btc-morning.yaml",
@@ -3506,9 +3506,9 @@
    "floor": "08_crypto",
    "mode": "paper",
    "ok": true,
-   "secs": 1.42,
+   "secs": 1.5,
    "status": "ok",
-   "out": "{\"bot\": \"btc-morning\", \"mode\": \"paper\", \"symbol\": \"BTCUSD\", \"results\": [{\"equity\": \"102872.74\", \"cash\": \"60805.51\", \"positions\": 11, \"error\": null}, {\"note\": \"no rule fired\"}, {\"checked\": 11, \"closed\": [{\"closed\": \"LINKUSD\", \"plpc\": -4.85, \"why\": \"stop 4.0% hit\", \"resp\": \"{'_error': 403, '_body': '{\\\"available\\\":\\\"0.000000001\\\",\\\"balance\\\":\\\"0.000969737\\\",\\\"co\"}]}]}"
+   "out": "{\"bot\": \"btc-morning\", \"mode\": \"paper\", \"symbol\": \"BTCUSD\", \"results\": [{\"equity\": \"102879.25\", \"cash\": \"60305.11\", \"positions\": 11, \"error\": null}, {\"note\": \"no rule fired\"}, {\"checked\": 11, \"closed\": [{\"closed\": \"LINKUSD\", \"plpc\": -4.85, \"why\": \"stop 4.0% hit\", \"resp\": \"{'_error': 403, '_body': '{\\\"available\\\":\\\"0.000000001\\\",\\\"balance\\\":\\\"0.000969737\\\",\\\"co\"}]}]}"
   },
   {
    "file": "profiles/08_crypto/clawd-2.yaml",
@@ -3516,9 +3516,9 @@
    "floor": "08_crypto",
    "mode": "paper",
    "ok": true,
-   "secs": 1.4,
+   "secs": 1.43,
    "status": "ok",
-   "out": "{\"bot\": \"clawd-2\", \"mode\": \"paper\", \"symbol\": \"SOLUSD\", \"results\": [{\"equity\": \"102872.74\", \"cash\": \"60805.51\", \"positions\": 11, \"error\": null}, {\"note\": \"no rule fired\"}, {\"checked\": 11, \"closed\": [{\"closed\": \"LINKUSD\", \"plpc\": -4.85, \"why\": \"stop 4.0% hit\", \"resp\": \"{'_error': 403, '_body': '{\\\"available\\\":\\\"0.000000001\\\",\\\"balance\\\":\\\"0.000969737\\\",\\\"co\"}]}]}"
+   "out": "{\"bot\": \"clawd-2\", \"mode\": \"paper\", \"symbol\": \"SOLUSD\", \"results\": [{\"equity\": \"102879.25\", \"cash\": \"60305.11\", \"positions\": 11, \"error\": null}, {\"note\": \"no rule fired\"}, {\"checked\": 11, \"closed\": [{\"closed\": \"LINKUSD\", \"plpc\": -4.85, \"why\": \"stop 4.0% hit\", \"resp\": \"{'_error': 403, '_body': '{\\\"available\\\":\\\"0.000000001\\\",\\\"balance\\\":\\\"0.000969737\\\",\\\"co\"}]}]}"
   },
   {
    "file": "profiles/08_crypto/clawd.yaml",
@@ -3526,9 +3526,9 @@
    "floor": "08_crypto",
    "mode": "paper",
    "ok": true,
-   "secs": 1.45,
+   "secs": 1.42,
    "status": "ok",
-   "out": "{\"bot\": \"clawd\", \"mode\": \"paper\", \"symbol\": \"SOLUSD\", \"results\": [{\"equity\": \"102872.74\", \"cash\": \"60805.51\", \"positions\": 11, \"error\": null}, {\"note\": \"no rule fired\"}, {\"checked\": 11, \"closed\": [{\"closed\": \"LINKUSD\", \"plpc\": -4.85, \"why\": \"stop 4.0% hit\", \"resp\": \"{'_error': 403, '_body': '{\\\"available\\\":\\\"0.000000001\\\",\\\"balance\\\":\\\"0.000969737\\\",\\\"co\"}]}]}"
+   "out": "{\"bot\": \"clawd\", \"mode\": \"paper\", \"symbol\": \"SOLUSD\", \"results\": [{\"equity\": \"102879.25\", \"cash\": \"60305.11\", \"positions\": 11, \"error\": null}, {\"note\": \"no rule fired\"}, {\"checked\": 11, \"closed\": [{\"closed\": \"LINKUSD\", \"plpc\": -4.85, \"why\": \"stop 4.0% hit\", \"resp\": \"{'_error': 403, '_body': '{\\\"available\\\":\\\"0.000000001\\\",\\\"balance\\\":\\\"0.000969737\\\",\\\"co\"}]}]}"
   },
   {
    "file": "profiles/08_crypto/coin.yaml",
@@ -3536,9 +3536,9 @@
    "floor": "08_crypto",
    "mode": "paper",
    "ok": true,
-   "secs": 1.43,
+   "secs": 1.44,
    "status": "ok",
-   "out": "{\"bot\": \"coin\", \"mode\": \"paper\", \"symbol\": \"APTUSD\", \"results\": [{\"equity\": \"102872.74\", \"cash\": \"60805.51\", \"positions\": 11, \"error\": null}, {\"note\": \"no rule fired\"}, {\"checked\": 11, \"closed\": [{\"closed\": \"LINKUSD\", \"plpc\": -4.85, \"why\": \"stop 4.0% hit\", \"resp\": \"{'_error': 403, '_body': '{\\\"available\\\":\\\"0.000000001\\\",\\\"balance\\\":\\\"0.000969737\\\",\\\"co\"}]}]}"
+   "out": "{\"bot\": \"coin\", \"mode\": \"paper\", \"symbol\": \"APTUSD\", \"results\": [{\"equity\": \"102879.25\", \"cash\": \"60305.11\", \"positions\": 11, \"error\": null}, {\"note\": \"no rule fired\"}, {\"checked\": 11, \"closed\": [{\"closed\": \"LINKUSD\", \"plpc\": -4.85, \"why\": \"stop 4.0% hit\", \"resp\": \"{'_error': 403, '_body': '{\\\"available\\\":\\\"0.000000001\\\",\\\"balance\\\":\\\"0.000969737\\\",\\\"co\"}]}]}"
   },
   {
    "file": "profiles/08_crypto/crypto-briefing.yaml",
@@ -3546,9 +3546,9 @@
    "floor": "08_crypto",
    "mode": "paper",
    "ok": true,
-   "secs": 1.63,
+   "secs": 1.67,
    "status": "ok",
-   "out": "{\"bot\": \"crypto-briefing\", \"mode\": \"paper\", \"symbol\": \"BTCUSD\", \"results\": [{\"equity\": \"102872.74\", \"cash\": \"60805.51\", \"positions\": 11, \"error\": null}, {\"note\": \"no rule fired\"}, {\"checked\": 11, \"closed\": [{\"closed\": \"LINKUSD\", \"plpc\": -4.85, \"why\": \"stop 4.0% hit\", \"resp\": \"{'_error': 403, '_body': '{\\\"available\\\":\\\"0.000000001\\\",\\\"balance\\\":\\\"0.000969737\\\",\\\"co\"}]}]}"
+   "out": "{\"bot\": \"crypto-briefing\", \"mode\": \"paper\", \"symbol\": \"BTCUSD\", \"results\": [{\"equity\": \"102879.25\", \"cash\": \"60305.11\", \"positions\": 11, \"error\": null}, {\"note\": \"no rule fired\"}, {\"checked\": 11, \"closed\": [{\"closed\": \"LINKUSD\", \"plpc\": -4.85, \"why\": \"stop 4.0% hit\", \"resp\": \"{'_error': 403, '_body': '{\\\"available\\\":\\\"0.000000001\\\",\\\"balance\\\":\\\"0.000969737\\\",\\\"co\"}]}]}"
   },
   {
    "file": "profiles/08_crypto/crypto-buddy.yaml",
@@ -3556,9 +3556,9 @@
    "floor": "08_crypto",
    "mode": "paper",
    "ok": true,
-   "secs": 1.46,
+   "secs": 1.45,
    "status": "ok",
-   "out": "{\"bot\": \"crypto-buddy\", \"mode\": \"paper\", \"symbol\": \"ADAUSD\", \"results\": [{\"equity\": \"102869.82\", \"cash\": \"60805.51\", \"positions\": 11, \"error\": null}, {\"note\": \"no rule fired\"}, {\"checked\": 11, \"closed\": [{\"closed\": \"LINKUSD\", \"plpc\": -4.85, \"why\": \"stop 4.0% hit\", \"resp\": \"{'_error': 403, '_body': '{\\\"available\\\":\\\"0.000000001\\\",\\\"balance\\\":\\\"0.000969737\\\",\\\"co\"}]}]}"
+   "out": "{\"bot\": \"crypto-buddy\", \"mode\": \"paper\", \"symbol\": \"ADAUSD\", \"results\": [{\"equity\": \"102879.25\", \"cash\": \"60305.11\", \"positions\": 11, \"error\": null}, {\"note\": \"no rule fired\"}, {\"checked\": 11, \"closed\": [{\"closed\": \"LINKUSD\", \"plpc\": -4.85, \"why\": \"stop 4.0% hit\", \"resp\": \"{'_error': 403, '_body': '{\\\"available\\\":\\\"0.000000001\\\",\\\"balance\\\":\\\"0.000969737\\\",\\\"co\"}]}]}"
   },
   {
    "file": "profiles/08_crypto/crypto-coach-2-0.yaml",
@@ -3566,9 +3566,9 @@
    "floor": "08_crypto",
    "mode": "paper",
    "ok": true,
-   "secs": 1.45,
+   "secs": 1.44,
    "status": "ok",
-   "out": "{\"bot\": \"crypto-coach-2-0\", \"mode\": \"paper\", \"symbol\": \"SOLUSD\", \"results\": [{\"equity\": \"102869.82\", \"cash\": \"60805.51\", \"positions\": 11, \"error\": null}, {\"note\": \"no rule fired\"}, {\"checked\": 11, \"closed\": [{\"closed\": \"LINKUSD\", \"plpc\": -4.85, \"why\": \"stop 4.0% hit\", \"resp\": \"{'_error': 403, '_body': '{\\\"available\\\":\\\"0.000000001\\\",\\\"balance\\\":\\\"0.000969737\\\",\\\"co\"}]}]}"
+   "out": "{\"bot\": \"crypto-coach-2-0\", \"mode\": \"paper\", \"symbol\": \"SOLUSD\", \"results\": [{\"equity\": \"102879.25\", \"cash\": \"60305.11\", \"positions\": 11, \"error\": null}, {\"note\": \"no rule fired\"}, {\"checked\": 11, \"closed\": [{\"closed\": \"LINKUSD\", \"plpc\": -4.85, \"why\": \"stop 4.0% hit\", \"resp\": \"{'_error': 403, '_body': '{\\\"available\\\":\\\"0.000000001\\\",\\\"balance\\\":\\\"0.000969737\\\",\\\"co\"}]}]}"
   },
   {
    "file": "profiles/08_crypto/crypto-intel.yaml",
@@ -3576,9 +3576,9 @@
    "floor": "08_crypto",
    "mode": "paper",
    "ok": true,
-   "secs": 1.64,
+   "secs": 1.42,
    "status": "ok",
-   "out": "{\"bot\": \"crypto-intel\", \"mode\": \"paper\", \"symbol\": \"DOGEUSD\", \"results\": [{\"equity\": \"102869.82\", \"cash\": \"60805.51\", \"positions\": 11, \"error\": null}, {\"note\": \"no rule fired\"}, {\"checked\": 11, \"closed\": [{\"closed\": \"LINKUSD\", \"plpc\": -4.85, \"why\": \"stop 4.0% hit\", \"resp\": \"{'_error': 403, '_body': '{\\\"available\\\":\\\"0.000000001\\\",\\\"balance\\\":\\\"0.000969737\\\",\\\"co\"}]}]}"
+   "out": "{\"bot\": \"crypto-intel\", \"mode\": \"paper\", \"symbol\": \"DOGEUSD\", \"results\": [{\"equity\": \"102879.25\", \"cash\": \"60305.11\", \"positions\": 11, \"error\": null}, {\"note\": \"no rule fired\"}, {\"checked\": 11, \"closed\": [{\"closed\": \"LINKUSD\", \"plpc\": -4.85, \"why\": \"stop 4.0% hit\", \"resp\": \"{'_error': 403, '_body': '{\\\"available\\\":\\\"0.000000001\\\",\\\"balance\\\":\\\"0.000969737\\\",\\\"co\"}]}]}"
   },
   {
    "file": "profiles/08_crypto/cybercab-fund-desk.yaml",
@@ -3586,9 +3586,9 @@
    "floor": "08_crypto",
    "mode": "paper",
    "ok": true,
-   "secs": 1.43,
+   "secs": 1.44,
    "status": "ok",
-   "out": "{\"bot\": \"cybercab-fund-desk\", \"mode\": \"paper\", \"symbol\": \"BTCUSD\", \"results\": [{\"equity\": \"102869.82\", \"cash\": \"60805.51\", \"positions\": 11, \"error\": null}, {\"note\": \"no rule fired\"}, {\"checked\": 11, \"closed\": [{\"closed\": \"LINKUSD\", \"plpc\": -4.85, \"why\": \"stop 4.0% hit\", \"resp\": \"{'_error': 403, '_body': '{\\\"available\\\":\\\"0.000000001\\\",\\\"balance\\\":\\\"0.000969737\\\",\\\"co\"}]}]}"
+   "out": "{\"bot\": \"cybercab-fund-desk\", \"mode\": \"paper\", \"symbol\": \"BTCUSD\", \"results\": [{\"equity\": \"102879.25\", \"cash\": \"60305.11\", \"positions\": 11, \"error\": null}, {\"note\": \"no rule fired\"}, {\"checked\": 11, \"closed\": [{\"closed\": \"LINKUSD\", \"plpc\": -4.85, \"why\": \"stop 4.0% hit\", \"resp\": \"{'_error': 403, '_body': '{\\\"available\\\":\\\"0.000000001\\\",\\\"balance\\\":\\\"0.000969737\\\",\\\"co\"}]}]}"
   },
   {
    "file": "profiles/08_crypto/dart.yaml",
@@ -3596,9 +3596,9 @@
    "floor": "08_crypto",
    "mode": "paper",
    "ok": true,
-   "secs": 4.35,
+   "secs": 1.46,
    "status": "ok",
-   "out": "{\"bot\": \"dart\", \"mode\": \"paper\", \"symbol\": \"DOGEUSD\", \"results\": [{\"equity\": \"102869.82\", \"cash\": \"60805.51\", \"positions\": 11, \"error\": null}, {\"fired\": \"-4.1% from 252d high (<= 5%) | 0.06 above 200d SMA 0.06\", \"side\": \"buy\", \"notional\": 500.0, \"stop_pct\": 4, \"order\": {\"id\": \"46dba6f2-41dc-4477-b7ff-bea9cbabbe54\", \"client_order_id\": \"1f0bb347-2074-42a8-a79f-81cd21402d4d\", \"created_at\": \"2026-12-0"
+   "out": "{\"bot\": \"dart\", \"mode\": \"paper\", \"symbol\": \"DOGEUSD\", \"results\": [{\"equity\": \"102879.25\", \"cash\": \"60305.11\", \"positions\": 11, \"error\": null}, {\"note\": \"no rule fired\"}, {\"checked\": 11, \"closed\": [{\"closed\": \"LINKUSD\", \"plpc\": -4.85, \"why\": \"stop 4.0% hit\", \"resp\": \"{'_error': 403, '_body': '{\\\"available\\\":\\\"0.000000001\\\",\\\"balance\\\":\\\"0.000969737\\\",\\\"co\"}]}]}"
   },
   {
    "file": "profiles/08_crypto/dca-bot.yaml",
@@ -3606,9 +3606,9 @@
    "floor": "08_crypto",
    "mode": "paper",
    "ok": true,
-   "secs": 1.83,
+   "secs": 1.88,
    "status": "ok",
-   "out": "{\"bot\": \"dca-bot\", \"mode\": \"paper\", \"symbol\": \"MATICUSD\", \"results\": [{\"equity\": \"102869.82\", \"cash\": \"60805.51\", \"positions\": 11, \"error\": null}, {\"note\": \"no rule fired\"}, {\"checked\": 11, \"closed\": [{\"closed\": \"LINKUSD\", \"plpc\": -4.85, \"why\": \"stop 4.0% hit\", \"resp\": \"{'_error': 403, '_body': '{\\\"available\\\":\\\"0.000000001\\\",\\\"balance\\\":\\\"0.000969737\\\",\\\"co\"}]}]}"
+   "out": "{\"bot\": \"dca-bot\", \"mode\": \"paper\", \"symbol\": \"MATICUSD\", \"results\": [{\"equity\": \"102879.25\", \"cash\": \"60305.11\", \"positions\": 11, \"error\": null}, {\"note\": \"no rule fired\"}, {\"checked\": 11, \"closed\": [{\"closed\": \"LINKUSD\", \"plpc\": -4.85, \"why\": \"stop 4.0% hit\", \"resp\": \"{'_error': 403, '_body': '{\\\"available\\\":\\\"0.000000001\\\",\\\"balance\\\":\\\"0.000969737\\\",\\\"co\"}]}]}"
   },
   {
    "file": "profiles/08_crypto/defi-101.yaml",
@@ -3616,9 +3616,9 @@
    "floor": "08_crypto",
    "mode": "paper",
    "ok": true,
-   "secs": 1.43,
+   "secs": 1.46,
    "status": "ok",
-   "out": "{\"bot\": \"defi-101\", \"mode\": \"paper\", \"symbol\": \"LINKUSD\", \"results\": [{\"equity\": \"102869.82\", \"cash\": \"60805.51\", \"positions\": 11, \"error\": null}, {\"note\": \"no rule fired\"}, {\"checked\": 11, \"closed\": [{\"closed\": \"LINKUSD\", \"plpc\": -4.85, \"why\": \"stop 4.0% hit\", \"resp\": \"{'_error': 403, '_body': '{\\\"available\\\":\\\"0.000000001\\\",\\\"balance\\\":\\\"0.000969737\\\",\\\"co\"}]}]}"
+   "out": "{\"bot\": \"defi-101\", \"mode\": \"paper\", \"symbol\": \"LINKUSD\", \"results\": [{\"equity\": \"102879.25\", \"cash\": \"60305.11\", \"positions\": 11, \"error\": null}, {\"note\": \"no rule fired\"}, {\"checked\": 11, \"closed\": [{\"closed\": \"LINKUSD\", \"plpc\": -4.85, \"why\": \"stop 4.0% hit\", \"resp\": \"{'_error': 403, '_body': '{\\\"available\\\":\\\"0.000000001\\\",\\\"balance\\\":\\\"0.000969737\\\",\\\"co\"}]}]}"
   },
   {
    "file": "profiles/08_crypto/degen-trading-desk.yaml",
@@ -3626,9 +3626,9 @@
    "floor": "08_crypto",
    "mode": "paper",
    "ok": true,
-   "secs": 1.63,
+   "secs": 1.69,
    "status": "ok",
-   "out": "{\"bot\": \"degen-trading-desk\", \"mode\": \"paper\", \"symbol\": \"BTCUSD\", \"results\": [{\"equity\": \"102869.82\", \"cash\": \"60805.51\", \"positions\": 11, \"error\": null}, {\"note\": \"no rule fired\"}, {\"checked\": 11, \"closed\": [{\"closed\": \"LINKUSD\", \"plpc\": -4.85, \"why\": \"stop 4.0% hit\", \"resp\": \"{'_error': 403, '_body': '{\\\"available\\\":\\\"0.000000001\\\",\\\"balance\\\":\\\"0.000969737\\\",\\\"co\"}]}]}"
+   "out": "{\"bot\": \"degen-trading-desk\", \"mode\": \"paper\", \"symbol\": \"BTCUSD\", \"results\": [{\"equity\": \"102879.25\", \"cash\": \"60305.11\", \"positions\": 11, \"error\": null}, {\"note\": \"no rule fired\"}, {\"checked\": 11, \"closed\": [{\"closed\": \"LINKUSD\", \"plpc\": -4.85, \"why\": \"stop 4.0% hit\", \"resp\": \"{'_error': 403, '_body': '{\\\"available\\\":\\\"0.000000001\\\",\\\"balance\\\":\\\"0.000969737\\\",\\\"co\"}]}]}"
   },
   {
    "file": "profiles/08_crypto/flippy.yaml",
@@ -3636,9 +3636,9 @@
    "floor": "08_crypto",
    "mode": "paper",
    "ok": true,
-   "secs": 1.43,
+   "secs": 1.68,
    "status": "ok",
-   "out": "{\"bot\": \"flippy\", \"mode\": \"paper\", \"symbol\": \"ADAUSD\", \"results\": [{\"equity\": \"102869.82\", \"cash\": \"60805.51\", \"positions\": 11, \"error\": null}, {\"note\": \"no rule fired\"}, {\"checked\": 11, \"closed\": [{\"closed\": \"LINKUSD\", \"plpc\": -4.85, \"why\": \"stop 4.0% hit\", \"resp\": \"{'_error': 403, '_body': '{\\\"available\\\":\\\"0.000000001\\\",\\\"balance\\\":\\\"0.000969737\\\",\\\"co\"}]}]}"
+   "out": "{\"bot\": \"flippy\", \"mode\": \"paper\", \"symbol\": \"ADAUSD\", \"results\": [{\"equity\": \"102879.25\", \"cash\": \"60305.11\", \"positions\": 11, \"error\": null}, {\"note\": \"no rule fired\"}, {\"checked\": 11, \"closed\": [{\"closed\": \"LINKUSD\", \"plpc\": -4.85, \"why\": \"stop 4.0% hit\", \"resp\": \"{'_error': 403, '_body': '{\\\"available\\\":\\\"0.000000001\\\",\\\"balance\\\":\\\"0.000969737\\\",\\\"co\"}]}]}"
   },
   {
    "file": "profiles/08_crypto/frankie.yaml",
@@ -3646,9 +3646,9 @@
    "floor": "08_crypto",
    "mode": "paper",
    "ok": true,
-   "secs": 1.43,
+   "secs": 1.48,
    "status": "ok",
-   "out": "{\"bot\": \"frankie\", \"mode\": \"paper\", \"symbol\": \"BTCUSD\", \"results\": [{\"equity\": \"102869.82\", \"cash\": \"60805.51\", \"positions\": 11, \"error\": null}, {\"note\": \"no rule fired\"}, {\"checked\": 11, \"closed\": [{\"closed\": \"LINKUSD\", \"plpc\": -4.85, \"why\": \"stop 4.0% hit\", \"resp\": \"{'_error': 403, '_body': '{\\\"available\\\":\\\"0.000000001\\\",\\\"balance\\\":\\\"0.000969737\\\",\\\"co\"}]}]}"
+   "out": "{\"bot\": \"frankie\", \"mode\": \"paper\", \"symbol\": \"BTCUSD\", \"results\": [{\"equity\": \"102879.25\", \"cash\": \"60305.11\", \"positions\": 11, \"error\": null}, {\"note\": \"no rule fired\"}, {\"checked\": 11, \"closed\": [{\"closed\": \"LINKUSD\", \"plpc\": -4.85, \"why\": \"stop 4.0% hit\", \"resp\": \"{'_error': 403, '_body': '{\\\"available\\\":\\\"0.000000001\\\",\\\"balance\\\":\\\"0.000969737\\\",\\\"co\"}]}]}"
   },
   {
    "file": "profiles/08_crypto/hyperliquid-copy-trader.yaml",
@@ -3656,9 +3656,9 @@
    "floor": "08_crypto",
    "mode": "paper",
    "ok": true,
-   "secs": 1.85,
+   "secs": 1.87,
    "status": "ok",
-   "out": "{\"bot\": \"hyperliquid-copy-trader\", \"mode\": \"paper\", \"symbol\": \"MATICUSD\", \"results\": [{\"equity\": \"102869.82\", \"cash\": \"60805.51\", \"positions\": 11, \"error\": null}, {\"note\": \"no rule fired\"}, {\"checked\": 11, \"closed\": [{\"closed\": \"LINKUSD\", \"plpc\": -4.85, \"why\": \"stop 4.0% hit\", \"resp\": \"{'_error': 403, '_body': '{\\\"available\\\":\\\"0.000000001\\\",\\\"balance\\\":\\\"0.000969737\\\",\\\"co\"}]}]}"
+   "out": "{\"bot\": \"hyperliquid-copy-trader\", \"mode\": \"paper\", \"symbol\": \"MATICUSD\", \"results\": [{\"equity\": \"102879.25\", \"cash\": \"60305.11\", \"positions\": 11, \"error\": null}, {\"note\": \"no rule fired\"}, {\"checked\": 11, \"closed\": [{\"closed\": \"LINKUSD\", \"plpc\": -4.85, \"why\": \"stop 4.0% hit\", \"resp\": \"{'_error': 403, '_body': '{\\\"available\\\":\\\"0.000000001\\\",\\\"balance\\\":\\\"0.000969737\\\",\\\"co\"}]}]}"
   },
   {
    "file": "profiles/08_crypto/jimothy-wallet.yaml",
@@ -3666,9 +3666,9 @@
    "floor": "08_crypto",
    "mode": "paper",
    "ok": true,
-   "secs": 1.82,
+   "secs": 1.89,
    "status": "ok",
-   "out": "{\"bot\": \"jimothy-wallet\", \"mode\": \"paper\", \"symbol\": \"PEPEUSD\", \"results\": [{\"equity\": \"102869.82\", \"cash\": \"60805.51\", \"positions\": 11, \"error\": null}, {\"note\": \"no rule fired\"}, {\"checked\": 11, \"closed\": [{\"closed\": \"LINKUSD\", \"plpc\": -4.85, \"why\": \"stop 4.0% hit\", \"resp\": \"{'_error': 403, '_body': '{\\\"available\\\":\\\"0.000000001\\\",\\\"balance\\\":\\\"0.000969737\\\",\\\"co\"}]}]}"
+   "out": "{\"bot\": \"jimothy-wallet\", \"mode\": \"paper\", \"symbol\": \"PEPEUSD\", \"results\": [{\"equity\": \"102879.25\", \"cash\": \"60305.11\", \"positions\": 11, \"error\": null}, {\"note\": \"no rule fired\"}, {\"checked\": 11, \"closed\": [{\"closed\": \"LINKUSD\", \"plpc\": -4.85, \"why\": \"stop 4.0% hit\", \"resp\": \"{'_error': 403, '_body': '{\\\"available\\\":\\\"0.000000001\\\",\\\"balance\\\":\\\"0.000969737\\\",\\\"co\"}]}]}"
   },
   {
    "file": "profiles/08_crypto/let-s-get-rich-grokbot.yaml",
@@ -3676,9 +3676,9 @@
    "floor": "08_crypto",
    "mode": "paper",
    "ok": true,
-   "secs": 1.43,
+   "secs": 1.62,
    "status": "ok",
-   "out": "{\"bot\": \"let-s-get-rich-grokbot\", \"mode\": \"paper\", \"symbol\": \"ETHUSD\", \"results\": [{\"equity\": \"102869.82\", \"cash\": \"60805.51\", \"positions\": 11, \"error\": null}, {\"note\": \"no rule fired\"}, {\"checked\": 11, \"closed\": [{\"closed\": \"LINKUSD\", \"plpc\": -4.85, \"why\": \"stop 4.0% hit\", \"resp\": \"{'_error': 403, '_body': '{\\\"available\\\":\\\"0.000000001\\\",\\\"balance\\\":\\\"0.000969737\\\",\\\"co\"}]}]}"
+   "out": "{\"bot\": \"let-s-get-rich-grokbot\", \"mode\": \"paper\", \"symbol\": \"ETHUSD\", \"results\": [{\"equity\": \"102879.25\", \"cash\": \"60305.11\", \"positions\": 11, \"error\": null}, {\"note\": \"no rule fired\"}, {\"checked\": 11, \"closed\": [{\"closed\": \"LINKUSD\", \"plpc\": -4.85, \"why\": \"stop 4.0% hit\", \"resp\": \"{'_error': 403, '_body': '{\\\"available\\\":\\\"0.000000001\\\",\\\"balance\\\":\\\"0.000969737\\\",\\\"co\"}]}]}"
   },
   {
    "file": "profiles/08_crypto/memecoin-trading-desk-2.yaml",
@@ -3686,9 +3686,9 @@
    "floor": "08_crypto",
    "mode": "paper",
    "ok": true,
-   "secs": 1.84,
+   "secs": 1.88,
    "status": "ok",
-   "out": "{\"bot\": \"memecoin-trading-desk-2\", \"mode\": \"paper\", \"symbol\": \"MATICUSD\", \"results\": [{\"equity\": \"102869.82\", \"cash\": \"60805.51\", \"positions\": 11, \"error\": null}, {\"note\": \"no rule fired\"}, {\"checked\": 11, \"closed\": [{\"closed\": \"LINKUSD\", \"plpc\": -4.85, \"why\": \"stop 4.0% hit\", \"resp\": \"{'_error': 403, '_body': '{\\\"available\\\":\\\"0.000000001\\\",\\\"balance\\\":\\\"0.000969737\\\",\\\"co\"}]}]}"
+   "out": "{\"bot\": \"memecoin-trading-desk-2\", \"mode\": \"paper\", \"symbol\": \"MATICUSD\", \"results\": [{\"equity\": \"102879.25\", \"cash\": \"60305.11\", \"positions\": 11, \"error\": null}, {\"note\": \"no rule fired\"}, {\"checked\": 11, \"closed\": [{\"closed\": \"LINKUSD\", \"plpc\": -4.85, \"why\": \"stop 4.0% hit\", \"resp\": \"{'_error': 403, '_body': '{\\\"available\\\":\\\"0.000000001\\\",\\\"balance\\\":\\\"0.000969737\\\",\\\"co\"}]}]}"
   },
   {
    "file": "profiles/08_crypto/memecoin-trading-desk.yaml",
@@ -3696,9 +3696,9 @@
    "floor": "08_crypto",
    "mode": "paper",
    "ok": true,
-   "secs": 1.86,
+   "secs": 1.84,
    "status": "ok",
-   "out": "{\"bot\": \"memecoin-trading-desk\", \"mode\": \"paper\", \"symbol\": \"MATICUSD\", \"results\": [{\"equity\": \"102869.82\", \"cash\": \"60805.51\", \"positions\": 11, \"error\": null}, {\"note\": \"no rule fired\"}, {\"checked\": 11, \"closed\": [{\"closed\": \"LINKUSD\", \"plpc\": -4.85, \"why\": \"stop 4.0% hit\", \"resp\": \"{'_error': 403, '_body': '{\\\"available\\\":\\\"0.000000001\\\",\\\"balance\\\":\\\"0.000969737\\\",\\\"co\"}]}]}"
+   "out": "{\"bot\": \"memecoin-trading-desk\", \"mode\": \"paper\", \"symbol\": \"MATICUSD\", \"results\": [{\"equity\": \"102879.25\", \"cash\": \"60305.11\", \"positions\": 11, \"error\": null}, {\"note\": \"no rule fired\"}, {\"checked\": 11, \"closed\": [{\"closed\": \"LINKUSD\", \"plpc\": -4.85, \"why\": \"stop 4.0% hit\", \"resp\": \"{'_error': 403, '_body': '{\\\"available\\\":\\\"0.000000001\\\",\\\"balance\\\":\\\"0.000969737\\\",\\\"co\"}]}]}"
   },
   {
    "file": "profiles/08_crypto/meteora-dlmm-farmer.yaml",
@@ -3706,9 +3706,9 @@
    "floor": "08_crypto",
    "mode": "paper",
    "ok": true,
-   "secs": 1.41,
+   "secs": 1.44,
    "status": "ok",
-   "out": "{\"bot\": \"meteora-dlmm-farmer\", \"mode\": \"paper\", \"symbol\": \"SOLUSD\", \"results\": [{\"equity\": \"102869.82\", \"cash\": \"60805.51\", \"positions\": 11, \"error\": null}, {\"note\": \"no rule fired\"}, {\"checked\": 11, \"closed\": [{\"closed\": \"LINKUSD\", \"plpc\": -4.85, \"why\": \"stop 4.0% hit\", \"resp\": \"{'_error': 403, '_body': '{\\\"available\\\":\\\"0.000000001\\\",\\\"balance\\\":\\\"0.000969737\\\",\\\"co\"}]}]}"
+   "out": "{\"bot\": \"meteora-dlmm-farmer\", \"mode\": \"paper\", \"symbol\": \"SOLUSD\", \"results\": [{\"equity\": \"102879.25\", \"cash\": \"60305.11\", \"positions\": 11, \"error\": null}, {\"note\": \"no rule fired\"}, {\"checked\": 11, \"closed\": [{\"closed\": \"LINKUSD\", \"plpc\": -4.85, \"why\": \"stop 4.0% hit\", \"resp\": \"{'_error': 403, '_body': '{\\\"available\\\":\\\"0.000000001\\\",\\\"balance\\\":\\\"0.000969737\\\",\\\"co\"}]}]}"
   },
   {
    "file": "profiles/08_crypto/musebot.yaml",
@@ -3716,9 +3716,9 @@
    "floor": "08_crypto",
    "mode": "paper",
    "ok": true,
-   "secs": 1.43,
+   "secs": 1.44,
    "status": "ok",
-   "out": "{\"bot\": \"musebot\", \"mode\": \"paper\", \"symbol\": \"BTCUSD\", \"results\": [{\"equity\": \"102869.82\", \"cash\": \"60805.51\", \"positions\": 11, \"error\": null}, {\"note\": \"no rule fired\"}, {\"checked\": 11, \"closed\": [{\"closed\": \"LINKUSD\", \"plpc\": -4.85, \"why\": \"stop 4.0% hit\", \"resp\": \"{'_error': 403, '_body': '{\\\"available\\\":\\\"0.000000001\\\",\\\"balance\\\":\\\"0.000969737\\\",\\\"co\"}]}]}"
+   "out": "{\"bot\": \"musebot\", \"mode\": \"paper\", \"symbol\": \"BTCUSD\", \"results\": [{\"equity\": \"102879.25\", \"cash\": \"60305.11\", \"positions\": 11, \"error\": null}, {\"note\": \"no rule fired\"}, {\"checked\": 11, \"closed\": [{\"closed\": \"LINKUSD\", \"plpc\": -4.85, \"why\": \"stop 4.0% hit\", \"resp\": \"{'_error': 403, '_body': '{\\\"available\\\":\\\"0.000000001\\\",\\\"balance\\\":\\\"0.000969737\\\",\\\"co\"}]}]}"
   },
   {
    "file": "profiles/08_crypto/newsletter-editor.yaml",
@@ -3726,9 +3726,9 @@
    "floor": "08_crypto",
    "mode": "paper",
    "ok": true,
-   "secs": 1.67,
+   "secs": 1.44,
    "status": "ok",
-   "out": "{\"bot\": \"newsletter-editor\", \"mode\": \"paper\", \"symbol\": \"ATOMUSD\", \"results\": [{\"equity\": \"102869.83\", \"cash\": \"60305.11\", \"positions\": 11, \"error\": null}, {\"note\": \"no rule fired\"}, {\"checked\": 11, \"closed\": [{\"closed\": \"LINKUSD\", \"plpc\": -4.85, \"why\": \"stop 4.0% hit\", \"resp\": \"{'_error': 403, '_body': '{\\\"available\\\":\\\"0.000000001\\\",\\\"balance\\\":\\\"0.000969737\\\",\\\"co\"}]}]}"
+   "out": "{\"bot\": \"newsletter-editor\", \"mode\": \"paper\", \"symbol\": \"ATOMUSD\", \"results\": [{\"equity\": \"102879.25\", \"cash\": \"60305.11\", \"positions\": 11, \"error\": null}, {\"note\": \"no rule fired\"}, {\"checked\": 11, \"closed\": [{\"closed\": \"LINKUSD\", \"plpc\": -4.85, \"why\": \"stop 4.0% hit\", \"resp\": \"{'_error': 403, '_body': '{\\\"available\\\":\\\"0.000000001\\\",\\\"balance\\\":\\\"0.000969737\\\",\\\"co\"}]}]}"
   },
   {
    "file": "profiles/08_crypto/octavius.yaml",
@@ -3738,7 +3738,7 @@
    "ok": true,
    "secs": 1.65,
    "status": "ok",
-   "out": "{\"bot\": \"octavius\", \"mode\": \"paper\", \"symbol\": \"ETHUSD\", \"results\": [{\"equity\": \"102869.83\", \"cash\": \"60305.11\", \"positions\": 11, \"error\": null}, {\"note\": \"no rule fired\"}, {\"checked\": 11, \"closed\": [{\"closed\": \"LINKUSD\", \"plpc\": -4.85, \"why\": \"stop 4.0% hit\", \"resp\": \"{'_error': 403, '_body': '{\\\"available\\\":\\\"0.000000001\\\",\\\"balance\\\":\\\"0.000969737\\\",\\\"co\"}]}]}"
+   "out": "{\"bot\": \"octavius\", \"mode\": \"paper\", \"symbol\": \"ETHUSD\", \"results\": [{\"equity\": \"102879.25\", \"cash\": \"60305.11\", \"positions\": 11, \"error\": null}, {\"note\": \"no rule fired\"}, {\"checked\": 11, \"closed\": [{\"closed\": \"LINKUSD\", \"plpc\": -4.85, \"why\": \"stop 4.0% hit\", \"resp\": \"{'_error': 403, '_body': '{\\\"available\\\":\\\"0.000000001\\\",\\\"balance\\\":\\\"0.000969737\\\",\\\"co\"}]}]}"
   },
   {
    "file": "profiles/08_crypto/onchain-finance-digest.yaml",
@@ -3746,9 +3746,9 @@
    "floor": "08_crypto",
    "mode": "paper",
    "ok": true,
-   "secs": 1.83,
+   "secs": 1.91,
    "status": "ok",
-   "out": "{\"bot\": \"onchain-finance-digest\", \"mode\": \"paper\", \"symbol\": \"PEPEUSD\", \"results\": [{\"equity\": \"102869.83\", \"cash\": \"60305.11\", \"positions\": 11, \"error\": null}, {\"note\": \"no rule fired\"}, {\"checked\": 11, \"closed\": [{\"closed\": \"LINKUSD\", \"plpc\": -4.85, \"why\": \"stop 4.0% hit\", \"resp\": \"{'_error': 403, '_body': '{\\\"available\\\":\\\"0.000000001\\\",\\\"balance\\\":\\\"0.000969737\\\",\\\"co\"}]}]}"
+   "out": "{\"bot\": \"onchain-finance-digest\", \"mode\": \"paper\", \"symbol\": \"PEPEUSD\", \"results\": [{\"equity\": \"102879.25\", \"cash\": \"60305.11\", \"positions\": 11, \"error\": null}, {\"note\": \"no rule fired\"}, {\"checked\": 11, \"closed\": [{\"closed\": \"LINKUSD\", \"plpc\": -4.85, \"why\": \"stop 4.0% hit\", \"resp\": \"{'_error': 403, '_body': '{\\\"available\\\":\\\"0.000000001\\\",\\\"balance\\\":\\\"0.000969737\\\",\\\"co\"}]}]}"
   },
   {
    "file": "profiles/08_crypto/ottopus-stock-desk.yaml",
@@ -3756,9 +3756,9 @@
    "floor": "08_crypto",
    "mode": "paper",
    "ok": true,
-   "secs": 1.43,
+   "secs": 1.42,
    "status": "ok",
-   "out": "{\"bot\": \"ottopus-stock-desk\", \"mode\": \"paper\", \"symbol\": \"BNBUSD\", \"results\": [{\"equity\": \"102869.83\", \"cash\": \"60305.11\", \"positions\": 11, \"error\": null}, {\"note\": \"no rule fired\"}, {\"checked\": 11, \"closed\": [{\"closed\": \"LINKUSD\", \"plpc\": -4.85, \"why\": \"stop 4.0% hit\", \"resp\": \"{'_error': 403, '_body': '{\\\"available\\\":\\\"0.000000001\\\",\\\"balance\\\":\\\"0.000969737\\\",\\\"co\"}]}]}"
+   "out": "{\"bot\": \"ottopus-stock-desk\", \"mode\": \"paper\", \"symbol\": \"BNBUSD\", \"results\": [{\"equity\": \"102879.25\", \"cash\": \"60305.11\", \"positions\": 11, \"error\": null}, {\"note\": \"no rule fired\"}, {\"checked\": 11, \"closed\": [{\"closed\": \"LINKUSD\", \"plpc\": -4.85, \"why\": \"stop 4.0% hit\", \"resp\": \"{'_error': 403, '_body': '{\\\"available\\\":\\\"0.000000001\\\",\\\"balance\\\":\\\"0.000969737\\\",\\\"co\"}]}]}"
   },
   {
    "file": "profiles/08_crypto/paper-trader.yaml",
@@ -3768,7 +3768,7 @@
    "ok": true,
    "secs": 1.66,
    "status": "ok",
-   "out": "{\"bot\": \"paper-trader\", \"mode\": \"paper\", \"symbol\": \"ATOMUSD\", \"results\": [{\"equity\": \"102869.83\", \"cash\": \"60305.11\", \"positions\": 11, \"error\": null}, {\"note\": \"no rule fired\"}, {\"checked\": 11, \"closed\": [{\"closed\": \"LINKUSD\", \"plpc\": -4.85, \"why\": \"stop 4.0% hit\", \"resp\": \"{'_error': 403, '_body': '{\\\"available\\\":\\\"0.000000001\\\",\\\"balance\\\":\\\"0.000969737\\\",\\\"co\"}]}]}"
+   "out": "{\"bot\": \"paper-trader\", \"mode\": \"paper\", \"symbol\": \"ATOMUSD\", \"results\": [{\"equity\": \"102879.25\", \"cash\": \"60305.11\", \"positions\": 11, \"error\": null}, {\"note\": \"no rule fired\"}, {\"checked\": 11, \"closed\": [{\"closed\": \"LINKUSD\", \"plpc\": -4.85, \"why\": \"stop 4.0% hit\", \"resp\": \"{'_error': 403, '_body': '{\\\"available\\\":\\\"0.000000001\\\",\\\"balance\\\":\\\"0.000969737\\\",\\\"co\"}]}]}"
   },
   {
    "file": "profiles/08_crypto/paper.yaml",
@@ -3776,9 +3776,9 @@
    "floor": "08_crypto",
    "mode": "paper",
    "ok": true,
-   "secs": 1.45,
+   "secs": 1.64,
    "status": "ok",
-   "out": "{\"bot\": \"paper\", \"mode\": \"paper\", \"symbol\": \"SOLUSD\", \"results\": [{\"equity\": \"102869.83\", \"cash\": \"60305.11\", \"positions\": 11, \"error\": null}, {\"note\": \"no rule fired\"}, {\"checked\": 11, \"closed\": [{\"closed\": \"LINKUSD\", \"plpc\": -4.85, \"why\": \"stop 4.0% hit\", \"resp\": \"{'_error': 403, '_body': '{\\\"available\\\":\\\"0.000000001\\\",\\\"balance\\\":\\\"0.000969737\\\",\\\"co\"}]}]}"
+   "out": "{\"bot\": \"paper\", \"mode\": \"paper\", \"symbol\": \"SOLUSD\", \"results\": [{\"equity\": \"102879.25\", \"cash\": \"60305.11\", \"positions\": 11, \"error\": null}, {\"note\": \"no rule fired\"}, {\"checked\": 11, \"closed\": [{\"closed\": \"LINKUSD\", \"plpc\": -4.85, \"why\": \"stop 4.0% hit\", \"resp\": \"{'_error': 403, '_body': '{\\\"available\\\":\\\"0.000000001\\\",\\\"balance\\\":\\\"0.000969737\\\",\\\"co\"}]}]}"
   },
   {
    "file": "profiles/08_crypto/perp-farmer.yaml",
@@ -3786,9 +3786,9 @@
    "floor": "08_crypto",
    "mode": "paper",
    "ok": true,
-   "secs": 1.71,
+   "secs": 1.45,
    "status": "ok",
-   "out": "{\"bot\": \"perp-farmer\", \"mode\": \"paper\", \"symbol\": \"DOTUSD\", \"results\": [{\"equity\": \"102869.83\", \"cash\": \"60305.11\", \"positions\": 11, \"error\": null}, {\"note\": \"no rule fired\"}, {\"checked\": 11, \"closed\": [{\"closed\": \"LINKUSD\", \"plpc\": -4.85, \"why\": \"stop 4.0% hit\", \"resp\": \"{'_error': 403, '_body': '{\\\"available\\\":\\\"0.000000001\\\",\\\"balance\\\":\\\"0.000969737\\\",\\\"co\"}]}]}"
+   "out": "{\"bot\": \"perp-farmer\", \"mode\": \"paper\", \"symbol\": \"DOTUSD\", \"results\": [{\"equity\": \"102879.25\", \"cash\": \"60305.11\", \"positions\": 11, \"error\": null}, {\"note\": \"no rule fired\"}, {\"checked\": 11, \"closed\": [{\"closed\": \"LINKUSD\", \"plpc\": -4.85, \"why\": \"stop 4.0% hit\", \"resp\": \"{'_error': 403, '_body': '{\\\"available\\\":\\\"0.000000001\\\",\\\"balance\\\":\\\"0.000969737\\\",\\\"co\"}]}]}"
   },
   {
    "file": "profiles/08_crypto/pump-fun-daily.yaml",
@@ -3796,9 +3796,9 @@
    "floor": "08_crypto",
    "mode": "paper",
    "ok": true,
-   "secs": 1.42,
+   "secs": 1.41,
    "status": "ok",
-   "out": "{\"bot\": \"pump-fun-daily\", \"mode\": \"paper\", \"symbol\": \"APTUSD\", \"results\": [{\"equity\": \"102869.83\", \"cash\": \"60305.11\", \"positions\": 11, \"error\": null}, {\"note\": \"no rule fired\"}, {\"checked\": 11, \"closed\": [{\"closed\": \"LINKUSD\", \"plpc\": -4.85, \"why\": \"stop 4.0% hit\", \"resp\": \"{'_error': 403, '_body': '{\\\"available\\\":\\\"0.000000001\\\",\\\"balance\\\":\\\"0.000969737\\\",\\\"co\"}]}]}"
+   "out": "{\"bot\": \"pump-fun-daily\", \"mode\": \"paper\", \"symbol\": \"APTUSD\", \"results\": [{\"equity\": \"102879.25\", \"cash\": \"60305.11\", \"positions\": 11, \"error\": null}, {\"note\": \"no rule fired\"}, {\"checked\": 11, \"closed\": [{\"closed\": \"LINKUSD\", \"plpc\": -4.85, \"why\": \"stop 4.0% hit\", \"resp\": \"{'_error': 403, '_body': '{\\\"available\\\":\\\"0.000000001\\\",\\\"balance\\\":\\\"0.000969737\\\",\\\"co\"}]}]}"
   },
   {
    "file": "profiles/08_crypto/pump-fun-dev-check.yaml",
@@ -3806,9 +3806,9 @@
    "floor": "08_crypto",
    "mode": "paper",
    "ok": true,
-   "secs": 1.42,
+   "secs": 1.65,
    "status": "ok",
-   "out": "{\"bot\": \"pump-fun-dev-check\", \"mode\": \"paper\", \"symbol\": \"ETHUSD\", \"results\": [{\"equity\": \"102869.83\", \"cash\": \"60305.11\", \"positions\": 11, \"error\": null}, {\"note\": \"no rule fired\"}, {\"checked\": 11, \"closed\": [{\"closed\": \"LINKUSD\", \"plpc\": -4.85, \"why\": \"stop 4.0% hit\", \"resp\": \"{'_error': 403, '_body': '{\\\"available\\\":\\\"0.000000001\\\",\\\"balance\\\":\\\"0.000969737\\\",\\\"co\"}]}]}"
+   "out": "{\"bot\": \"pump-fun-dev-check\", \"mode\": \"paper\", \"symbol\": \"ETHUSD\", \"results\": [{\"equity\": \"102879.25\", \"cash\": \"60305.11\", \"positions\": 11, \"error\": null}, {\"note\": \"no rule fired\"}, {\"checked\": 11, \"closed\": [{\"closed\": \"LINKUSD\", \"plpc\": -4.85, \"why\": \"stop 4.0% hit\", \"resp\": \"{'_error': 403, '_body': '{\\\"available\\\":\\\"0.000000001\\\",\\\"balance\\\":\\\"0.000969737\\\",\\\"co\"}]}]}"
   },
   {
    "file": "profiles/08_crypto/pumpfun.yaml",
@@ -3816,9 +3816,9 @@
    "floor": "08_crypto",
    "mode": "paper",
    "ok": true,
-   "secs": 3.09,
+   "secs": 1.45,
    "status": "ok",
-   "out": "{\"bot\": \"pumpfun\", \"mode\": \"paper\", \"symbol\": \"NEARUSD\", \"results\": [{\"equity\": \"102869.83\", \"cash\": \"60305.11\", \"positions\": 11, \"error\": null}, {\"fired\": \"-3.6% from 252d high (<= 5%) | 3.23 above 200d SMA 3.04\", \"side\": \"buy\", \"notional\": 500.0, \"stop_pct\": 4, \"order\": {\"_error\": \"breaker_open\", \"_body\": \"too many consecutive failures\"}}, {\"error\": \"breaker_open\", \"body\": \"too many consecutive "
+   "out": "{\"bot\": \"pumpfun\", \"mode\": \"paper\", \"symbol\": \"NEARUSD\", \"results\": [{\"equity\": \"102879.45\", \"cash\": \"60305.11\", \"positions\": 11, \"error\": null}, {\"note\": \"no rule fired\"}, {\"checked\": 11, \"closed\": [{\"closed\": \"LINKUSD\", \"plpc\": -4.85, \"why\": \"stop 4.0% hit\", \"resp\": \"{'_error': 403, '_body': '{\\\"available\\\":\\\"0.000000001\\\",\\\"balance\\\":\\\"0.000969737\\\",\\\"co\"}]}]}"
   },
   {
    "file": "profiles/08_crypto/pumpit.yaml",
@@ -3826,9 +3826,9 @@
    "floor": "08_crypto",
    "mode": "paper",
    "ok": true,
-   "secs": 5.79,
+   "secs": 1.65,
    "status": "ok",
-   "out": "{\"bot\": \"pumpit\", \"mode\": \"paper\", \"symbol\": \"SOLUSD\", \"results\": [{\"equity\": \"102869.83\", \"cash\": \"60305.11\", \"positions\": 11, \"error\": null}, {\"note\": \"no rule fired\"}, {\"checked\": 11, \"closed\": [{\"closed\": \"LINKUSD\", \"plpc\": -4.85, \"why\": \"stop 4.0% hit\", \"resp\": \"{'_error': 'breaker_open', '_body': 'too many consecutive failures'}\"}]}]}"
+   "out": "{\"bot\": \"pumpit\", \"mode\": \"paper\", \"symbol\": \"SOLUSD\", \"results\": [{\"equity\": \"102879.45\", \"cash\": \"60305.11\", \"positions\": 11, \"error\": null}, {\"note\": \"no rule fired\"}, {\"checked\": 11, \"closed\": [{\"closed\": \"LINKUSD\", \"plpc\": -4.85, \"why\": \"stop 4.0% hit\", \"resp\": \"{'_error': 429, '_body': '{\\\"code\\\":42910000,\\\"message\\\":\\\"rate limit exceeded\\\"}'}\"}]}]}"
   },
   {
    "file": "profiles/08_crypto/radar.yaml",
@@ -3836,9 +3836,9 @@
    "floor": "08_crypto",
    "mode": "paper",
    "ok": true,
-   "secs": 3.02,
+   "secs": 1.43,
    "status": "ok",
-   "out": "{\"bot\": \"radar\", \"mode\": \"paper\", \"symbol\": \"BNBUSD\", \"results\": [{\"equity\": \"102869.83\", \"cash\": \"60305.11\", \"positions\": 11, \"error\": null}, {\"note\": \"no rule fired\"}, {\"checked\": 11, \"closed\": [{\"closed\": \"LINKUSD\", \"plpc\": -4.85, \"why\": \"stop 4.0% hit\", \"resp\": \"{'_error': 'breaker_open', '_body': 'too many consecutive failures'}\"}]}]}"
+   "out": "{\"bot\": \"radar\", \"mode\": \"paper\", \"symbol\": \"BNBUSD\", \"results\": [{\"equity\": \"102879.45\", \"cash\": \"60305.11\", \"positions\": 11, \"error\": null}, {\"note\": \"no rule fired\"}, {\"checked\": 11, \"closed\": [{\"closed\": \"LINKUSD\", \"plpc\": -4.85, \"why\": \"stop 4.0% hit\", \"resp\": \"{'_error': 429, '_body': '{\\\"code\\\":42910000,\\\"message\\\":\\\"rate limit exceeded\\\"}'}\"}]}]}"
   },
   {
    "file": "profiles/08_crypto/rugradar.yaml",
@@ -3846,9 +3846,9 @@
    "floor": "08_crypto",
    "mode": "paper",
    "ok": true,
-   "secs": 1.63,
+   "secs": 1.46,
    "status": "ok",
-   "out": "{\"bot\": \"rugradar\", \"mode\": \"paper\", \"symbol\": \"SOLUSD\", \"results\": [{\"equity\": \"102869.83\", \"cash\": \"60305.11\", \"positions\": 11, \"error\": null}, {\"note\": \"no rule fired\"}, {\"checked\": 11, \"closed\": [{\"closed\": \"LINKUSD\", \"plpc\": -4.85, \"why\": \"stop 4.0% hit\", \"resp\": \"{'_error': 429, '_body': '{\\\"code\\\":42910000,\\\"message\\\":\\\"rate limit exceeded\\\"}'}\"}]}]}"
+   "out": "{\"bot\": \"rugradar\", \"mode\": \"paper\", \"symbol\": \"SOLUSD\", \"results\": [{\"equity\": \"102879.45\", \"cash\": \"60305.11\", \"positions\": 11, \"error\": null}, {\"note\": \"no rule fired\"}, {\"checked\": 11, \"closed\": [{\"closed\": \"LINKUSD\", \"plpc\": -4.85, \"why\": \"stop 4.0% hit\", \"resp\": \"{'_error': 403, '_body': '{\\\"available\\\":\\\"0.000000001\\\",\\\"balance\\\":\\\"0.000969737\\\",\\\"co\"}]}]}"
   },
   {
    "file": "profiles/08_crypto/sato-base-bot-2.yaml",
@@ -3856,9 +3856,9 @@
    "floor": "08_crypto",
    "mode": "paper",
    "ok": true,
-   "secs": 2.22,
+   "secs": 5.29,
    "status": "ok",
-   "out": "{\"bot\": \"sato-base-bot-2\", \"mode\": \"paper\", \"symbol\": \"OPUSD\", \"results\": [{\"equity\": \"102869.83\", \"cash\": \"60305.11\", \"positions\": 11, \"error\": null}, {\"fired\": \"-1.1% from 252d high (<= 5%) | 0.07 above 200d SMA 0.07\", \"side\": \"buy\", \"notional\": 500.0, \"stop_pct\": 4, \"order\": {\"_error\": \"breaker_open\", \"_body\": \"too many consecutive failures\"}}, {\"error\": \"breaker_open\", \"body\": \"too many consec"
+   "out": "{\"bot\": \"sato-base-bot-2\", \"mode\": \"paper\", \"symbol\": \"OPUSD\", \"results\": [{\"equity\": \"102879.45\", \"cash\": \"60305.11\", \"positions\": 11, \"error\": null}, {\"note\": \"no rule fired\"}, {\"checked\": 11, \"closed\": [{\"closed\": \"LINKUSD\", \"plpc\": -4.85, \"why\": \"stop 4.0% hit\", \"resp\": \"{'_error': 'breaker_open', '_body': 'too many consecutive failures'}\"}]}]}"
   },
   {
    "file": "profiles/08_crypto/sato-base-bot-3.yaml",
@@ -3866,9 +3866,9 @@
    "floor": "08_crypto",
    "mode": "paper",
    "ok": true,
-   "secs": 3.09,
+   "secs": 2.88,
    "status": "ok",
-   "out": "{\"bot\": \"sato-base-bot-3\", \"mode\": \"paper\", \"symbol\": \"OPUSD\", \"results\": [{\"equity\": \"102869.83\", \"cash\": \"60305.11\", \"positions\": 11, \"error\": null}, {\"error\": \"breaker_open\", \"body\": \"too many consecutive failures\"}, {\"error\": \"breaker_open\", \"body\": \"too many consecutive failures\"}]}"
+   "out": "{\"bot\": \"sato-base-bot-3\", \"mode\": \"paper\", \"symbol\": \"OPUSD\", \"results\": [{\"equity\": \"102879.45\", \"cash\": \"60305.11\", \"positions\": 11, \"error\": null}, {\"note\": \"no rule fired\"}, {\"checked\": 11, \"closed\": [{\"closed\": \"LINKUSD\", \"plpc\": -4.85, \"why\": \"stop 4.0% hit\", \"resp\": \"{'_error': 'breaker_open', '_body': 'too many consecutive failures'}\"}]}]}"
   },
   {
    "file": "profiles/08_crypto/sato-base-bot.yaml",
@@ -3876,9 +3876,9 @@
    "floor": "08_crypto",
    "mode": "paper",
    "ok": true,
-   "secs": 3.87,
+   "secs": 1.5,
    "status": "ok",
-   "out": "{\"bot\": \"sato-base-bot\", \"mode\": \"paper\", \"symbol\": \"OPUSD\", \"results\": [{\"equity\": \"102869.83\", \"cash\": \"60305.11\", \"positions\": 11, \"error\": null}, {\"error\": \"breaker_open\", \"body\": \"too many consecutive failures\"}, {\"error\": \"breaker_open\", \"body\": \"too many consecutive failures\"}]}"
+   "out": "{\"bot\": \"sato-base-bot\", \"mode\": \"paper\", \"symbol\": \"OPUSD\", \"results\": [{\"equity\": \"102879.45\", \"cash\": \"60305.11\", \"positions\": 11, \"error\": null}, {\"note\": \"no rule fired\"}, {\"checked\": 11, \"closed\": [{\"closed\": \"LINKUSD\", \"plpc\": -4.85, \"why\": \"stop 4.0% hit\", \"resp\": \"{'_error': 429, '_body': '{\\\"code\\\":42910000,\\\"message\\\":\\\"rate limit exceeded\\\"}'}\"}]}]}"
   },
   {
    "file": "profiles/08_crypto/sato-solana-agent.yaml",
@@ -3886,9 +3886,9 @@
    "floor": "08_crypto",
    "mode": "paper",
    "ok": true,
-   "secs": 1.18,
+   "secs": 2.54,
    "status": "ok",
-   "out": "{\"bot\": \"sato-solana-agent\", \"mode\": \"paper\", \"symbol\": \"SOLUSD\", \"results\": [{\"equity\": \"102869.83\", \"cash\": \"60305.11\", \"positions\": 0, \"error\": null}, {\"note\": \"no rule fired\"}, {\"error\": \"breaker_open\", \"body\": \"too many consecutive failures\"}]}"
+   "out": "{\"bot\": \"sato-solana-agent\", \"mode\": \"paper\", \"symbol\": \"SOLUSD\", \"results\": [{\"equity\": \"102879.45\", \"cash\": \"60305.11\", \"positions\": 0, \"error\": null}, {\"note\": \"no rule fired\"}, {\"error\": \"breaker_open\", \"body\": \"too many consecutive failures\"}]}"
   },
   {
    "file": "profiles/08_crypto/satoshi-nakabot.yaml",
@@ -3896,9 +3896,9 @@
    "floor": "08_crypto",
    "mode": "paper",
    "ok": true,
-   "secs": 0.26,
+   "secs": 3.47,
    "status": "ok",
-   "out": "{\"bot\": \"satoshi-nakabot\", \"mode\": \"paper\", \"symbol\": \"LINKUSD\", \"results\": [{\"equity\": null, \"cash\": null, \"positions\": 0, \"error\": \"breaker_open\"}, {\"note\": \"no rule fired\"}, {\"error\": \"breaker_open\", \"body\": \"too many consecutive failures\"}]}"
+   "out": "{\"bot\": \"satoshi-nakabot\", \"mode\": \"paper\", \"symbol\": \"LINKUSD\", \"results\": [{\"equity\": \"102879.45\", \"cash\": \"60305.11\", \"positions\": 11, \"error\": null}, {\"note\": \"no rule fired\"}, {\"error\": \"breaker_open\", \"body\": \"too many consecutive failures\"}]}"
   },
   {
    "file": "profiles/08_crypto/saylor-bot.yaml",
@@ -3906,9 +3906,9 @@
    "floor": "08_crypto",
    "mode": "paper",
    "ok": true,
-   "secs": 0.27,
+   "secs": 3.04,
    "status": "ok",
-   "out": "{\"bot\": \"saylor-bot\", \"mode\": \"paper\", \"symbol\": \"BTCUSD\", \"results\": [{\"equity\": null, \"cash\": null, \"positions\": 0, \"error\": \"breaker_open\"}, {\"note\": \"no rule fired\"}, {\"error\": \"breaker_open\", \"body\": \"too many consecutive failures\"}]}"
+   "out": "{\"bot\": \"saylor-bot\", \"mode\": \"paper\", \"symbol\": \"BTCUSD\", \"results\": [{\"equity\": \"102879.45\", \"cash\": \"60305.11\", \"positions\": 0, \"error\": null}, {\"note\": \"no rule fired\"}, {\"error\": \"breaker_open\", \"body\": \"too many consecutive failures\"}]}"
   },
   {
    "file": "profiles/08_crypto/shitcoin-bot.yaml",
@@ -3916,9 +3916,9 @@
    "floor": "08_crypto",
    "mode": "paper",
    "ok": true,
-   "secs": 0.48,
+   "secs": 4.21,
    "status": "ok",
-   "out": "{\"bot\": \"shitcoin-bot\", \"mode\": \"paper\", \"symbol\": \"BNBUSD\", \"results\": [{\"equity\": null, \"cash\": null, \"positions\": 0, \"error\": \"breaker_open\"}, {\"note\": \"no rule fired\"}, {\"error\": \"breaker_open\", \"body\": \"too many consecutive failures\"}]}"
+   "out": "{\"bot\": \"shitcoin-bot\", \"mode\": \"paper\", \"symbol\": \"BNBUSD\", \"results\": [{\"equity\": \"102879.45\", \"cash\": \"60305.11\", \"positions\": 0, \"error\": null}, {\"note\": \"no rule fired\"}, {\"error\": \"breaker_open\", \"body\": \"too many consecutive failures\"}]}"
   },
   {
    "file": "profiles/08_crypto/si-exchange.yaml",
@@ -3926,9 +3926,9 @@
    "floor": "08_crypto",
    "mode": "paper",
    "ok": true,
-   "secs": 0.28,
+   "secs": 1.59,
    "status": "ok",
-   "out": "{\"bot\": \"si-exchange\", \"mode\": \"paper\", \"symbol\": \"XRPUSD\", \"results\": [{\"equity\": null, \"cash\": null, \"positions\": 0, \"error\": \"breaker_open\"}, {\"note\": \"no rule fired\"}, {\"error\": \"breaker_open\", \"body\": \"too many consecutive failures\"}]}"
+   "out": "{\"bot\": \"si-exchange\", \"mode\": \"paper\", \"symbol\": \"XRPUSD\", \"results\": [{\"equity\": \"102879.45\", \"cash\": \"60305.11\", \"positions\": 0, \"error\": null}, {\"note\": \"no rule fired\"}, {\"error\": \"breaker_open\", \"body\": \"too many consecutive failures\"}]}"
   },
   {
    "file": "profiles/08_crypto/smooth-brains-bot.yaml",
@@ -3936,9 +3936,9 @@
    "floor": "08_crypto",
    "mode": "paper",
    "ok": true,
-   "secs": 0.27,
+   "secs": 1.2,
    "status": "ok",
-   "out": "{\"bot\": \"smooth-brains-bot\", \"mode\": \"paper\", \"symbol\": \"BTCUSD\", \"results\": [{\"equity\": null, \"cash\": null, \"positions\": 0, \"error\": \"breaker_open\"}, {\"note\": \"no rule fired\"}, {\"error\": \"breaker_open\", \"body\": \"too many consecutive failures\"}]}"
+   "out": "{\"bot\": \"smooth-brains-bot\", \"mode\": \"paper\", \"symbol\": \"BTCUSD\", \"results\": [{\"equity\": \"102879.45\", \"cash\": \"60305.11\", \"positions\": 0, \"error\": null}, {\"note\": \"no rule fired\"}, {\"error\": \"breaker_open\", \"body\": \"too many consecutive failures\"}]}"
   },
   {
    "file": "profiles/08_crypto/solana-bot.yaml",
@@ -3946,7 +3946,7 @@
    "floor": "08_crypto",
    "mode": "paper",
    "ok": true,
-   "secs": 0.49,
+   "secs": 0.27,
    "status": "ok",
    "out": "{\"bot\": \"solana-bot\", \"mode\": \"paper\", \"symbol\": \"SOLUSD\", \"results\": [{\"equity\": null, \"cash\": null, \"positions\": 0, \"error\": \"breaker_open\"}, {\"note\": \"no rule fired\"}, {\"error\": \"breaker_open\", \"body\": \"too many consecutive failures\"}]}"
   },
@@ -3956,7 +3956,7 @@
    "floor": "08_crypto",
    "mode": "paper",
    "ok": true,
-   "secs": 0.28,
+   "secs": 0.29,
    "status": "ok",
    "out": "{\"bot\": \"st-alpha\", \"mode\": \"paper\", \"symbol\": \"ETHUSD\", \"results\": [{\"equity\": null, \"cash\": null, \"positions\": 0, \"error\": \"breaker_open\"}, {\"note\": \"no rule fired\"}, {\"error\": \"breaker_open\", \"body\": \"too many consecutive failures\"}]}"
   },
@@ -3986,7 +3986,7 @@
    "floor": "08_crypto",
    "mode": "paper",
    "ok": true,
-   "secs": 0.74,
+   "secs": 0.76,
    "status": "ok",
    "out": "{\"bot\": \"tokenization-market-desk\", \"mode\": \"paper\", \"symbol\": \"TONUSD\", \"results\": [{\"equity\": null, \"cash\": null, \"positions\": 0, \"error\": \"breaker_open\"}, {\"note\": \"no rule fired\"}, {\"error\": \"breaker_open\", \"body\": \"too many consecutive failures\"}]}"
   },
@@ -3996,7 +3996,7 @@
    "floor": "08_crypto",
    "mode": "paper",
    "ok": true,
-   "secs": 0.49,
+   "secs": 0.51,
    "status": "ok",
    "out": "{\"bot\": \"trade-bot\", \"mode\": \"paper\", \"symbol\": \"APTUSD\", \"results\": [{\"equity\": null, \"cash\": null, \"positions\": 0, \"error\": \"breaker_open\"}, {\"note\": \"no rule fired\"}, {\"error\": \"breaker_open\", \"body\": \"too many consecutive failures\"}]}"
   },
@@ -4006,7 +4006,7 @@
    "floor": "08_crypto",
    "mode": "paper",
    "ok": true,
-   "secs": 0.69,
+   "secs": 0.7,
    "status": "ok",
    "out": "{\"bot\": \"trading-agent\", \"mode\": \"paper\", \"symbol\": \"MATICUSD\", \"results\": [{\"equity\": null, \"cash\": null, \"positions\": 0, \"error\": \"breaker_open\"}, {\"note\": \"no rule fired\"}, {\"error\": \"breaker_open\", \"body\": \"too many consecutive failures\"}]}"
   },
@@ -4016,7 +4016,7 @@
    "floor": "08_crypto",
    "mode": "paper",
    "ok": true,
-   "secs": 0.26,
+   "secs": 0.28,
    "status": "ok",
    "out": "{\"bot\": \"trading-bot-5-0\", \"mode\": \"paper\", \"symbol\": \"XRPUSD\", \"results\": [{\"equity\": null, \"cash\": null, \"positions\": 0, \"error\": \"breaker_open\"}, {\"note\": \"no rule fired\"}, {\"error\": \"breaker_open\", \"body\": \"too many consecutive failures\"}]}"
   },
@@ -4026,7 +4026,7 @@
    "floor": "08_crypto",
    "mode": "paper",
    "ok": true,
-   "secs": 0.27,
+   "secs": 0.32,
    "status": "ok",
    "out": "{\"bot\": \"wallet-bot\", \"mode\": \"paper\", \"symbol\": \"SOLUSD\", \"results\": [{\"equity\": null, \"cash\": null, \"positions\": 0, \"error\": \"breaker_open\"}, {\"note\": \"no rule fired\"}, {\"error\": \"breaker_open\", \"body\": \"too many consecutive failures\"}]}"
   },
@@ -4036,7 +4036,7 @@
    "floor": "08_crypto",
    "mode": "paper",
    "ok": true,
-   "secs": 0.28,
+   "secs": 0.39,
    "status": "ok",
    "out": "{\"bot\": \"web3-crypto\", \"mode\": \"paper\", \"symbol\": \"DOTUSD\", \"results\": [{\"equity\": null, \"cash\": null, \"positions\": 0, \"error\": \"breaker_open\"}, {\"note\": \"no rule fired\"}, {\"error\": \"breaker_open\", \"body\": \"too many consecutive failures\"}]}"
   },
@@ -4046,7 +4046,7 @@
    "floor": "08_crypto",
    "mode": "paper",
    "ok": true,
-   "secs": 0.28,
+   "secs": 0.71,
    "status": "ok",
    "out": "{\"bot\": \"web3-guide\", \"mode\": \"paper\", \"symbol\": \"BTCUSD\", \"results\": [{\"equity\": null, \"cash\": null, \"positions\": 0, \"error\": \"breaker_open\"}, {\"note\": \"no rule fired\"}, {\"error\": \"breaker_open\", \"body\": \"too many consecutive failures\"}]}"
   },
@@ -4056,7 +4056,7 @@
    "floor": "08_crypto",
    "mode": "paper",
    "ok": true,
-   "secs": 0.49,
+   "secs": 0.61,
    "status": "ok",
    "out": "{\"bot\": \"whobought-agent\", \"mode\": \"paper\", \"symbol\": \"SOLUSD\", \"results\": [{\"equity\": null, \"cash\": null, \"positions\": 0, \"error\": \"breaker_open\"}, {\"note\": \"no rule fired\"}, {\"error\": \"breaker_open\", \"body\": \"too many consecutive failures\"}]}"
   },
@@ -4066,7 +4066,7 @@
    "floor": "08_crypto",
    "mode": "paper",
    "ok": true,
-   "secs": 0.27,
+   "secs": 0.53,
    "status": "ok",
    "out": "{\"bot\": \"x402-bot\", \"mode\": \"paper\", \"symbol\": \"SOLUSD\", \"results\": [{\"equity\": null, \"cash\": null, \"positions\": 0, \"error\": \"breaker_open\"}, {\"note\": \"no rule fired\"}, {\"error\": \"breaker_open\", \"body\": \"too many consecutive failures\"}]}"
   },
@@ -4076,7 +4076,7 @@
    "floor": "08_crypto",
    "mode": "paper",
    "ok": true,
-   "secs": 0.28,
+   "secs": 0.49,
    "status": "ok",
    "out": "{\"bot\": \"xrpl-dex-desk-2\", \"mode\": \"paper\", \"symbol\": \"WIFUSD\", \"results\": [{\"equity\": null, \"cash\": null, \"positions\": 0, \"error\": \"breaker_open\"}, {\"note\": \"no rule fired\"}, {\"error\": \"breaker_open\", \"body\": \"too many consecutive failures\"}]}"
   },
@@ -4086,7 +4086,7 @@
    "floor": "08_crypto",
    "mode": "paper",
    "ok": true,
-   "secs": 0.27,
+   "secs": 0.51,
    "status": "ok",
    "out": "{\"bot\": \"xrpl-dex-desk\", \"mode\": \"paper\", \"symbol\": \"WIFUSD\", \"results\": [{\"equity\": null, \"cash\": null, \"positions\": 0, \"error\": \"breaker_open\"}, {\"note\": \"no rule fired\"}, {\"error\": \"breaker_open\", \"body\": \"too many consecutive failures\"}]}"
   },
@@ -4106,7 +4106,7 @@
    "floor": "08_crypto",
    "mode": "paper",
    "ok": true,
-   "secs": 0.28,
+   "secs": 0.5,
    "status": "ok",
    "out": "{\"bot\": \"xrpl-range-trader\", \"mode\": \"paper\", \"symbol\": \"XRPUSD\", \"results\": [{\"equity\": null, \"cash\": null, \"positions\": 0, \"error\": \"breaker_open\"}, {\"note\": \"no rule fired\"}, {\"error\": \"breaker_open\", \"body\": \"too many consecutive failures\"}]}"
   },
@@ -4116,9 +4116,9 @@
    "floor": "08_crypto",
    "mode": "paper",
    "ok": true,
-   "secs": 0.28,
+   "secs": 0.5,
    "status": "ok",
-   "out": "{\"bot\": \"yieldhunter-a2h\", \"mode\": \"paper\", \"symbol\": \"NEARUSD\", \"results\": [{\"equity\": null, \"cash\": null, \"positions\": 0, \"error\": \"breaker_open\"}, {\"error\": \"breaker_open\", \"body\": \"too many consecutive failures\"}, {\"error\": \"breaker_open\", \"body\": \"too many consecutive failures\"}]}"
+   "out": "{\"bot\": \"yieldhunter-a2h\", \"mode\": \"paper\", \"symbol\": \"NEARUSD\", \"results\": [{\"equity\": null, \"cash\": null, \"positions\": 0, \"error\": \"breaker_open\"}, {\"note\": \"no rule fired\"}, {\"error\": \"breaker_open\", \"body\": \"too many consecutive failures\"}]}"
   },
   {
    "file": "profiles/09_forex/farol-analista-de-mercados-by-lord.yaml",
@@ -4126,7 +4126,7 @@
    "floor": "09_forex",
    "mode": "paper",
    "ok": true,
-   "secs": 0.09,
+   "secs": 0.07,
    "status": "ok",
    "out": "{\"bot\": \"farol-analista-de-mercados-by-lord\", \"mode\": \"paper\", \"symbol\": \"EURUSD\", \"results\": [{\"equity\": null, \"cash\": null, \"positions\": 0, \"error\": \"breaker_open\"}, {\"note\": \"no rule fired\"}, {\"error\": \"breaker_open\", \"body\": \"too many consecutive failures\"}]}"
   },
@@ -4136,7 +4136,7 @@
    "floor": "09_forex",
    "mode": "paper",
    "ok": true,
-   "secs": 0.09,
+   "secs": 0.07,
    "status": "ok",
    "out": "{\"bot\": \"xauusd\", \"mode\": \"paper\", \"symbol\": \"XAUUSD\", \"results\": [{\"equity\": null, \"cash\": null, \"positions\": 0, \"error\": \"breaker_open\"}, {\"note\": \"no rule fired\"}, {\"error\": \"breaker_open\", \"body\": \"too many consecutive failures\"}]}"
   },
@@ -4156,7 +4156,7 @@
    "floor": "10_macro",
    "mode": "research",
    "ok": true,
-   "secs": 0.26,
+   "secs": 0.18,
    "status": "ok",
    "out": "{\"bot\": \"bot\", \"series\": {\"DFF\": [\"2026-11-27,3.88\", \"2026-11-28,3.88\", \"2026-11-29,3.88\", \"2026-11-30,3.89\", \"2026-12-01,3.89\"], \"EFFR\": [\"2026-11-25,3.88\", \"2026-11-26,\", \"2026-11-27,3.88\", \"2026-11-30,3.89\", \"2026-12-01,3.89\"], \"DGS2\": [\"2026-11-25,4.61\", \"2026-11-26,\", \"2026-11-27,4.69\", \"2026-11-30,4.74\", \"2026-12-01,4.84\"]}}"
   },
@@ -4166,7 +4166,7 @@
    "floor": "10_macro",
    "mode": "research",
    "ok": true,
-   "secs": 0.2,
+   "secs": 0.13,
    "status": "ok",
    "out": "{\"bot\": \"fed-indicator-bot\", \"series\": {\"DGS10\": [\"2026-11-25,4.85\", \"2026-11-26,\", \"2026-11-27,4.94\", \"2026-11-30,4.93\", \"2026-12-01,5.06\"], \"DGS2\": [\"2026-11-25,4.61\", \"2026-11-26,\", \"2026-11-27,4.69\", \"2026-11-30,4.74\", \"2026-12-01,4.84\"], \"T10Y2Y\": [\"2026-11-26,\", \"2026-11-27,0.25\", \"2026-11-30,0.19\", \"2026-12-01,0.22\", \"2026-12-02,0.21\"]}}"
   },
@@ -4176,7 +4176,7 @@
    "floor": "10_macro",
    "mode": "research",
    "ok": true,
-   "secs": 0.19,
+   "secs": 0.12,
    "status": "ok",
    "out": "{\"bot\": \"fed-x-brief\", \"series\": {\"WALCL\": [\"2026-10-28,6745635\", \"2026-11-04,6748145\", \"2026-11-11,6758867\", \"2026-11-18,6741452\", \"2026-11-25,6732044\"], \"EFFR\": [\"2026-11-25,3.88\", \"2026-11-26,\", \"2026-11-27,3.88\", \"2026-11-30,3.89\", \"2026-12-01,3.89\"]}}"
   },
@@ -4186,7 +4186,7 @@
    "floor": "10_macro",
    "mode": "research",
    "ok": true,
-   "secs": 0.19,
+   "secs": 0.14,
    "status": "ok",
    "out": "{\"bot\": \"finanzas-ar\", \"series\": {\"DGS10\": [\"2026-11-25,4.85\", \"2026-11-26,\", \"2026-11-27,4.94\", \"2026-11-30,4.93\", \"2026-12-01,5.06\"], \"DGS2\": [\"2026-11-25,4.61\", \"2026-11-26,\", \"2026-11-27,4.69\", \"2026-11-30,4.74\", \"2026-12-01,4.84\"], \"T10Y2Y\": [\"2026-11-26,\", \"2026-11-27,0.25\", \"2026-11-30,0.19\", \"2026-12-01,0.22\", \"2026-12-02,0.21\"]}}"
   },
@@ -4196,7 +4196,7 @@
    "floor": "10_macro",
    "mode": "research",
    "ok": true,
-   "secs": 0.19,
+   "secs": 0.15,
    "status": "ok",
    "out": "{\"bot\": \"macro-catalyst-scheduler\", \"series\": {\"DGS10\": [\"2026-11-25,4.85\", \"2026-11-26,\", \"2026-11-27,4.94\", \"2026-11-30,4.93\", \"2026-12-01,5.06\"], \"DGS2\": [\"2026-11-25,4.61\", \"2026-11-26,\", \"2026-11-27,4.69\", \"2026-11-30,4.74\", \"2026-12-01,4.84\"], \"T10Y2Y\": [\"2026-11-26,\", \"2026-11-27,0.25\", \"2026-11-30,0.19\", \"2026-12-01,0.22\", \"2026-12-02,0.21\"]}}"
   },
@@ -4206,7 +4206,7 @@
    "floor": "10_macro",
    "mode": "research",
    "ok": true,
-   "secs": 0.12,
+   "secs": 0.14,
    "status": "ok",
    "out": "{\"bot\": \"mdh-hill-charts\", \"series\": {\"DGS10\": [\"2026-11-25,4.85\", \"2026-11-26,\", \"2026-11-27,4.94\", \"2026-11-30,4.93\", \"2026-12-01,5.06\"], \"DGS2\": [\"2026-11-25,4.61\", \"2026-11-26,\", \"2026-11-27,4.69\", \"2026-11-30,4.74\", \"2026-12-01,4.84\"], \"T10Y2Y\": [\"2026-11-26,\", \"2026-11-27,0.25\", \"2026-11-30,0.19\", \"2026-12-01,0.22\", \"2026-12-02,0.21\"]}}"
   },
@@ -4216,7 +4216,7 @@
    "floor": "10_macro",
    "mode": "research",
    "ok": true,
-   "secs": 0.11,
+   "secs": 0.19,
    "status": "ok",
    "out": "{\"bot\": \"mercado-br\", \"series\": {\"DGS10\": [\"2026-11-25,4.85\", \"2026-11-26,\", \"2026-11-27,4.94\", \"2026-11-30,4.93\", \"2026-12-01,5.06\"], \"DGS2\": [\"2026-11-25,4.61\", \"2026-11-26,\", \"2026-11-27,4.69\", \"2026-11-30,4.74\", \"2026-12-01,4.84\"], \"T10Y2Y\": [\"2026-11-26,\", \"2026-11-27,0.25\", \"2026-11-30,0.19\", \"2026-12-01,0.22\", \"2026-12-02,0.21\"]}}"
   },
@@ -4226,7 +4226,7 @@
    "floor": "10_macro",
    "mode": "research",
    "ok": true,
-   "secs": 0.13,
+   "secs": 0.2,
    "status": "ok",
    "out": "{\"bot\": \"regime-cartographer\", \"series\": {\"DGS10\": [\"2026-11-25,4.85\", \"2026-11-26,\", \"2026-11-27,4.94\", \"2026-11-30,4.93\", \"2026-12-01,5.06\"], \"DGS2\": [\"2026-11-25,4.61\", \"2026-11-26,\", \"2026-11-27,4.69\", \"2026-11-30,4.74\", \"2026-12-01,4.84\"], \"T10Y2Y\": [\"2026-11-26,\", \"2026-11-27,0.25\", \"2026-11-30,0.19\", \"2026-12-01,0.22\", \"2026-12-02,0.21\"]}}"
   },
@@ -4236,7 +4236,7 @@
    "floor": "10_macro",
    "mode": "research",
    "ok": true,
-   "secs": 0.16,
+   "secs": 0.17,
    "status": "ok",
    "out": "{\"bot\": \"the-bitcoin-layer\", \"series\": {\"DGS10\": [\"2026-11-25,4.85\", \"2026-11-26,\", \"2026-11-27,4.94\", \"2026-11-30,4.93\", \"2026-12-01,5.06\"], \"DGS2\": [\"2026-11-25,4.61\", \"2026-11-26,\", \"2026-11-27,4.69\", \"2026-11-30,4.74\", \"2026-12-01,4.84\"], \"T10Y2Y\": [\"2026-11-26,\", \"2026-11-27,0.25\", \"2026-11-30,0.19\", \"2026-12-01,0.22\", \"2026-12-02,0.21\"]}}"
   },
@@ -4246,7 +4246,7 @@
    "floor": "10_macro",
    "mode": "research",
    "ok": true,
-   "secs": 0.12,
+   "secs": 0.16,
    "status": "ok",
    "out": "{\"bot\": \"trend-mapper\", \"series\": {\"DGS10\": [\"2026-11-25,4.85\", \"2026-11-26,\", \"2026-11-27,4.94\", \"2026-11-30,4.93\", \"2026-12-01,5.06\"], \"DGS2\": [\"2026-11-25,4.61\", \"2026-11-26,\", \"2026-11-27,4.69\", \"2026-11-30,4.74\", \"2026-12-01,4.84\"], \"T10Y2Y\": [\"2026-11-26,\", \"2026-11-27,0.25\", \"2026-11-30,0.19\", \"2026-12-01,0.22\", \"2026-12-02,0.21\"]}}"
   },
@@ -4256,7 +4256,7 @@
    "floor": "10_macro",
    "mode": "research",
    "ok": true,
-   "secs": 0.12,
+   "secs": 0.15,
    "status": "ok",
    "out": "{\"bot\": \"volatility-news-alert-bot\", \"series\": {\"DGS10\": [\"2026-11-25,4.85\", \"2026-11-26,\", \"2026-11-27,4.94\", \"2026-11-30,4.93\", \"2026-12-01,5.06\"], \"DGS2\": [\"2026-11-25,4.61\", \"2026-11-26,\", \"2026-11-27,4.69\", \"2026-11-30,4.74\", \"2026-12-01,4.84\"], \"T10Y2Y\": [\"2026-11-26,\", \"2026-11-27,0.25\", \"2026-11-30,0.19\", \"2026-12-01,0.22\", \"2026-12-02,0.21\"]}}"
   },
@@ -4266,7 +4266,7 @@
    "floor": "11_news",
    "mode": "research",
    "ok": true,
-   "secs": 2.07,
+   "secs": 2.1,
    "status": "ok",
    "out": "{\"bot\": \"breaker-breaking-news-watch\", \"keywords\": [\"breaker\", \"breaking\", \"fast\", \"stories\", \"marked\", \"confirmed\"], \"relevant\": 0, \"total\": 16, \"headlines\": [{\"title\": \"Cash is getting tight again and the Dollar Index is rallying\", \"date\": \"Thu, 03 Dec 2026 03:30:30 +0000\", \"link\": \"https://www.coindesk.com/markets/2026/12/03/cash-is-getting-tight-again-and-the-dollar-index-is-rallying\", \"sentim"
   },
@@ -4276,7 +4276,7 @@
    "floor": "11_news",
    "mode": "research",
    "ok": true,
-   "secs": 2.07,
+   "secs": 2.08,
    "status": "ok",
    "out": "{\"bot\": \"btc-morning-briefing\", \"keywords\": [\"btc\", \"briefing\", \"bitcoin\", \"note\", \"hedge-fund\", \"style\"], \"relevant\": 2, \"total\": 16, \"headlines\": [{\"title\": \"Bitcoin may stay in $60K\\u2013$90K range until inflation eases: CoinShares\", \"date\": \"Wed, 02 Dec 2026 22:04:48 +0000\", \"link\": \"https://cointelegraph.com/news/bitcoin-may-stay-60k90k-range-until-inflation-eases-coinshares?utm_source=rss_fe"
   },
@@ -4286,7 +4286,7 @@
    "floor": "11_news",
    "mode": "research",
    "ok": true,
-   "secs": 2.07,
+   "secs": 2.1,
    "status": "ok",
    "out": "{\"bot\": \"ccn\", \"keywords\": [\"ccn\", \"live\", \"ai-agent\", \"headlines\"], \"relevant\": 0, \"total\": 16, \"headlines\": [{\"title\": \"California becomes 14th state to sue Kalshi over sports contracts\", \"date\": \"Thu, 03 Dec 2026 01:41:54 +0000\", \"link\": \"https://cointelegraph.com/news/california-becomes-14th-state-to-sue-kalshi-over-sports-contracts?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_i"
   },
@@ -4296,7 +4296,7 @@
    "floor": "11_news",
    "mode": "research",
    "ok": true,
-   "secs": 2.09,
+   "secs": 2.1,
    "status": "ok",
    "out": "{\"bot\": \"chatter\", \"keywords\": [\"chatter\", \"sentiment\", \"analyst\", \"research\", \"flags\", \"tickers\"], \"relevant\": 0, \"total\": 16, \"headlines\": [{\"title\": \"Taylor Swift wins Hollywood leadership honor with Oscar in sight\", \"date\": \"2026-12-03 03:48:39\", \"link\": \"https://www.investing.com/news/stock-market-news/taylor-swift-wins-hollywood-leadership-honor-with-oscar-in-sight-5062865\", \"sentiment\": \"ne"
   },
@@ -4306,7 +4306,7 @@
    "floor": "11_news",
    "mode": "research",
    "ok": true,
-   "secs": 2.06,
+   "secs": 2.07,
    "status": "ok",
    "out": "{\"bot\": \"chief-of-staff\", \"keywords\": [\"chief\", \"staff\", \"hourly\", \"equity\", \"price\", \"hedge-fund\"], \"relevant\": 0, \"total\": 16, \"headlines\": [{\"title\": \"SEC Publishes Guidance Regarding Proxy Voting Responsibilities for Investment Advisers\", \"date\": \"Wed, 02 Dec 2026 13:15:00 -0500\", \"link\": \"https://www.sec.gov/newsroom/press-releases/2026-120-sec-publishes-guidance-regarding-proxy-voting-respon"
   },
@@ -4316,7 +4316,7 @@
    "floor": "11_news",
    "mode": "research",
    "ok": true,
-   "secs": 2.07,
+   "secs": 2.08,
    "status": "ok",
    "out": "{\"bot\": \"crypto-news-desk-2-0\", \"keywords\": [\"newsroom\", \"last\", \"hours\", \"fact-checked\", \"against\", \"original\"], \"relevant\": 0, \"total\": 16, \"headlines\": [{\"title\": \"Cash is getting tight again and the Dollar Index is rallying\", \"date\": \"Thu, 03 Dec 2026 03:30:30 +0000\", \"link\": \"https://www.coindesk.com/markets/2026/12/03/cash-is-getting-tight-again-and-the-dollar-index-is-rallying\", \"sentiment\""
   },
@@ -4326,7 +4326,7 @@
    "floor": "11_news",
    "mode": "research",
    "ok": true,
-   "secs": 2.06,
+   "secs": 2.07,
    "status": "ok",
    "out": "{\"bot\": \"crypto\", \"keywords\": [\"on-chain\", \"assistant\"], \"relevant\": 0, \"total\": 16, \"headlines\": [{\"title\": \"California becomes 14th state to sue Kalshi over sports contracts\", \"date\": \"Thu, 03 Dec 2026 01:41:54 +0000\", \"link\": \"https://cointelegraph.com/news/california-becomes-14th-state-to-sue-kalshi-over-sports-contracts?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound\", \"se"
   },
@@ -4336,7 +4336,7 @@
    "floor": "11_news",
    "mode": "research",
    "ok": true,
-   "secs": 2.07,
+   "secs": 2.17,
    "status": "ok",
    "out": "{\"bot\": \"daily-financial-brief\", \"keywords\": [\"financial\", \"linked\", \"accounts\", \"sector\", \"moves\", \"fed\"], \"relevant\": 12, \"total\": 16, \"headlines\": [{\"title\": \"Minutes of the Federal Open Market Committee, October 27-28, 2026\", \"date\": \"Wed, 18 Nov 2026 19:00:00 GMT\", \"link\": \"https://www.federalreserve.gov/newsevents/pressreleases/monetary20261118a.htm\", \"sentiment\": \"neutral\", \"feed\": \"https:/"
   },
@@ -4346,7 +4346,7 @@
    "floor": "11_news",
    "mode": "research",
    "ok": true,
-   "secs": 2.45,
+   "secs": 2.42,
    "status": "ok",
    "out": "{\"bot\": \"last30days\", \"keywords\": [\"last30days\", \"what\", \"people\", \"actually\", \"said\", \"any\"], \"relevant\": 2, \"total\": 16, \"headlines\": [{\"title\": \"Here's what we know about China's recent test of a space weapon\", \"date\": \"Thu, 03 Dec 2026 00:54:35 +0000\", \"link\": \"https://arstechnica.com/space/2026/12/pentagon-official-confirms-report-of-chinese-space-weapon-demo/\", \"sentiment\": \"neutral\", \"feed\""
   },
@@ -4376,7 +4376,7 @@
    "floor": "11_news",
    "mode": "research",
    "ok": true,
-   "secs": 2.06,
+   "secs": 2.09,
    "status": "ok",
    "out": "{\"bot\": \"market-morning\", \"keywords\": [\"pre-market\", \"closing\", \"recap\", \"moves\", \"earnings\", \"filings\"], \"relevant\": 0, \"total\": 16, \"headlines\": [{\"title\": \"SEC Publishes Guidance Regarding Proxy Voting Responsibilities for Investment Advisers\", \"date\": \"Wed, 02 Dec 2026 13:15:00 -0500\", \"link\": \"https://www.sec.gov/newsroom/press-releases/2026-120-sec-publishes-guidance-regarding-proxy-voting-r"
   },
@@ -4386,7 +4386,7 @@
    "floor": "11_news",
    "mode": "research",
    "ok": true,
-   "secs": 2.18,
+   "secs": 2.39,
    "status": "ok",
    "out": "{\"bot\": \"market-research\", \"keywords\": [\"research\", \"reads\", \"feed\", \"public\", \"wires\", \"primary\"], \"relevant\": 0, \"total\": 16, \"headlines\": [{\"title\": \"I have a $700,000 investment account. My adviser wants me to sell my mutual funds and start tax-loss harvesting. Is that wise?\", \"date\": \"Thu, 03 Dec 2026 03:45:00 GMT\", \"link\": \"https://www.marketwatch.com/story/i-have-a-700-000-investment-accoun"
   },
@@ -4396,7 +4396,7 @@
    "floor": "11_news",
    "mode": "research",
    "ok": true,
-   "secs": 2.06,
+   "secs": 2.08,
    "status": "ok",
    "out": "{\"bot\": \"market-sentiment-bot\", \"keywords\": [\"sentiment\", \"scores\", \"risk\", \"assets\", \"overall\", \"card\"], \"relevant\": 0, \"total\": 16, \"headlines\": [{\"title\": \"Stocks Sink in Broad AI Rout Sparked by China's DeepSeek\", \"date\": \"Mon, 27 Jan 2025 14:26:00 -0500\", \"link\": \"https://www.wsj.com/articles/nikkei-may-rise-as-weak-yen-raises-earnings-hopes-776a8056?mod=rss_markets_main\", \"sentiment\": \"neg\","
   },
@@ -4406,7 +4406,7 @@
    "floor": "11_news",
    "mode": "research",
    "ok": true,
-   "secs": 2.19,
+   "secs": 2.18,
    "status": "ok",
    "out": "{\"bot\": \"markets-brief-scout\", \"keywords\": [\"scout\", \"dense\", \"ticker\", \"cards\"], \"relevant\": 0, \"total\": 16, \"headlines\": [{\"title\": \"'I did not believe Megaspeed was diverting chips to China,' Jensen Huang says ahead of public hearing\", \"date\": \"Thu, 03 Dec 2026 03:51:36 GMT\", \"link\": \"https://www.cnbc.com/2026/12/03/jensen-huang-nvidia-congress-testimony.html\", \"sentiment\": \"neutral\", \"feed\": \""
   },
@@ -4416,7 +4416,7 @@
    "floor": "11_news",
    "mode": "research",
    "ok": true,
-   "secs": 2.07,
+   "secs": 2.11,
    "status": "ok",
    "out": "{\"bot\": \"memecoin-report\", \"keywords\": [\"memecoin\", \"trenches\", \"curated\", \"lists\", \"traders\"], \"relevant\": 0, \"total\": 16, \"headlines\": [{\"title\": \"Cash is getting tight again and the Dollar Index is rallying\", \"date\": \"Thu, 03 Dec 2026 03:30:30 +0000\", \"link\": \"https://www.coindesk.com/markets/2026/12/03/cash-is-getting-tight-again-and-the-dollar-index-is-rallying\", \"sentiment\": \"neutral\", \"feed"
   },
@@ -4426,7 +4426,7 @@
    "floor": "11_news",
    "mode": "research",
    "ok": true,
-   "secs": 2.07,
+   "secs": 2.06,
    "status": "ok",
    "out": "{\"bot\": \"morning-market-brief\", \"keywords\": [\"newsletters\", \"follow\"], \"relevant\": 0, \"total\": 16, \"headlines\": [{\"title\": \"Building the next cognitive network\", \"date\": \"Tue, 01 Dec 2026 15:00:00 +0000\", \"link\": \"https://www.technologyreview.com/2026/12/01/1148615/building-the-next-cognitive-network/\", \"sentiment\": \"neutral\", \"feed\": \"https://www.technologyreview.com/topic/artificial-intelligence"
   },
@@ -4436,7 +4436,7 @@
    "floor": "11_news",
    "mode": "research",
    "ok": true,
-   "secs": 2.07,
+   "secs": 2.21,
    "status": "ok",
    "out": "{\"bot\": \"news-bot\", \"keywords\": [], \"relevant\": 0, \"total\": 15, \"headlines\": [{\"title\": \"Blue Bird outlines fiscal 2027 adjusted EBITDA of $120M-$140M as $80M of onetime investments weigh on results\", \"date\": \"Wed, 02 Dec 2026 22:45:08 -0500\", \"link\": \"https://seekingalpha.com/news/4678955-blue-bird-outlines-fiscal-2027-adjusted-ebitda-of-120m-140m-as-80m-of-onetime-investments?utm_source=feed_new"
   },
@@ -4446,7 +4446,7 @@
    "floor": "11_news",
    "mode": "research",
    "ok": true,
-   "secs": 2.82,
+   "secs": 2.8,
    "status": "ok",
    "out": "{\"bot\": \"news-day-brief\", \"keywords\": [\"day\", \"evening\", \"plain\", \"language\", \"repeats\"], \"relevant\": 2, \"total\": 16, \"headlines\": [{\"title\": \"Truss: A programming language optimized for agent-written software\", \"date\": \"Wed, 02 Dec 2026 18:51:35 +0000\", \"link\": \"https://github.com/finiteloop/truss\", \"sentiment\": \"neutral\", \"feed\": \"https://hnrss.org/frontpage\"}, {\"title\": \"Truss: A programming la"
   },
@@ -4456,7 +4456,7 @@
    "floor": "11_news",
    "mode": "research",
    "ok": true,
-   "secs": 2.07,
+   "secs": 2.09,
    "status": "ok",
    "out": "{\"bot\": \"news-monitor\", \"keywords\": [\"read-only\", \"sentiment\", \"trading\"], \"relevant\": 0, \"total\": 16, \"headlines\": [{\"title\": \"Cash is getting tight again and the Dollar Index is rallying\", \"date\": \"Thu, 03 Dec 2026 03:30:30 +0000\", \"link\": \"https://www.coindesk.com/markets/2026/12/03/cash-is-getting-tight-again-and-the-dollar-index-is-rallying\", \"sentiment\": \"neutral\", \"feed\": \"https://www.coind"
   },
@@ -4466,7 +4466,7 @@
    "floor": "11_news",
    "mode": "research",
    "ok": true,
-   "secs": 2.38,
+   "secs": 2.2,
    "status": "ok",
    "out": "{\"bot\": \"news\", \"keywords\": [\"global\", \"briefings\", \"tracked\", \"predictions\"], \"relevant\": 0, \"total\": 16, \"headlines\": [{\"title\": \"Stocks Sink in Broad AI Rout Sparked by China's DeepSeek\", \"date\": \"Mon, 27 Jan 2025 14:26:00 -0500\", \"link\": \"https://www.wsj.com/articles/nikkei-may-rise-as-weak-yen-raises-earnings-hopes-776a8056?mod=rss_markets_main\", \"sentiment\": \"neg\", \"feed\": \"https://feeds.a.d"
   },
@@ -4486,7 +4486,7 @@
    "floor": "11_news",
    "mode": "research",
    "ok": true,
-   "secs": 2.08,
+   "secs": 2.17,
    "status": "ok",
    "out": "{\"bot\": \"point-matinal-g-opolitique-crypto\", \"keywords\": [\"point\", \"matinal\", \"opolitique\", \"world\", \"geopolitics\", \"financial\"], \"relevant\": 0, \"total\": 16, \"headlines\": [{\"title\": \"Cash is getting tight again and the Dollar Index is rallying\", \"date\": \"Thu, 03 Dec 2026 03:30:30 +0000\", \"link\": \"https://www.coindesk.com/markets/2026/12/03/cash-is-getting-tight-again-and-the-dollar-index-is-rallyi"
   },
@@ -4496,7 +4496,7 @@
    "floor": "11_news",
    "mode": "research",
    "ok": true,
-   "secs": 2.24,
+   "secs": 2.38,
    "status": "ok",
    "out": "{\"bot\": \"premarket-desk\", \"keywords\": [\"premarket\", \"pre-market\", \"chatter\", \"earnings\"], \"relevant\": 2, \"total\": 16, \"headlines\": [{\"title\": \"Snowflake\\u2019s stock pops as blowout sales forecast outweighs earnings miss\", \"date\": \"Thu, 03 Dec 2026 01:06:00 GMT\", \"link\": \"https://www.marketwatch.com/story/snowflakes-stock-pops-as-blowout-sales-forecast-outweighs-earnings-miss-d5003983?mod=mw_rss_t"
   },
@@ -4516,7 +4516,7 @@
    "floor": "11_news",
    "mode": "research",
    "ok": true,
-   "secs": 2.1,
+   "secs": 2.08,
    "status": "ok",
    "out": "{\"bot\": \"stock-ai-tools-scout\", \"keywords\": [\"ai-tools\", \"scout\", \"pre-market\", \"hold\", \"want\", \"filings\"], \"relevant\": 0, \"total\": 16, \"headlines\": [{\"title\": \"SEC Publishes Guidance Regarding Proxy Voting Responsibilities for Investment Advisers\", \"date\": \"Wed, 02 Dec 2026 13:15:00 -0500\", \"link\": \"https://www.sec.gov/newsroom/press-releases/2026-120-sec-publishes-guidance-regarding-proxy-voting"
   },
@@ -4526,7 +4526,7 @@
    "floor": "11_news",
    "mode": "research",
    "ok": true,
-   "secs": 2.06,
+   "secs": 2.08,
    "status": "ok",
    "out": "{\"bot\": \"stock-crypto-polymarket-radar\", \"keywords\": [\"polymarket\", \"radar\", \"odds\", \"checks\", \"catalysts\", \"across\"], \"relevant\": 0, \"total\": 16, \"headlines\": [{\"title\": \"California becomes 14th state to sue Kalshi over sports contracts\", \"date\": \"Thu, 03 Dec 2026 01:41:54 +0000\", \"link\": \"https://cointelegraph.com/news/california-becomes-14th-state-to-sue-kalshi-over-sports-contracts?utm_source="
   },
@@ -4536,7 +4536,7 @@
    "floor": "11_news",
    "mode": "research",
    "ok": true,
-   "secs": 2.14,
+   "secs": 2.13,
    "status": "ok",
    "out": "{\"bot\": \"stock-video-summaries\", \"keywords\": [\"video\", \"summaries\", \"watches\", \"stock-education\", \"discord\", \"emails\"], \"relevant\": 0, \"total\": 16, \"headlines\": [{\"title\": \"The demand for frontier intelligence\", \"date\": \"Wed, 02 Dec 2026 20:00:00 GMT\", \"link\": \"https://openai.com/index/the-demand-for-frontier-intelligence\", \"sentiment\": \"neutral\", \"feed\": \"https://openai.com/news/rss.xml\"}, {\"titl"
   },
@@ -4546,7 +4546,7 @@
    "floor": "11_news",
    "mode": "research",
    "ok": true,
-   "secs": 2.06,
+   "secs": 2.08,
    "status": "ok",
    "out": "{\"bot\": \"sunday-open-brief\", \"keywords\": [\"sunday\", \"open\", \"pre-open\", \"catch-up\", \"liquid\", \"plus\"], \"relevant\": 0, \"total\": 16, \"headlines\": [{\"title\": \"SEC Publishes Guidance Regarding Proxy Voting Responsibilities for Investment Advisers\", \"date\": \"Wed, 02 Dec 2026 13:15:00 -0500\", \"link\": \"https://www.sec.gov/newsroom/press-releases/2026-120-sec-publishes-guidance-regarding-proxy-voting-resp"
   },
@@ -4556,7 +4556,7 @@
    "floor": "11_news",
    "mode": "research",
    "ok": true,
-   "secs": 2.43,
+   "secs": 6.58,
    "status": "ok",
    "out": "{\"bot\": \"tesla-news\", \"keywords\": [\"tesla\", \"fsd\", \"optimus\"], \"relevant\": 0, \"total\": 9, \"headlines\": [{\"title\": \"Huawei 5G Wins Connectivity Solution of the Year at Africa Tech Festival\", \"date\": \"Thu, 03 Dec 2026 03:32:39 +0000\", \"link\": \"https://www.huawei.com/en/news/2026/11/atf-connectivity-solution-award\", \"sentiment\": \"neutral\", \"feed\": \"https://hnrss.org/frontpage\"}, {\"title\": \"After a ye"
   },
@@ -4586,7 +4586,7 @@
    "floor": "11_news",
    "mode": "research",
    "ok": true,
-   "secs": 2.06,
+   "secs": 2.05,
    "status": "ok",
    "out": "{\"bot\": \"trading-news-bot\", \"keywords\": [\"trading\", \"own\", \"buy\", \"hold\", \"sell\", \"take\"], \"relevant\": 1, \"total\": 15, \"headlines\": [{\"title\": \"Elliott wants Northern Star to open takeover talks with Gold Fields - FT\", \"date\": \"Wed, 02 Dec 2026 20:47:15 -0500\", \"link\": \"https://seekingalpha.com/news/4678950-elliott-wants-northern-star-to-open-takeover-talks-with-gold-fields-ft?utm_source=feed_news"
   },
@@ -4596,7 +4596,7 @@
    "floor": "11_news",
    "mode": "research",
    "ok": true,
-   "secs": 2.09,
+   "secs": 2.12,
    "status": "ok",
    "out": "{\"bot\": \"x-bags\", \"keywords\": [\"bags\", \"tokens\", \"hold\"], \"relevant\": 0, \"total\": 16, \"headlines\": [{\"title\": \"Cash is getting tight again and the Dollar Index is rallying\", \"date\": \"Thu, 03 Dec 2026 03:30:30 +0000\", \"link\": \"https://www.coindesk.com/markets/2026/12/03/cash-is-getting-tight-again-and-the-dollar-index-is-rallying\", \"sentiment\": \"neutral\", \"feed\": \"https://www.coindesk.com/arc/outbo"
   },
@@ -4606,7 +4606,7 @@
    "floor": "11_news",
    "mode": "research",
    "ok": true,
-   "secs": 2.17,
+   "secs": 2.18,
    "status": "ok",
    "out": "{\"bot\": \"x-financial-scanner\", \"keywords\": [\"financial\", \"read-only\"], \"relevant\": 0, \"total\": 16, \"headlines\": [{\"title\": \"'I did not believe Megaspeed was diverting chips to China,' Jensen Huang says ahead of public hearing\", \"date\": \"Thu, 03 Dec 2026 03:51:36 GMT\", \"link\": \"https://www.cnbc.com/2026/12/03/jensen-huang-nvidia-congress-testimony.html\", \"sentiment\": \"neutral\", \"feed\": \"https://www"
   },
@@ -4626,7 +4626,7 @@
    "floor": "11_news",
    "mode": "research",
    "ok": true,
-   "secs": 2.17,
+   "secs": 2.5,
    "status": "ok",
    "out": "{\"bot\": \"x-tracker\", \"keywords\": [\"tracker\", \"scores\", \"how\", \"reliable\", \"each\", \"finance\"], \"relevant\": 1, \"total\": 15, \"headlines\": [{\"title\": \"What Warren Buffett can teach families about estate planning\", \"date\": \"Thu, 03 Dec 2026 00:24:00 GMT\", \"link\": \"https://www.marketwatch.com/story/what-warren-buffett-can-teach-families-about-estate-planning-c5c5fe17?mod=mw_rss_topstories\", \"sentiment\":"
   },
@@ -4636,7 +4636,7 @@
    "floor": "11_news",
    "mode": "research",
    "ok": true,
-   "secs": 2.15,
+   "secs": 2.14,
    "status": "ok",
    "out": "{\"bot\": \"x\", \"keywords\": [\"investors\", \"follow\"], \"relevant\": 0, \"total\": 15, \"headlines\": [{\"title\": \"Blue Bird outlines fiscal 2027 adjusted EBITDA of $120M-$140M as $80M of onetime investments weigh on results\", \"date\": \"Wed, 02 Dec 2026 22:45:08 -0500\", \"link\": \"https://seekingalpha.com/news/4678955-blue-bird-outlines-fiscal-2027-adjusted-ebitda-of-120m-140m-as-80m-of-onetime-investments?utm_s"
   },
@@ -4646,7 +4646,7 @@
    "floor": "11_news",
    "mode": "research",
    "ok": true,
-   "secs": 2.18,
+   "secs": 2.25,
    "status": "ok",
    "out": "{\"bot\": \"yahoo-pulse\", \"keywords\": [\"yahoo\", \"finance\", \"quotes\", \"chart\", \"images\"], \"relevant\": 0, \"total\": 16, \"headlines\": [{\"title\": \"'I did not believe Megaspeed was diverting chips to China,' Jensen Huang says ahead of public hearing\", \"date\": \"Thu, 03 Dec 2026 03:51:36 GMT\", \"link\": \"https://www.cnbc.com/2026/12/03/jensen-huang-nvidia-congress-testimony.html\", \"sentiment\": \"neutral\", \"feed"
   },
@@ -4666,7 +4666,7 @@
    "floor": "12_ainews",
    "mode": "research",
    "ok": true,
-   "secs": 2.11,
+   "secs": 2.09,
    "status": "ok",
    "out": "{\"bot\": \"ai\", \"keywords\": [\"digests\", \"evening\", \"hot-topic\", \"check\", \"korean\"], \"relevant\": 0, \"total\": 16, \"headlines\": [{\"title\": \"Here's what we know about China's recent test of a space weapon\", \"date\": \"Thu, 03 Dec 2026 00:54:35 +0000\", \"link\": \"https://arstechnica.com/space/2026/12/pentagon-official-confirms-report-of-chinese-space-weapon-demo/\", \"sentiment\": \"neutral\", \"feed\": \"https://fe"
   },
@@ -4686,7 +4686,7 @@
    "floor": "12_ainews",
    "mode": "research",
    "ok": true,
-   "secs": 2.07,
+   "secs": 2.1,
    "status": "ok",
    "out": "{\"bot\": \"frontier-model-watch\", \"keywords\": [\"frontier\", \"verified\", \"releases\", \"ten\", \"labs\"], \"relevant\": 0, \"total\": 9, \"headlines\": [{\"title\": \"Here's what we know about China's recent test of a space weapon\", \"date\": \"Thu, 03 Dec 2026 00:54:35 +0000\", \"link\": \"https://arstechnica.com/space/2026/12/pentagon-official-confirms-report-of-chinese-space-weapon-demo/\", \"sentiment\": \"neutral\", \"feed"
   },
@@ -4696,7 +4696,7 @@
    "floor": "12_ainews",
    "mode": "research",
    "ok": true,
-   "secs": 2.06,
+   "secs": 2.07,
    "status": "ok",
    "out": "{\"bot\": \"hackobar-ai-news\", \"keywords\": [\"hackobar\", \"ask\", \"day\", \"week\", \"story\", \"source\"], \"relevant\": 0, \"total\": 16, \"headlines\": [{\"title\": \"Building the next cognitive network\", \"date\": \"Tue, 01 Dec 2026 15:00:00 +0000\", \"link\": \"https://www.technologyreview.com/2026/12/01/1148615/building-the-next-cognitive-network/\", \"sentiment\": \"neutral\", \"feed\": \"https://www.technologyreview.com/topic"
   },
@@ -4706,7 +4706,7 @@
    "floor": "12_ainews",
    "mode": "research",
    "ok": true,
-   "secs": 2.45,
+   "secs": 2.43,
    "status": "ok",
    "out": "{\"bot\": \"launch-radar\", \"keywords\": [\"launch\", \"radar\", \"open-weight\", \"launches\", \"pings\", \"when\"], \"relevant\": 0, \"total\": 16, \"headlines\": [{\"title\": \"Building the next cognitive network\", \"date\": \"Tue, 01 Dec 2026 15:00:00 +0000\", \"link\": \"https://www.technologyreview.com/2026/12/01/1148615/building-the-next-cognitive-network/\", \"sentiment\": \"neutral\", \"feed\": \"https://www.technologyreview.com"
   },
@@ -4716,7 +4716,7 @@
    "floor": "12_ainews",
    "mode": "research",
    "ok": true,
-   "secs": 2.08,
+   "secs": 2.09,
    "status": "ok",
    "out": "{\"bot\": \"local-ai-archivist\", \"keywords\": [\"local\", \"archivist\", \"keeps\", \"weekly\", \"archive\", \"best\"], \"relevant\": 0, \"total\": 16, \"headlines\": [{\"title\": \"Here's what we know about China's recent test of a space weapon\", \"date\": \"Thu, 03 Dec 2026 00:54:35 +0000\", \"link\": \"https://arstechnica.com/space/2026/12/pentagon-official-confirms-report-of-chinese-space-weapon-demo/\", \"sentiment\": \"neutral"
   },
@@ -4736,7 +4736,7 @@
    "floor": "12_ainews",
    "mode": "research",
    "ok": true,
-   "secs": 2.17,
+   "secs": 2.19,
    "status": "ok",
    "out": "{\"bot\": \"model-notifier\", \"keywords\": [\"notifier\", \"moment\", \"major\", \"lab\", \"releases\", \"what\"], \"relevant\": 2, \"total\": 16, \"headlines\": [{\"title\": \"Momentic builds software tests that adapt as products change\", \"date\": \"Wed, 02 Dec 2026 00:00:00 GMT\", \"link\": \"https://openai.com/business/customer-stories/momentic\", \"sentiment\": \"neutral\", \"feed\": \"https://openai.com/news/rss.xml\"}, {\"title\": \"M"
   },
@@ -4746,7 +4746,7 @@
    "floor": "12_ainews",
    "mode": "research",
    "ok": true,
-   "secs": 4.47,
+   "secs": 2.54,
    "status": "ok",
    "out": "{\"bot\": \"pulse\", \"keywords\": [\"developers\", \"moves\", \"useful\", \"tools\", \"open-source\", \"ideas\"], \"relevant\": 1, \"total\": 16, \"headlines\": [{\"title\": \"Show HN: Open-source guitar practice studio with stem extraction and NAM rigs\", \"date\": \"Wed, 02 Dec 2026 20:40:38 +0000\", \"link\": \"https://guitarist.tools\", \"sentiment\": \"neutral\", \"feed\": \"https://hnrss.org/frontpage\"}, {\"title\": \"Building the next"
   },
@@ -4756,7 +4756,7 @@
    "floor": "12_ainews",
    "mode": "research",
    "ok": true,
-   "secs": 2.07,
+   "secs": 2.1,
    "status": "ok",
    "out": "{\"bot\": \"specko\", \"keywords\": [\"specko\", \"research\", \"radar\", \"tools\", \"methods\", \"signals\"], \"relevant\": 0, \"total\": 16, \"headlines\": [{\"title\": \"Cash is getting tight again and the Dollar Index is rallying\", \"date\": \"Thu, 03 Dec 2026 03:30:30 +0000\", \"link\": \"https://www.coindesk.com/markets/2026/12/03/cash-is-getting-tight-again-and-the-dollar-index-is-rallying\", \"sentiment\": \"neutral\", \"feed\":"
   },
@@ -4776,7 +4776,7 @@
    "floor": "12_ainews",
    "mode": "research",
    "ok": true,
-   "secs": 2.07,
+   "secs": 2.08,
    "status": "ok",
    "out": "{\"bot\": \"wirey\", \"keywords\": [\"wirey\", \"hard-news\", \"briefing\", \"last\", \"day\", \"technology\"], \"relevant\": 0, \"total\": 16, \"headlines\": [{\"title\": \"Building the next cognitive network\", \"date\": \"Tue, 01 Dec 2026 15:00:00 +0000\", \"link\": \"https://www.technologyreview.com/2026/12/01/1148615/building-the-next-cognitive-network/\", \"sentiment\": \"neutral\", \"feed\": \"https://www.technologyreview.com/topic/"
   },
@@ -4786,7 +4786,7 @@
    "floor": "12_ainews",
    "mode": "research",
    "ok": true,
-   "secs": 2.05,
+   "secs": 2.07,
    "status": "ok",
    "out": "{\"bot\": \"x-radar\", \"keywords\": [\"radar\", \"simplified\", \"chinese\", \"email\", \"plus\", \"hot-topic\"], \"relevant\": 0, \"total\": 2, \"headlines\": []}"
   }
@@ -4981,6 +4981,11 @@
    "check": "test_hft_counts_only_its_own_positions",
    "ok": true,
    "err": ""
+  },
+  {
+   "check": "test_hft_does_not_stack_a_queued_entry",
+   "ok": true,
+   "err": ""
   }
  ],
  "L4_cli": [
@@ -4988,7 +4993,7 @@
    "cmd": "doctor",
    "ok": true,
    "code": 0,
-   "head": "== Bot Tower doctor ==\n  alpaca       \u2705 paper account PA3RLB9ELN25 equity $102,872.91\n  marketdata   \u2705 XAG $45.790001\n  macro        \u2705 DGS10 last: 2026-12-01,5.06\n  filings      \u2705 EDGAR ticker map: 10348 companies\n  news         \u2705  Fed RSS ok, 3 items\n  onchain      \u2705 Solana epoch 1103 slot 47682894"
+   "head": "== Bot Tower doctor ==\n  alpaca       \u2705 paper account PA3RLB9ELN25 equity $102,879.45\n  marketdata   \u2705 XAG $45.729\n  macro        \u2705 DGS10 last: 2026-12-01,5.06\n  filings      \u2705 EDGAR ticker map: 10348 companies\n  news         \u2705  Fed RSS ok, 3 items\n  onchain      \u2705 Solana epoch 1103 slot 476830024\n "
   },
   {
    "cmd": "list 10_macro",
@@ -5034,8 +5039,8 @@
    "fail": 0
   },
   "L3_safety": {
-   "total": 38,
-   "pass": 38,
+   "total": 39,
+   "pass": 39,
    "fail": 0
   },
   "L4_cli": {
