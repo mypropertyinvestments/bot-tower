@@ -661,6 +661,49 @@ def _signal(p, sym, risk, mode):
             if same:
                 return {"skipped": f"{len(same)}x identical {side} "
                                    f"qty~{want_qty} already resting"}
+            # Jev conviction gate: before any order leaves the fleet, the
+            # deterministic state is judged by the Jev decision model. VETO or a
+            # low conviction score blocks the order (and releases the fire tag so
+            # the signal can re-fire later). Fail-closed on error; a Jev outage
+            # must not default the whole fleet into trading blind. Override with
+            # TOWER_JEV_GATE=off.
+            if os.environ.get("TOWER_JEV_GATE", "on") != "off":
+                try:
+                    from jev_gate import check as jev_check
+                except ImportError:
+                    from core.jev_gate import check as jev_check
+                px_now = closes[-1] if closes else None
+                n = len(closes)
+                mom = 0.0
+                vs_sma = 0.0
+                if px_now and n > 24:
+                    mom = (closes[-1] / closes[n - 24] - 1) * 100
+                sma_len = min(n, 100)
+                if px_now and sma_len > 0:
+                    vs_sma = (px_now / (sum(closes[-sma_len:]) / sma_len) - 1) * 100
+                state = (
+                    f"Proposed order: {side.upper()} {orderable} ${notional:.0f} "
+                    f"(bot {p.get('name')}, rule {detail}).\n"
+                    f"Price now {px_now}. 24-bar momentum {mom:+.2f}%. "
+                    f"Price vs 100-bar mean: {vs_sma:+.2f}%.\n"
+                    f"Open positions on account: {len(held)} (cap {held_cap}). "
+                    f"Risk block: stop {risk.get('stop_loss_pct')}% take "
+                    f"{risk.get('take_profit_pct')}%.\n"
+                    f"Paper account. Judge whether THIS order is supported by the state."
+                )
+                jv = jev_check(p.get("name"), orderable, side, notional, state)
+                if jv.get("verdict") == "veto":
+                    try:
+                        os.remove(detector._tag_path(tag))
+                    except OSError:
+                        pass
+                    return {"jev_vetoed": f"{jv.get('choice')} conv={jv.get('conviction')}",
+                            "detail": detail, "side": side, "notional": notional}
+                if jv.get("verdict") == "error":
+                    return {"jev_error": jv.get("choice"), "detail": detail}
+                jev_note = f"jev:ENDORSE:{jv.get('conviction')}"
+            else:
+                jev_note = "jev:off"
             try:
                 resp = market_order_notional(orderable, side, notional, mode,
                                              risk.get("stop_loss_pct"),
@@ -674,7 +717,8 @@ def _signal(p, sym, risk, mode):
                 return {"blocked": str(ex), "would_fire": detail, "side": side,
                         "notional": notional}
             return {"fired": detail, "side": side, "notional": notional,
-                    "stop_pct": risk.get("stop_loss_pct"), "order": resp}
+                    "stop_pct": risk.get("stop_loss_pct"), "order": resp,
+                    "jev": jev_note}
         return {"note": "no rule fired"}
     except Exception as ex:
         return {"error": f"{type(ex).__name__}: {ex}"}
