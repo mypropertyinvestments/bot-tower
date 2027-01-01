@@ -1,0 +1,12 @@
+name: qlib-topk-dropout
+title: Qlib TopkDropout Portfolio Study
+floor: 13_research
+engine: qlib_research
+mode: research
+description: 'Qlib TopkDropout (top-30, drop-3) portfolio backtest on US data with
+  open/close costs. Research only — never places orders.'
+source:
+  market: all
+  topk: 30
+  n_drop: 3
+schedule: 0 7 * * 1

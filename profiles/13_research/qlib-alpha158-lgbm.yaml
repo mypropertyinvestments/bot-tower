@@ -1,0 +1,11 @@
+name: qlib-alpha158-lgbm
+title: Qlib Alpha158 LightGBM Research
+floor: 13_research
+engine: qlib_research
+mode: research
+description: 'Microsoft Qlib Alpha158 features through a LightGBM model on US data.
+  Produces IC/ICIR/annualised-return evidence for the promotion gate. Research
+  only — never places orders.'
+source:
+  market: all
+schedule: 0 6 * * 1

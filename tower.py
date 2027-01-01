@@ -15,7 +15,7 @@ from resilience import DEGRADED  # noqa: E402
 
 FLOORS = ["01_desks","02_backtesting","03_risk","04_prediction","05_options",
           "06_technicals","07_stocks","08_crypto","09_forex","10_macro",
-          "11_news","12_ainews"]
+          "11_news","12_ainews","13_research"]
 
 def load_profile(path):
     with open(path) as f:
@@ -33,7 +33,8 @@ def cmd_doctor():
     ok = True
     for e in FLOORS[:0]: pass
     for name in ["alpaca","marketdata","macro","filings","news","onchain",
-                 "backtest","detector","journal","riskgate","desk","predict"]:
+                 "backtest","detector","journal","riskgate","desk","predict",
+                 "qlib_research"]:
         try:
             m = importlib.import_module(name)
             status = m.check() if hasattr(m, "check") else "ok (no check)"
