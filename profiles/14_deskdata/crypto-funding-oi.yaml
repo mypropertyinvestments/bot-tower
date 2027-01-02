@@ -1,0 +1,11 @@
+name: crypto-funding-oi
+title: Crypto Funding Rates + Open Interest
+floor: 14_deskdata
+engine: deskdata
+mode: research
+description: 'Perp funding and OI extremes across Binance/bybit/OKX (ccxt, no
+  keys). Research memo only.'
+source:
+  bot: crypto-funding-oi
+  args: --exchange auto
+schedule: 13 */6 * * *
